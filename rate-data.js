@@ -956,8 +956,8 @@ var RATE_DATABASE = {
     rateSource: 'GCC Common External Tariff; Dubai Customs Notice No. 16/2026 (eff. 3 Aug 2026), AED 1,000 e-commerce duty exemption; UAE Federal Tax Authority, 5% VAT',
     riskNote: '5% GCC duty plus 5% VAT — the lowest combined tax load for a major Gulf market. Jebel Ali (JAFZA) free zone allows duty-free entry for re-export. Goods merely shipped via a free zone without genuine GCC origin do not qualify for intra-GCC duty exemption.',
     rateHistory: [
-      { date: '2026-08-03', dutyRate: 5, note: 'Dubai Customs Notice 16/2026 raised the cross-border e-commerce duty-free threshold from AED 300 to AED 1,000. De minimis re-based from AED 980 to AED 1,000.' },
-      { date: '2026-09-14', dutyRate: 5, note: 'Verified. 5% duty and 5% VAT unchanged. AED 980 de minimis confirmed.' },
+      { date: '2026-08-03', dutyRate: 5, note: 'Dubai Customs Notice 16/2026 raised the cross-border e-commerce duty-free threshold from AED 300 to AED 1,000.' },
+      { date: '2026-09-14', dutyRate: 5, note: 'Verified. 5% duty and 5% VAT unchanged. AED 1,000 Dubai e-commerce de minimis confirmed.' },
       { date: '2023-03-01', dutyRate: 5, note: 'De minimis reverted to GCC-wide AED 980 after the brief AED 300 period.' }
     ]
   }

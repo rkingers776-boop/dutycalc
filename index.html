@@ -7,18 +7,18 @@
     <title>DutyCalc Online — Global Customs Duty & Landed Cost Platform</title>
     <meta name="description" content="Free customs duty, VAT, and landed cost calculators for international trade.">
     <meta property="og:title" content="DutyCalc Online — Know your true landed cost before you ship">
-    <meta property="og:description" content="Customs duty, VAT, and landed cost calculators across 39+ sourcing corridors. Browser-local, no accounts, rates verified 2026.">
+    <meta property="og:description" content="Customs duty, VAT, and landed cost calculators across 36 sourcing corridors. Browser-local, no accounts, rates verified 2026.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.dutycalc.online/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="DutyCalc Online — Know your true landed cost before you ship">
-    <meta name="twitter:description" content="Customs duty, VAT, and landed cost calculators across 39+ sourcing corridors. Browser-local, no accounts, rates verified 2026.">
+    <meta name="twitter:description" content="Customs duty, VAT, and landed cost calculators across 36 sourcing corridors. Browser-local, no accounts, rates verified 2026.">
     <link rel="canonical" href="https://www.dutycalc.online/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231E293B'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='sans-serif' font-size='32' font-weight='bold' fill='%230EA5E9'%3E$%3C/text%3E%3C/svg%3E">
     <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='24' fill='%231E293B'/%3E%3Ctext x='96' y='132' text-anchor='middle' font-family='system-ui,sans-serif' font-size='108' font-weight='bold' fill='%230EA5E9'%3E$%3C/text%3E%3C/svg%3E">
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
-    <link rel="stylesheet" href="style.css?v=f7f05fc">
+    <link rel="stylesheet" href="style.css?v=0465ff8">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -196,7 +196,7 @@
                 <div class="hp-hero-copy">
                     <span class="hp-eyebrow">Browser-local · No accounts · Rates verified 2026</span>
                     <h1>Know your true <span>landed cost</span> before you ship.</h1>
-                    <p>Customs duty, VAT, and de-minimis cliffs — calculated across 39+ sourcing corridors. Pick a lane, enter your numbers, see the real total instantly.</p>
+                    <p>Customs duty, VAT, and de-minimis cliffs — calculated across 36 sourcing corridors. Pick a lane, enter your numbers, see the real total instantly.</p>
                     <div class="hp-cta-row">
                         <a href="/landed-cost-calculator" class="btn-action">Open Landed Cost Calculator</a>
                         <a href="#lanes" class="btn-link">Browse Trade Corridors</a>
@@ -218,13 +218,14 @@
                         </div>
                         <div class="input-group">
                             <label for="mini-goods">Goods value</label>
-                            <input id="mini-goods" class="unit-input" type="number" value="500" min="0" step="10">
+                            <input id="mini-goods" class="unit-input" type="number" value="500" min="0" step="10" aria-describedby="mini-error">
                         </div>
                         <div class="input-group">
                             <label for="mini-ship">Shipping &amp; insurance</label>
-                            <input id="mini-ship" class="unit-input" type="number" value="60" min="0" step="10">
+                            <input id="mini-ship" class="unit-input" type="number" value="60" min="0" step="10" aria-describedby="mini-error">
                         </div>
                         <button id="mini-calc-btn" class="btn-calc" type="button">Calculate</button>
+                        <p id="mini-error" class="mini-note" role="alert" aria-live="assertive" hidden></p>
                         <div id="mini-result" class="result-display result-hidden" role="status" aria-live="polite">
                             <h4>Estimated Landed Cost</h4>
                             <ul>
@@ -245,7 +246,7 @@
     <section class="hp-section" style="padding-top:48px;padding-bottom:48px;">
         <div class="container">
             <div class="hp-stats">
-                <div class="hp-stat"><div class="num">42<span>+</span></div><div class="lbl">Trade corridors covered</div></div>
+                <div class="hp-stat"><div class="num">36</div><div class="lbl">Trade corridors covered</div></div>
                 <div class="hp-stat"><div class="num">100<span>%</span></div><div class="lbl">Runs in your browser</div></div>
                 <div class="hp-stat"><div class="num">0</div><div class="lbl">Accounts or tracking</div></div>
                 <div class="hp-stat"><div class="num">7</div><div class="lbl">Destination VAT regimes</div></div>
@@ -561,12 +562,12 @@
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 DutyCalc Research. All rights reserved. Independent trade data &mdash; not affiliated with any government customs agency.</p>
-            <p class="footer-legal"><a href="/about">About</a> <a href="/contact">Contact</a> <a href="/newsletter">Newsletter</a> <a href="/privacy">Privacy</a> <a href="/sitemap.xml">Sitemap</a></p>
+            <p class="footer-legal"><a href="/about">About</a> <a href="/contact">Contact</a> <a href="/tools">All Tools</a> <a href="/guides">All Guides</a> <a href="/newsletter">Newsletter</a> <a href="/privacy">Privacy</a> <a href="/sitemap.xml">Sitemap</a></p>
             <p class="footer-github"><a href="https://github.com/rkingers776-boop/dutycalc" target="_blank" rel="noopener noreferrer" title="View source code on GitHub">&#128194; View on GitHub</a></p>
         </div>
     </footer>
 
-    <script src="rate-data.js?v=f7f05fc"></script>
+    <script src="rate-data.js?v=0465ff8"></script>
     <script>
         (function () {
             var sel = document.getElementById('mini-corridor');
@@ -587,8 +588,18 @@
             function calc() {
                 var d = RATE_DATABASE[sel.value];
                 if (!d) return;
-                var g = parseFloat(document.getElementById('mini-goods').value) || 0;
-                var s = parseFloat(document.getElementById('mini-ship').value) || 0;
+                var goodsInput = document.getElementById('mini-goods');
+                var shipInput = document.getElementById('mini-ship');
+                var error = document.getElementById('mini-error');
+                var g = Number(goodsInput.value);
+                var s = Number(shipInput.value);
+                if (!Number.isFinite(g) || !Number.isFinite(s) || g < 0 || s < 0) {
+                    error.textContent = 'Goods value and shipping must be zero or greater.';
+                    error.hidden = false;
+                    document.getElementById('mini-result').classList.add('result-hidden');
+                    return;
+                }
+                error.hidden = true;
                 var cif = g + s;
                 // UK (£135) and Japan (¥10,000) test the threshold against the
                 // freight-inclusive value; other markets use goods value only.
@@ -618,8 +629,8 @@
             calc();
         })();
     </script>
-    <script src="sw-register.js?v=f7f05fc"></script>
-    <script src="analytics.js?v=f7f05fc" defer></script>
-    <script src="next-step.js?v=f7f05fc" defer></script>
+    <script src="sw-register.js?v=0465ff8"></script>
+    <script src="analytics.js?v=0465ff8" defer></script>
+    <script src="next-step.js?v=0465ff8" defer></script>
 </body>
 </html>

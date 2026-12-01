@@ -542,6 +542,33 @@
         return months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
     }
 
+    // rate-updates.html is pre-rendered so search engines can read the table.
+    // Its verification dots must still age in the browser; otherwise a page
+    // built today falsely says "checked today" weeks later.
+    function refreshStaticVerificationBadges() {
+        if (typeof getFreshnessTier !== 'function') return;
+        var months = {Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5,
+                      Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11};
+        // The status heading labels the table but is not its container.
+        // Scope to its repeated row marker instead of relying on that heading
+        // being an ancestor of the pre-rendered cells.
+        var badges = document.querySelectorAll('.rate-history-table .verified-dot');
+        for (var i = 0; i < badges.length; i++) {
+            var badge = badges[i];
+            var text = badge.parentNode ? badge.parentNode.textContent : '';
+            var match = text.match(/(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/);
+            if (!match) continue;
+            var iso = match[3] + '-' + String(months[match[2]] + 1).padStart(2, '0') + '-' + String(match[1]).padStart(2, '0');
+            var checkedAt = new Date(iso).getTime();
+            if (isNaN(checkedAt)) continue;
+            var days = Math.max(0, Math.floor((Date.now() - checkedAt) / 86400000));
+            var tier = getFreshnessTier(iso);
+            badge.classList.remove('fresh', 'stale', 'expired');
+            badge.classList.add(tier);
+            badge.title = days === 0 ? 'checked today' : 'checked ' + days + ' days ago';
+        }
+    }
+
     // (getFreshnessTier is defined once in rate-data.js — single source of truth)
 
     // ── BOOTSTRAP: Bind buttons + render meta for all cards
@@ -580,6 +607,8 @@
             var tier = getFreshnessTier(metaDot.getAttribute('data-last-verified'));
             metaDot.className = 'meta-dot ' + tier;
         }
+
+        refreshStaticVerificationBadges();
 
         // NOTE: Service Worker registration deliberately lives in sw-register.js only.
         // Every page that loads main.js also loads sw-register.js, and registering the
