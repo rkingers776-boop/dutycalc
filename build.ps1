@@ -268,6 +268,27 @@ else
     Write-Host "  JSON-LD check SKIPPED (python or script not found)" -ForegroundColor Yellow
 }
 
+# ── GATE 7: the social card must still match its page ───────────────────────
+# Cards are rendered from each page's <title>, which makes them a derived
+# artefact and therefore rot-prone: change a title, forget to re-render, and
+# every share keeps advertising the old headline. Nothing else catches this.
+# Browsers never fetch og:image, so the page itself looks perfectly fine.
+$ogScript = Join-Path (Split-Path $PSScriptRoot -Parent) '.workbuddy\assert_og_cards.py'
+
+if ((Test-Path $ogScript) -and (Test-Path $pyExe)) {
+    & $pyExe $ogScript
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host ""
+        Write-Host "  BUILD FAILED - a social card is missing or out of date (see above)." -ForegroundColor Red
+        Write-Host "===========================================" -ForegroundColor Cyan
+        exit 1
+    }
+}
+else
+{
+    Write-Host "  Social card check SKIPPED (python or script not found)" -ForegroundColor Yellow
+}
+
 
 if ($errors -gt 0 -or $bomCount -gt 0 -or $bareCount -gt 0) {
     exit 1

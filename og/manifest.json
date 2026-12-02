@@ -1,0 +1,472 @@
+{
+ "about": {
+  "title": "About DutyCalc",
+  "category": "site",
+  "v": "afbbf13"
+ },
+ "anti-dumping-duties-guide": {
+  "title": "Anti-Dumping & Countervailing Duties (AD/CVD)",
+  "category": "guide",
+  "v": "d81d152"
+ },
+ "apparel-import-duty": {
+  "title": "Apparel Import Duty — Why a Silk Scarf Beats a Cotton Tee",
+  "category": "guide",
+  "v": "efb7dfe"
+ },
+ "auto-parts-import-duty": {
+  "title": "Auto Parts Import Duty — Rates by Chapter and Origin",
+  "category": "guide",
+  "v": "d2ca450"
+ },
+ "canada-to-us-duty": {
+  "title": "Canada to US Duty — USMCA Zero Rate and Lumber AD",
+  "category": "corridor",
+  "v": "d7e7fa2"
+ },
+ "china-to-australia-duty": {
+  "title": "China to Australia Import Duty Calculator",
+  "category": "corridor",
+  "v": "e0dd394"
+ },
+ "china-to-canada-freight": {
+  "title": "China to Canada General Cargo Duty?",
+  "category": "corridor",
+  "v": "26c66de"
+ },
+ "china-to-france-customs": {
+  "title": "China to France Duty — Customs, TVA on E-Commerce Cargo",
+  "category": "corridor",
+  "v": "1826ee6"
+ },
+ "china-to-gcc-duty": {
+  "title": "China to Saudi Arabia & UAE Import Duty (GCC 5% Tariff)",
+  "category": "corridor",
+  "v": "ea42baf"
+ },
+ "china-to-germany-customs": {
+  "title": "China to Germany — Duty and 19% VAT on General Cargo",
+  "category": "corridor",
+  "v": "35b7c04"
+ },
+ "china-to-italy-textiles": {
+  "title": "China to Italy Textiles — 12% TARIC Plus €3 Per Item",
+  "category": "corridor",
+  "v": "ef8cfdd"
+ },
+ "china-to-japan-cargo": {
+  "title": "China to Japan Cargo — 3.5% Duty Plus 10% Consumption Tax",
+  "category": "corridor",
+  "v": "3bce755"
+ },
+ "china-to-mexico-maquila": {
+  "title": "China to Mexico Manufacturing Duty?",
+  "category": "corridor",
+  "v": "1ce6bc5"
+ },
+ "china-to-netherlands-hub": {
+  "title": "China to Netherlands Distribution Hub Duty?",
+  "category": "corridor",
+  "v": "90b2182"
+ },
+ "china-to-uk-apparel": {
+  "title": "China to UK Apparel Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "183dc8b"
+ },
+ "china-to-uk-electronics": {
+  "title": "China to UK Electronics — 2.5% Duty, 20% VAT, £135 Line",
+  "category": "corridor",
+  "v": "d59b205"
+ },
+ "china-to-uk-homeware": {
+  "title": "China to UK Homeware Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "c8af9fc"
+ },
+ "china-to-us-clothing": {
+  "title": "China to US Apparel Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "c390838"
+ },
+ "china-to-us-electronics": {
+  "title": "China to US Electronics — 2.5% MFN Plus the 12.5% Layer",
+  "category": "corridor",
+  "v": "6a901f6"
+ },
+ "china-to-us-furniture": {
+  "title": "China to US Furniture Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "136939a"
+ },
+ "china-to-us-machinery": {
+  "title": "China to US Machinery Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "49783af"
+ },
+ "china-to-us-plastics": {
+  "title": "China to US Plastics Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "7f0a376"
+ },
+ "china-to-us-tariff-panorama": {
+  "title": "2026 China-US Tariff Panorama — Every Layer, Totaled",
+  "category": "corridor",
+  "v": "80a1db3"
+ },
+ "cif-value-calculator": {
+  "title": "CIF Value Calculator: Any Incoterm to Customs Value",
+  "category": "tool",
+  "v": "ffbea22"
+ },
+ "contact": {
+  "title": "Contact — DutyCalc Online",
+  "category": "site",
+  "v": "46b3c42"
+ },
+ "container-loading-calculator": {
+  "title": "Container Loading Calculator: 20GP, 40GP & 40HQ Capacity",
+  "category": "tool",
+  "v": "a23cd6a"
+ },
+ "corridors": {
+  "title": "Trade Corridor Directory: All Duty Rates & De Minimis by Lane",
+  "category": "site",
+  "v": "b1a4a3c"
+ },
+ "country-of-origin-rules": {
+  "title": "Country of Origin Rules: Substantial Transformation Explained",
+  "category": "guide",
+  "v": "3e67e26"
+ },
+ "customs-bond-calculator": {
+  "title": "Customs Bond Calculator — Single Entry vs Continuous",
+  "category": "tool",
+  "v": "030b954"
+ },
+ "customs-broker-cost-guide": {
+  "title": "Do You Need a Customs Broker? 2026 Fees and the Self-Filing Math",
+  "category": "guide",
+  "v": "e3757a5"
+ },
+ "customs-hold-guide": {
+  "title": "Why Customs Holds Your Package: Causes, Process & What to Do",
+  "category": "guide",
+  "v": "3887468"
+ },
+ "customs-valuation-guide": {
+  "title": "Customs Value: What Counts, What Doesn't (2026 Guide)",
+  "category": "guide",
+  "v": "af772f7"
+ },
+ "ddp-pricing-calculator": {
+  "title": "DDP Pricing Calculator: Landed Cost to Selling Price",
+  "category": "tool",
+  "v": "e000802"
+ },
+ "de-minimis-checker": {
+  "title": "De Minimis Checker — Which of 7 Markets Tax Your Parcel?",
+  "category": "tool",
+  "v": "104c037"
+ },
+ "de-minimis-value-guide": {
+  "title": "De Minimis Value Checker — DutyCalc Online",
+  "category": "policy",
+  "v": "5cae33d"
+ },
+ "dropshipping-duty-guide": {
+  "title": "Dropshipping Duty: Who Pays Customs, Country by Country (2026)",
+  "category": "guide",
+  "v": "32f4510"
+ },
+ "duty-stack-calculator": {
+  "title": "Duty Stack Calculator: MFN + 301 + 232 + AD/CVD",
+  "category": "tool",
+  "v": "6c538b9"
+ },
+ "electronics-import-duty": {
+  "title": "Electronics Import Duty — 12.5% for Phones, 37.5% for PCBs",
+  "category": "guide",
+  "v": "3343c90"
+ },
+ "eu-to-uk-135-consignment-rule": {
+  "title": "£135 Rule — EU to UK Duty and VAT, Split at the Line",
+  "category": "policy",
+  "v": "dc63347"
+ },
+ "eu-to-uk-commodity-codes": {
+  "title": "EU to UK Commodity Codes & HS Tariff Lookup?",
+  "category": "corridor",
+  "v": "337315a"
+ },
+ "eu-to-uk-customs-clearance": {
+  "title": "EU to UK Customs Clearance — CDS, EORI and Paperwork",
+  "category": "corridor",
+  "v": "409b5e7"
+ },
+ "eu-to-uk-post-brexit": {
+  "title": "EU to UK Post-Brexit Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "7bcd415"
+ },
+ "eu-to-uk-tca-origin-rules": {
+  "title": "TCA Rules of Origin for EU→UK Trade?",
+  "category": "corridor",
+  "v": "c8c239b"
+ },
+ "eu-to-uk-vat-registration": {
+  "title": "UK VAT Registration for EU Sellers?",
+  "category": "corridor",
+  "v": "4a3cbab"
+ },
+ "eu-to-us-duty": {
+  "title": "EU to US Import Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "07f35e2"
+ },
+ "fba-import-guide": {
+  "title": "FBA Import Duty: The Full Tariff Bill from China to Amazon (2026)",
+  "category": "guide",
+  "v": "e5506fd"
+ },
+ "france-to-us-luxury": {
+  "title": "France to US Luxury — Duty on Handbags, Wine, Cosmetics",
+  "category": "corridor",
+  "v": "ae6158a"
+ },
+ "furniture-import-duty": {
+  "title": "Furniture Import Duty — Chapter 94, Anti-Dumping, TSCA",
+  "category": "guide",
+  "v": "61659da"
+ },
+ "gcc-ecommerce-market-guide": {
+  "title": "Selling to the Gulf: GCC E-Commerce Market & Import Guide",
+  "category": "guide",
+  "v": "d2fd944"
+ },
+ "germany-to-us-automotive": {
+  "title": "Germany to US Automotive — Duty on Vehicles and Parts",
+  "category": "corridor",
+  "v": "6d49906"
+ },
+ "guides": {
+  "title": "Guides Index — Duty, Valuation and Compliance Explained",
+  "category": "site",
+  "v": "42ded98"
+ },
+ "how-to-find-hs-code": {
+  "title": "How to Find Your HS Code: Classification Guide for Importers",
+  "category": "guide",
+  "v": "e49b979"
+ },
+ "hscode-duty-estimator": {
+  "title": "Global HS Code Duty Estimator — DutyCalc Online",
+  "category": "tool",
+  "v": "f6c12ff"
+ },
+ "import-cost-workflow": {
+  "title": "How to Calculate Import Cost — 4 Steps, Real Numbers",
+  "category": "guide",
+  "v": "116dbb1"
+ },
+ "import-duty-calculator": {
+  "title": "Import Duty Calculator — Duty Only, No VAT Mixed In",
+  "category": "tool",
+  "v": "c7ac511"
+ },
+ "import-vat-guide": {
+  "title": "Import VAT — Why You Pay Tax on the Duty You Just Paid",
+  "category": "guide",
+  "v": "0a5f40d"
+ },
+ "importer-of-record-guide": {
+  "title": "Importer of Record: Who It Is and What It Actually Means",
+  "category": "guide",
+  "v": "04e2042"
+ },
+ "incoterms-guide": {
+  "title": "Incoterms 2020 — Why the Supplier Price Isn't Landed Cost",
+  "category": "guide",
+  "v": "bee8d99"
+ },
+ "index": {
+  "title": "DutyCalc Online — Global Customs Duty & Landed Cost Platform",
+  "category": "site",
+  "v": "9a80ed2"
+ },
+ "india-to-us-jewelry": {
+  "title": "India to US Jewelry Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "87bf439"
+ },
+ "ioss-eu-vat-guide": {
+  "title": "EU IOSS Explained: The €150 Import VAT Number for Sellers",
+  "category": "guide",
+  "v": "04494f4"
+ },
+ "italy-to-us-machinery": {
+  "title": "Italy to US Machinery Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "7413468"
+ },
+ "japan-to-us-auto-parts": {
+  "title": "Japan to US Auto Parts Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "6494b82"
+ },
+ "korea-to-us-electronics": {
+  "title": "Korea to US Electronics — 0% Under KORUS, Then 12.5%",
+  "category": "corridor",
+  "v": "8c1c80f"
+ },
+ "landed-cost-calculator": {
+  "title": "Landed Cost Calculator — CIF, Duty, VAT, Total Compared",
+  "category": "tool",
+  "v": "a841008"
+ },
+ "machinery-import-duty": {
+  "title": "Machinery Import Duty — List 1 and the 29.2% Stack",
+  "category": "guide",
+  "v": "736aa1b"
+ },
+ "mexico-to-us-duty": {
+  "title": "Mexico to US Duty — USMCA Rules for Autos and Produce",
+  "category": "corridor",
+  "v": "366c88f"
+ },
+ "mpf-hmf-calculator": {
+  "title": "MPF & HMF Calculator: US Customs Fees FY2027",
+  "category": "tool",
+  "v": "be8c651"
+ },
+ "newsletter": {
+  "title": "Weekly Tariff Briefing — One Email per Rate Change",
+  "category": "site",
+  "v": "a14ca6c"
+ },
+ "privacy": {
+  "title": "Privacy Policy — DutyCalc Online",
+  "category": "site",
+  "v": "ebd3eda"
+ },
+ "rate-updates": {
+  "title": "Tariff Rate Change History: Verified Duty Rates by Corridor",
+  "category": "site",
+  "v": "9f677eb"
+ },
+ "section-122-tariffs-guide": {
+  "title": "Section 122 Tariffs Expire July 24, 2026",
+  "category": "policy",
+  "v": "09f6a88"
+ },
+ "section-232-tariffs-guide": {
+  "title": "Section 232 Tariffs: Why the Metal Taxes Your Whole Invoice",
+  "category": "policy",
+  "v": "60c8fe1"
+ },
+ "section-301-china-tariffs-guide": {
+  "title": "Section 301 China Tariffs — 2026 Rates and What Stacks",
+  "category": "policy",
+  "v": "f603daa"
+ },
+ "section-301-forced-labour-tariffs": {
+  "title": "Section 301 Forced Labour Tariffs: The Four-Tier 2026 Map",
+  "category": "policy",
+  "v": "4b0cfca"
+ },
+ "section-321-de-minimis-reform-2026": {
+  "title": "Section 321 De Minimis Is Suspended — What You Pay Now",
+  "category": "policy",
+  "v": "df524f5"
+ },
+ "sourcing-comparison": {
+  "title": "Sourcing Comparison — China vs Vietnam, India, Mexico",
+  "category": "tool",
+  "v": "a95005a"
+ },
+ "southeast-asia-to-us-duty": {
+  "title": "Thailand, Indonesia & Malaysia to US Import Duty (2026)",
+  "category": "guide",
+  "v": "2307c21"
+ },
+ "taiwan-to-us-semiconductors": {
+  "title": "Taiwan to US Duty — Why Most Chips Enter at Zero",
+  "category": "corridor",
+  "v": "572ebc7"
+ },
+ "tariff-calculator": {
+  "title": "Tariff Rate Lookup — MFN, 301 and FTA by HS Code",
+  "category": "tool",
+  "v": "b17cd28"
+ },
+ "tools": {
+  "title": "Tools Index — Every Duty and Landed Cost Calculator",
+  "category": "site",
+  "v": "b17c94d"
+ },
+ "trade-terms-glossary": {
+  "title": "Trade Terms Glossary — 80+ Customs and Tariff Definitions",
+  "category": "guide",
+  "v": "9a496c6"
+ },
+ "uflpa-forced-labor-compliance": {
+  "title": "UFLPA Forced Labor Compliance Guide 2026",
+  "category": "guide",
+  "v": "68ec134"
+ },
+ "uk-to-australia-retail": {
+  "title": "UK to Australia Retail Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "668d953"
+ },
+ "uk-to-us-duty": {
+  "title": "UK to US Import Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "4299f41"
+ },
+ "us-import-customs-guide": {
+  "title": "US Import Duty & Customs Guide — Section 321 Is Suspended",
+  "category": "guide",
+  "v": "22a7f7e"
+ },
+ "us-import-duty-layers-guide": {
+  "title": "US Import Duty Layers: What Each One Costs",
+  "category": "policy",
+  "v": "53080f3"
+ },
+ "us-to-australia-commerce": {
+  "title": "US to Australia — 0% AUSFTA, 10% GST, AUD $1,000 Line",
+  "category": "corridor",
+  "v": "5343b18"
+ },
+ "us-to-canada-duty": {
+  "title": "US to Canada Customs Duty Calculator (2026 Rates)",
+  "category": "corridor",
+  "v": "29e9519"
+ },
+ "us-to-germany-machinery": {
+  "title": "US to Germany Machinery — Duty Plus 19% German VAT",
+  "category": "corridor",
+  "v": "c83ea39"
+ },
+ "us-to-uk-duty": {
+  "title": "US to UK Import Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "9eb897b"
+ },
+ "vat-calculator": {
+  "title": "VAT & GST Calculator — Tax on Duty-Paid CIF, 7 Markets",
+  "category": "tool",
+  "v": "5b10230"
+ },
+ "vietnam-to-us-textiles": {
+  "title": "Vietnam to US Apparel Duty? (Free & Instant Calculator)",
+  "category": "corridor",
+  "v": "333e478"
+ },
+ "volume-weight-calculator": {
+  "title": "CBM & Volumetric Weight Calculator (Air, Sea, Courier)",
+  "category": "tool",
+  "v": "1edf5ac"
+ }
+}
