@@ -96,7 +96,7 @@ var RATE_DATABASE = {
     id: 'cn-us-electronics',
     origin: 'China', destination: 'United States',
     category: 'Electronics & Gadgets',
-    dutyRate: 2.5, vatRate: 0, deMinimis: 0,
+    dutyRate: 1.1, vatRate: 0, deMinimis: 0,
     currency: 'USD',
     thresholdBase: 'fob',
     deMinimisStatus: 'suspended',
@@ -109,11 +109,12 @@ var RATE_DATABASE = {
         extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' }
     ],
     detailPage: '/china-to-us-electronics',
-    lastVerified: '2026-10-16',
-    rateStatus: 'under-review',
-    rateSource: 'USITC HTS Chapter 85, WTO ITA Annex (1996); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
-    riskNote: 'Most consumer electronics benefit from WTO ITA zero-rate bindings. 2.5% applies to non-ITA covered accessories and peripherals. Section 301 on Chinese electronics remains a tail risk.',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'USITC HTS 2026 chapters 8471, 8504, 8517, 8518 and 8528 (line-weighted: 136 declarable lines, 100% of 8471/8517/8518 Free, 8504 averaging 0.84%, 8528 averaging 1.87%), WTO ITA Annex (1996); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
+    riskNote: 'Computers (8471), phones (8517) and audio (8518) are 100% Free at MFN under the ITA. The 1.1% blended figure comes from displays (8528, averaging 1.87%) and power supplies (8504, 0.84%) pulling the line-weighted average up. Section 301 on Chinese electronics is code-specific: networking gear and PCBs sit on the 25% lists, phones and laptops were parked on the suspended List 4B.',
     rateHistory: [
+      { date: '2026-12-02', dutyRate: 1.1, note: 'Blended MFN rate recalculated from the tariff itself: 136 declarable lines across 8471, 8504, 8517, 8518 and 8528 pulled from USITC. 8471, 8517 and 8518 are 100% Free; 8504 averages 0.84%; 8528 averages 1.87%. Line-weighted average 1.10%. The previous 2.5% was a planning figure with no published derivation.' },
       { date: '2026-10-16', dutyRate: 2.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 2.5, note: 'Verified. No change.' },
       { date: '2025-03-01', dutyRate: 2.5, note: 'Routine verification against USITC 2025 HTS.' }
@@ -124,7 +125,7 @@ var RATE_DATABASE = {
     id: 'cn-us-furniture',
     origin: 'China', destination: 'United States',
     category: 'Furniture & Home Goods',
-    dutyRate: 8.0, vatRate: 0, deMinimis: 0,
+    dutyRate: 0.0, vatRate: 0, deMinimis: 0,
     currency: 'USD',
     thresholdBase: 'fob',
     deMinimisStatus: 'suspended',
@@ -134,14 +135,20 @@ var RATE_DATABASE = {
         origin: 'China', tier: 'additive', basis: 'MFN', effective: '2026-07-24',
         rule: 'Stacks on top of MFN. Stacks with the existing Section 301 China lists; does not stack with Section 232 duties.',
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
-        extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' }
+        extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' },
+      { name: 'Section 301 - China List 3', rate: 25,
+        origin: 'China', tier: 'additive', basis: 'MFN', effective: '2019-05-10',
+        rule: 'Stacks on MFN and on the forced-labour layer. Chapter 94 furniture lines sit on List 3 - heading 9903.88.03 reads "+25%" in the current HTSUS.',
+        source: 'USITC HTSUS 9903.88.03 (List 3), retrieved 2 Dec 2026; U.S. note 20(e) to subchapter III of chapter 99',
+        extraLayerNote: 'Folded into this corridor because the Chapter 94 list assignment is settled for essentially the whole chapter. Other corridors leave the China list out and treat it as code-specific.' }
     ],
     detailPage: '/china-to-us-furniture',
-    lastVerified: '2026-10-16',
-    rateStatus: 'under-review',
-    rateSource: 'USITC HTS Chapter 94, US Department of Commerce AD/CVD orders; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
-    riskNote: '8.0% is the baseline MFN rate for general furniture. Wooden bedroom furniture from China carries separate anti-dumping duties (up to 216% for some manufacturers). Verify the specific AD/CVD order for your product category.',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'USITC HTS 2026 chapters 9401-9406 (all 56 declarable lines in 9401-9404 read Free; 9405 lighting is the exception), HTSUS 9903.88.03, US Department of Commerce AD/CVD orders A-570-890; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
+    riskNote: 'The MFN baseline is zero, not 8%: every declarable line in headings 9401-9404 reads Free in the 2026 HTSUS. Lighting under 9405 is the exception in this corridor, averaging 5.3%. Wooden bedroom furniture from China carries separate anti-dumping duties (up to 216% for some manufacturers).',
     rateHistory: [
+      { date: '2026-12-02', dutyRate: 0.0, note: 'MFN baseline corrected from 8.0 to 0.0. Pulled all 107 declarable lines in 9401-9406 from USITC: 59 read Free, the median is 0%, and no line in 9401-9404 carries any duty at all. The 8.0 figure could not be sourced to any heading. Lighting (9405) averages 5.3% and is noted as the exception. Section 301 List 3 at 25% added to dutyLayers after HTSUS 9903.88.03 confirmed as +25%.' },
       { date: '2026-10-16', dutyRate: 8, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 8.0, note: 'Verified. AD/CVD on wooden bedroom sets unchanged since 2024 review.' }
     ]
@@ -805,12 +812,13 @@ var RATE_DATABASE = {
     currency: 'JPY',
     thresholdBase: 'cif',
     detailPage: '/china-to-japan-cargo',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-02',
     rateStatus: 'under-review',
     deMinimisNote: 'The ¥10,000 exemption still covers both duty and consumption tax today. From 1 Apr 2028 the FY2026 tax reform removes the consumption-tax side only — the ¥10,000 customs-duty exemption stays. Showing this as historical context rather than a current rate change.',
-    rateSource: 'Japan Customs Tariff Schedule 2026; RCEP (in force 1 Jan 2022); NTA/MOF FY2026 tax reform, cross-border e-commerce consumption tax (eff. 1 Apr 2028)',
-    riskNote: 'RCEP (effective 2022) created the first China-Japan FTA — many industrial goods are on a staged tariff elimination schedule. ¥10,000 de minimis is generous for e-commerce. JCT (10%) applies to CIF + duty when de minimis is exceeded.',
+    rateSource: 'Japan Customs Tariff Schedule (2026-10-31 edition), chapters 61, 62, 85 and 94 sampled line by line: chapter 61 mean 10.10% (n=79), chapter 62 mean 8.17% (n=25), chapter 85 98% Free with a 5.8% ceiling (n=295), chapter 94 78% Free (n=46). The 3.5% is a lane blend, not a heading; RCEP (in force 1 Jan 2022); NTA/MOF FY2026 tax reform, cross-border e-commerce consumption tax (eff. 1 Apr 2028)',
+    riskNote: 'No Japanese tariff line reads 3.5%. Electronics (chapter 85) and furniture (chapter 94) clear at or near zero; apparel (chapters 61-62) runs 8-11% with a 13.4% ceiling. 3.5% is the weighted blend when apparel is about a third of the shipment by value - shift that mix and the effective rate moves with it. RCEP (effective 2022) created the first China-Japan FTA, so many industrial goods sit on a staged elimination schedule; ¥10,000 de minimis applies to duty and JCT alike; JCT (10%) applies to CIF + duty above it.',
     rateHistory: [
+      { date: '2026-12-02', dutyRate: 3.5, note: 'Rate held at 3.5%, but the basis is now documented. Sampled the 2026-10-31 Japan Customs schedule line by line: chapter 61 knitwear mean 10.10% / median 10.90% (n=79), chapter 62 woven garments mean 8.17% (n=25), chapter 85 electronics 289 of 295 lines Free with a 5.8% ceiling, chapter 94 furniture 78% Free. No line anywhere in those chapters carries 3.5%, so the figure is a lane blend that assumes apparel at roughly one third of value (0.35 x 9.63 + 0.65 x 0.20 = 3.50). Copy wording updated to say so instead of claiming "3.5% across most categories".' },
       { date: '2026-07-15', dutyRate: 3.5, note: 'RCEP tariff reductions progressing. Japan Customs 2026 tariff schedule verified.' }
     ]
   },
@@ -915,7 +923,7 @@ var RATE_DATABASE = {
     id: 'tw-us',
     origin: 'Taiwan', destination: 'United States',
     category: 'Semiconductors, Electronics, IT Components & Bicycles',
-    dutyRate: 1.5, vatRate: 0, deMinimis: 0,
+    dutyRate: 0.0, vatRate: 0, deMinimis: 0,
     currency: 'USD',
     thresholdBase: 'fob',
     deMinimisStatus: 'suspended',
@@ -928,11 +936,12 @@ var RATE_DATABASE = {
         caveat: 'Semiconductors are Section 232 goods and are exempt from this action.' }
     ],
     detailPage: '/taiwan-to-us-semiconductors',
-    lastVerified: '2026-10-16',
-    rateStatus: 'under-review',
-    rateSource: 'USITC HTS, WTO ITA Annex A & B (1996 & 2015), DOC AD/CVD orders; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
-    riskNote: 'Semiconductors (HS 8541) and ICs (HS 8542) enter at zero under the WTO ITA — no FTA needed. Non-ITA electronics pay 0-5% MFN. No Section 301: Taiwan is not subject to China-specific tariffs. Steel and solar cells face separate AD orders.',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'USITC HTS 2026 chapters 8541-8543, 8471, 8517 (all 49 declarable lines read Free), WTO ITA Annex A & B (1996 & 2015), DOC AD/CVD orders; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
+    riskNote: 'Semiconductors (8541), ICs (8542), computers (8471) and telecoms gear (8517) all read Free at MFN under the WTO ITA - 49 of 49 declarable lines in the 2026 HTSUS. No Section 301: Taiwan is not subject to China-specific tariffs. Bicycles (8712) are the exception in this corridor at 8-11%. Steel and solar cells face separate AD orders.',
     rateHistory: [
+      { date: '2026-12-02', dutyRate: 0.0, note: 'MFN baseline corrected from 1.5 to 0.0. All 20 declarable lines in 8541-8543, all 20 in 8471 and all 9 in 8517 read Free in the 2026 HTSUS. No heading in this corridor carries a 1.5% rate; bicycles (8712, 8-11%) are the one exception and are noted separately.' },
       { date: '2026-10-16', dutyRate: 1.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-26', dutyRate: 1.5, note: 'Verified. ITA zero rates on chips/ICs/PCBs unchanged. 1.5% blended default for non-ITA electronics.' },
       { date: '2025-03-01', dutyRate: 1.5, note: 'ITA-II expansion products confirmed at zero. Taiwan steel AD orders unchanged.' }

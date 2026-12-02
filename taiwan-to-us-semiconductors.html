@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Taiwan to US Semiconductors Duty — ITA Zero Rates &amp; 2026 Guide">
     <meta name="twitter:description" content="Most Taiwanese chips and electronics enter the US duty-free under the WTO ITA. What gets charged, what doesn't, and the CHIPS Act impact on Taiwan→US trade.">
-    <link rel="stylesheet" href="style.css?v=e17996f">
+    <link rel="stylesheet" href="style.css?v=ecc0ae2">
     <style>
         .pg-hd { margin: 48px 0 20px; }
         .pg-hd h1 { font-size: 2rem; margin-bottom: 10px; }
@@ -108,17 +108,17 @@
 
         <!-- dc-evidence:meta -->
         <p class="page-meta-line">
-        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
-        Due for review <strong>16 Oct 2026</strong>
-         &middot; <span class="rate-status-badge under-review">Under Review</span>
-         &middot; 3 recorded checks
+        <span id="page-freshness-dot" class="meta-dot fresh" data-last-verified="2026-12-02" title="Verified"></span>
+        Verified <strong>2 Dec 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 4 recorded checks
          &middot; <a href="#rate-history">history</a>
         </p>
         <!-- /dc-evidence:meta -->
 
-    <div class="calculator-card" data-duty-rate="1.5" data-vat-rate="0" data-deminimis="0" data-duty-floor="10" data-layer-note="Base rate topped up to 10% by the Section 301 forced-labour duty (in force 24 July 2026).">
+    <div class="calculator-card" data-duty-rate="0.0" data-vat-rate="0" data-deminimis="0" data-duty-floor="10" data-layer-note="MFN is zero on 8541, 8542, 8471 and 8517. The 10% floor is the Section 301 forced-labour duty in force from 24 July 2026.">
         <h3>Taiwan → US Customs Duty Estimator</h3>
-        <p class="card-desc">Defaults to 1.5% — a realistic blended rate reflecting that most Taiwanese electronics (semiconductors, ICs, wafers, PCBs) enter at zero under ITA, while a minority of non-ITA goods pay low MFN rates. If your goods are ITA-covered, set the rate to zero. Enter values in USD.</p>
+        <p class="card-desc">Defaults to 0% — every declarable line in 8541, 8542, 8471 and 8517 reads Free in the 2026 HTSUS. A minority of non-ITA goods pay low MFN rates, and bicycles (8712) run 8-11%; raise the rate if your goods fall outside the ITA. Enter values in USD.</p>
         <div class="input-group">
             <label>Goods Value (USD)</label>
             <input type="number" class="item-value unit-input" value="2500" min="0" max="99999999" aria-label="Commercial value of goods in USD">
@@ -141,7 +141,7 @@
     </div>
 
     <div class="info">
-        <strong>Why 1.5%, not zero:</strong> Unlike China→US trade — which carries Section 301 tariffs of 7.5–25% on top of MFN — Taiwan is not subject to Section 301. Taiwanese goods pay only the base MFN rates, and the WTO Information Technology Agreement zeros those out for the product categories that dominate: chips, ICs, wafers, most PCBs, and fab equipment. What's left — the 1.5% default — covers non-ITA connectors, consumer accessories, metal/plastic parts, and chemicals. The <a href="/tariff-calculator">tariff rate lookup tool</a> can confirm whether your specific HS code is ITA-covered.
+        <strong>Why zero, and where the exceptions are:</strong> Unlike China→US trade — which carries a 25% Section 301 list rate plus a 12.5% forced-labour layer — Taiwan pays no Section 301 at all. Taiwanese goods pay only the base MFN rate, and the WTO Information Technology Agreement zeros that out for the categories that dominate this corridor: chips, ICs, wafers, most PCBs, computers and telecoms gear. All 49 declarable lines across 8541, 8542 and 8471 read Free. What still carries a rate is everything outside the ITA — connectors, consumer accessories, metal and plastic parts, chemicals — and bicycles under 8712, which run 8-11%. The <a href="/tariff-calculator">tariff rate lookup tool</a> can confirm whether your specific HS code is ITA-covered.
     </div>
 
     <article class="art">
@@ -220,7 +220,7 @@
             <a href="/section-301-china-tariffs-guide" style="padding:8px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:6px;font-size:.85rem;font-weight:500;color:#1E293B;">Section 301 Guide</a>
         </div>
 
-<!-- dc-example -->
+                        <!-- dc-example -->
         <h2 id="worked-example">A worked example: Taiwanese wafers and packaged parts into the US</h2>
         <p>120 lots of wafers and packaged die at an average of about $567 each, air-freighted under security handling. The highest-value entry in this set.</p>
         <div class="table-scroll">
@@ -230,9 +230,9 @@
         </thead>
         <tbody>
             <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$68,000.00</td></tr>
-            <tr><td>MFN rate for this line</td><td>1.5% &mdash; reference only</td><td>&mdash;</td></tr>
+            <tr><td>MFN rate for this line</td><td>0% &mdash; reference only</td><td>&mdash;</td></tr>
             <tr><td>Forced-labour band, fill-to</td><td>8.5% &mdash; the higher of the two applies</td><td>&mdash;</td></tr>
-            <tr><td>Duty actually charged</td><td>$68,000.00 × 8.5%, not 1.5% + 8.5%</td><td>$5,780.00</td></tr>
+            <tr><td>Duty actually charged</td><td>$68,000.00 × 8.5%, not 0% + 8.5%</td><td>$5,780.00</td></tr>
             <tr><td>Merchandise Processing Fee</td><td>$68,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$235.55</td></tr>
             <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$6,015.55</strong></td></tr>
             <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$4,080.00</td></tr>
@@ -263,7 +263,7 @@
 
                                             
 
-                <!-- dc-evidence:history -->
+                                <!-- dc-evidence:history -->
         <h2 id="rate-history">How this rate has been checked</h2>
         <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
         <div class="table-scroll">
@@ -272,6 +272,7 @@
             <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
         </thead>
         <tbody>
+            <tr><td>2 Dec 2026</td><td>0% <small class="down">&minus;1.5 pp</small></td><td>MFN baseline corrected from 1.5 to 0.0. All 20 declarable lines in 8541-8543, all 20 in 8471 and all 9 in 8517 read Free in the 2026 HTSUS. No heading in this corridor carries a 1.5% rate; bicycles (8712, 8-11%) are the one exception and are noted separately.</td></tr>
             <tr><td>16 Oct 2026</td><td>1.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
             <tr><td>26 Jul 2026</td><td>1.5% <small>no change</small></td><td>Verified. ITA zero rates on chips/ICs/PCBs unchanged. 1.5% blended default for non-ITA electronics.</td></tr>
             <tr><td>1 Mar 2025</td><td>1.5% <small>first record</small></td><td>ITA-II expansion products confirmed at zero. Taiwan steel AD orders unchanged.</td></tr>
@@ -363,10 +364,10 @@
         </div>
     </footer>
 
-<script src="rate-data.js?v=e17996f"></script>
-<script src="main.js?v=e17996f"></script>
-    <script src="sw-register.js?v=e17996f"></script>
-    <script src="analytics.js?v=e17996f" defer></script>
-    <script src="next-step.js?v=e17996f" defer></script>
+<script src="rate-data.js?v=ecc0ae2"></script>
+<script src="main.js?v=ecc0ae2"></script>
+    <script src="sw-register.js?v=ecc0ae2"></script>
+    <script src="analytics.js?v=ecc0ae2" defer></script>
+    <script src="next-step.js?v=ecc0ae2" defer></script>
 </body>
 </html>

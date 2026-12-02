@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=e17996f">
+    <link rel="stylesheet" href="style.css?v=ecc0ae2">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-japan-cargo.jpg?v=9f926aa">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -88,10 +88,10 @@
 
         <!-- dc-evidence:meta -->
         <p class="page-meta-line">
-        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
-        Due for review <strong>16 Oct 2026</strong>
+        <span id="page-freshness-dot" class="meta-dot fresh" data-last-verified="2026-12-02" title="Verified"></span>
+        Verified <strong>2 Dec 2026</strong>
          &middot; <span class="rate-status-badge under-review">Under Review</span>
-         &middot; 1 recorded check
+         &middot; 2 recorded checks
          &middot; <a href="#rate-history">history</a>
         </p>
         <!-- /dc-evidence:meta -->
@@ -121,8 +121,12 @@
             <p>
                 Japan Customs — Zeikan — values every import on a CIF basis. Cost, insurance, and
                 freight together form the statutory valuation basis under Japan's Customs Tariff Law.
-                For general cargo from China, the MFN rate is 3.5% across most categories: consumer
-                electronics, industrial components, tools, plastics, furniture, and household goods.
+                There is no 3.5% line in the Japanese schedule. What the tariff actually shows is a
+                two-tier pattern: Chapter 85 electronics and Chapter 94 furniture clear at or near zero
+                (98% of chapter 85's declarable lines read Free, 78% of chapter 94's), while apparel is
+                the expensive half — Chapter 61 knitwear averages 10.1% and Chapter 62 woven garments
+                8.2%. The 3.5% this calculator uses is a blended lane rate across that mix, and it only
+                holds while apparel stays around a third of the shipment by value.
             </p>
             <p>
                 Duty is calculated first, then added to CIF to form the consumption tax base. Japan's
@@ -166,10 +170,12 @@
 
             <h2>Key HS Chapters for Chinese General Cargo into Japan</h2>
             <p>
-                Japan classifies imports under 9-digit HS codes. Chapter 85 (electronics) ranges from
-                0% for ITA-covered semiconductors and computers to 3.5% for consumer accessories.
-                Chapter 84 (machinery, engines, industrial equipment) runs 0–3.5%, with many lines
-                already at zero under RCEP or the WTO ITA.
+                Japan classifies imports under 9-digit HS codes. Chapter 85 (electronics) is close to
+                free across the board — 289 of its 295 declarable lines read Free in the 2026 schedule,
+                and 5.8% is the highest rate anywhere in the chapter. Chapter 84 (machinery, engines,
+                industrial equipment) is similarly low, with many lines already at zero under RCEP or
+                the WTO ITA. The rates that actually bite sit in Chapters 61 and 62, where knitwear runs
+                10–11% and woven garments 8–9%, with a 13.4% ceiling.
             </p>
             <p>
                 Chapters 61 and 62 — apparel, knitted and non-knitted — are steeper: Japan's textile
@@ -263,7 +269,7 @@
 
             <div class="trade-tip"><span class="tip-label">PSE certification — do not skip it</span><br>Japan requires PSE (Product Safety of Electrical) certification for many electronics and appliances. This is separate from customs clearance. Ship without it and your goods get held — duty payment or not. <a href="/china-to-us-electronics">US electronics import is simpler →</a></div>
 
-<!-- dc-example -->
+                        <!-- dc-example -->
         <h2 id="worked-example">A worked example: general cargo into Japan</h2>
         <p>400 units at ¥7,000 FOB, shipped to Yokohama.</p>
         <div class="table-scroll">
@@ -291,8 +297,10 @@
 
             <h3>What is the actual duty rate for Chinese goods shipped to Japan?</h3>
             <p>
-                The average MFN rate on general cargo from China is 3.5%, covering consumer electronics
-                accessories, household goods, tools, plastics, furniture, and industrial components.
+                Weighted across the mix that moves in this lane — electronics and furniture at roughly
+                zero, apparel at 8–10% — the average works out to 3.5%. No individual tariff line
+                carries 3.5%: it is a lane average, not a heading, so treat it as a planning number and
+                substitute your own HS code's rate before you file.
                 Electronics often enter at 0% under the WTO Information Technology Agreement, zeroing
                 out semiconductors, computers, and telecom equipment. Apparel and textiles run higher,
                 typically 5% to 12% by garment type. Check your 9-digit HS code — Japan Customs
@@ -339,15 +347,16 @@
 
                                             
 
-                <!-- dc-evidence:history -->
+                                <!-- dc-evidence:history -->
         <h2 id="rate-history">How this rate has been checked</h2>
-        <p>The single recorded check on this lane. The wording is kept as it was written in the rate database rather than paraphrased here.</p>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
         <div class="table-scroll">
         <table class="rate-history-table">
         <thead>
             <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
         </thead>
         <tbody>
+            <tr><td>2 Dec 2026</td><td>3.5% <small>no change</small></td><td>Rate held at 3.5%, but the basis is now documented. Sampled the 2026-10-31 Japan Customs schedule line by line: chapter 61 knitwear mean 10.10% / median 10.90% (n=79), chapter 62 woven garments mean 8.17% (n=25), chapter 85 electronics 289 of 295 lines Free with a 5.8% ceiling, chapter 94 furniture 78% Free. No line anywhere in those chapters carries 3.5%, so the figure is a lane blend that assumes apparel at roughly one third of value (0.35 x 9.63 + 0.65 x 0.20 = 3.50). Copy wording updated to say so instead of claiming "3.5% across most categories".</td></tr>
             <tr><td>15 Jul 2026</td><td>3.5% <small>first record</small></td><td>RCEP tariff reductions progressing. Japan Customs 2026 tariff schedule verified.</td></tr>
         </tbody>
         </table>
@@ -436,10 +445,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=e17996f"></script>
-    <script src="main.js?v=e17996f"></script>
-    <script src="sw-register.js?v=e17996f"></script>
-    <script src="analytics.js?v=e17996f" defer></script>
-    <script src="next-step.js?v=e17996f" defer></script>
+    <script src="rate-data.js?v=ecc0ae2"></script>
+    <script src="main.js?v=ecc0ae2"></script>
+    <script src="sw-register.js?v=ecc0ae2"></script>
+    <script src="analytics.js?v=ecc0ae2" defer></script>
+    <script src="next-step.js?v=ecc0ae2" defer></script>
 </body>
 </html>

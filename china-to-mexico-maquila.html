@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="China to Mexico Manufacturing Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty on Chinese manufacturing inputs to Mexico. 15% duty, 16% IVA, IMMEX deferral, nearshoring math.">
-    <link rel="stylesheet" href="style.css?v=e17996f">
+    <link rel="stylesheet" href="style.css?v=ecc0ae2">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-mexico-maquila.jpg?v=b4cc818">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -185,7 +185,7 @@
                 <h2>Nearshoring Math — China &rarr; Mexico &rarr; US vs China &rarr; US Direct</h2>
                 <p>The comparison that matters: Chinese components &rarr; Mexican maquiladora &rarr; US finished goods (under <code>USMCA</code> at 0% duty) vs Chinese finished goods &rarr; US directly (<code>MFN</code> + Section 301). The Mexico route adds logistics complexity and MXN-level broker and customs costs, but saves the Section 301 hit on the US-leg import.</p>
                 <p>On the Mexico leg, <code>IMMEX</code> eliminates the 15% duty and defers the 16% <code>IVA</code>. On the US leg, <code>USMCA</code> eliminates the US duty if the finished good meets origin rules — and the maquiladora's value-add (assembly labor, Mexican-sourced components) counts toward the regional value content threshold. Total tariff cost through the Mexico route: effectively zero, plus broker fees on both sides.</p>
-                <p>Total tariff through the China-direct route: <code>MFN</code> base rate (anywhere from 0% for electronics to 16.5% for apparel) plus Section 301 surcharge (7.5%–25% depending on the list). For goods on Section 301 Lists 1 or 2 (25%), the Mexico route can save 25+ percentage points on tariffs. That differential, multiplied across container volumes, is the economic engine driving the nearshoring boom. For List 3 and 4A goods (7.5%), the savings are smaller and the added logistics complexity may not justify the switch.</p>
+                <p>Total tariff through the China-direct route: <code>MFN</code> base rate (anywhere from 0% for electronics to 16.5% for apparel) plus Section 301 surcharge (7.5%–25% depending on the list). For goods on Section 301 Lists 1, 2 or 3 (25%), the Mexico route can save 25+ percentage points on tariffs. That differential, multiplied across container volumes, is the economic engine driving the nearshoring boom. For List 4A goods (7.5%), the savings are smaller and the added logistics complexity may not justify the switch.</p>
                 <p>Run both sides: use this calculator to model the Mexico-leg landed cost, then use our <a href="/china-to-us-electronics">China-to-US calculators</a> to model the direct route. Compare. The spreadsheet doesn't lie.</p>
                 <p>One more thing worth modelling: the fixed costs. A Mexican maquiladora operation carries overhead that a direct-from-China e-commerce model doesn't: <code>IMMEX</code> compliance staff, <code>SAT</code> filing costs, <code>Anexo 24</code> system maintenance, bonding premiums, and the broker relationship. These fixed costs run roughly MXN 25,000–80,000 per month for a small-to-midsize operation. If you're running 20 containers a month, the per-unit burden is negligible. If you're running 2 containers a month, the fixed-cost overhead can eat most of the tariff savings. The breakeven volume varies by product category and Section 301 exposure, but as a rough heuristic: below 5–10 containers per month, the Mexico route is harder to justify on pure cost grounds. Above that threshold, the tariff arbitrage wins cleanly.</p>
                 <p>Also worth noting: the <code>USMCA</code> itself is up for review in 2026. The agreement includes a 16-year sunset clause with a mandatory joint review. While full termination is unlikely, the review process creates uncertainty about whether the 0% <code>USMCA</code> rate on Mexico-origin goods survives unchanged. Importers with multi-year supply contracts should model a worst-case scenario where the US-leg duty reverts to <code>MFN</code>. Even with US <code>MFN</code> rates on the US leg, the Mexico route often still beats China-direct when Section 301 is factored in. But the margin narrows, and the fixed costs of the maquiladora operation become a larger share of the total. Build the sensitivity analysis into your model.</p>
@@ -198,7 +198,7 @@
 
                 <p style="margin-top:20px;"><a href="/">&larr; Back to All Calculators</a> &nbsp;|&nbsp; See also: <a href="/de-minimis-value-guide">De Minimis Value Guide</a> &nbsp;|&nbsp; <a href="/china-to-us-electronics">All China-to-US Calculators</a></p>
 
-<!-- dc-example -->
+                        <!-- dc-example -->
         <h2 id="worked-example">A worked example: manufacturing parts into Mexico</h2>
         <p>2,000 manufacturing components at MX$240 FOB, shipped to Manzanillo for a maquila line.</p>
         <div class="table-scroll">
@@ -242,7 +242,7 @@
                 There is no low-value parcel channel comparable to the old US Section 321 or EU €150 regimes.</p>
 
                 <h3>Should I ship from China direct to the US, or through a Mexican maquiladora?</h3>
-                <p>Run the total landed cost comparison. China direct: pay <code>MFN</code> base rate + Section 301 (if applicable) + US brokerage and fees. Mexico route: pay Mexican broker fees + zero duty under <code>IMMEX</code> + zero US duty under <code>USMCA</code> (if origin rules are met). For Section 301 List 1 and 2 goods at 25%, the Mexico route usually wins decisively. For List 3 and 4A goods at 7.5%, the savings are smaller and the added logistics complexity and working-capital requirements may not justify the switch. Model both routes with real numbers before committing.</p>
+                <p>Run the total landed cost comparison. China direct: pay <code>MFN</code> base rate + Section 301 (if applicable) + US brokerage and fees. Mexico route: pay Mexican broker fees + zero duty under <code>IMMEX</code> + zero US duty under <code>USMCA</code> (if origin rules are met). For Section 301 Lists 1, 2 and 3 goods at 25%, the Mexico route usually wins decisively. For List 4A goods at 7.5%, the savings are smaller and the added logistics complexity and working-capital requirements may not justify the switch. Model both routes with real numbers before committing.</p>
 
                 <h3>What is <code>PROSEC</code> and how is it different from <code>IMMEX</code>?</h3>
                 <p><code>PROSEC</code> (Programas de Promoci&oacute;n Sectorial) is a separate program that allows reduced-duty imports of inputs used in specific priority sectors, even when finished goods are sold domestically. Unlike <code>IMMEX</code> (which defers duty to zero for re-export), <code>PROSEC</code> reduces <code>MFN</code> rates to 0%–5% on qualifying inputs regardless of where the finished good ends up. Key <code>PROSEC</code> sectors include automotive, electronics, aerospace, medical devices, and machinery. <code>PROSEC</code> and <code>IMMEX</code> are not mutually exclusive — a manufacturer can hold both registrations and use whichever is more advantageous per shipment.</p>
@@ -261,7 +261,7 @@
 
                 <h2>Related Duty Calculators</h2>
                 <ul class="content-list">
-                    <li><a href="/china-to-us-electronics">China to US Electronics Duty Calculator</a> — 2.5% base rate,
+                    <li><a href="/china-to-us-electronics">China to US Electronics Duty Calculator</a> — 1.1% blended MFN,
                     Section 301 exclusions, Section 321 suspended since August 2025</li>
                     <li><a href="/china-to-us-machinery">China to US Machinery Duty Calculator</a> — industrial equipment, automation components, and heavy machinery imports</li>
                     <li><a href="/china-to-us-plastics">China to US Plastics Duty Calculator</a> — raw resins, molded parts, plastic packaging from China</li>
@@ -277,7 +277,7 @@
 
                                             
 
-                <!-- dc-evidence:history -->
+                                <!-- dc-evidence:history -->
         <h2 id="rate-history">How this rate has been checked</h2>
         <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
         <div class="table-scroll">
@@ -377,10 +377,10 @@
     </footer>
 
 
-    <script src="rate-data.js?v=e17996f"></script>
-    <script src="main.js?v=e17996f"></script>
-    <script src="sw-register.js?v=e17996f"></script>
-    <script src="analytics.js?v=e17996f" defer></script>
-    <script src="next-step.js?v=e17996f" defer></script>
+    <script src="rate-data.js?v=ecc0ae2"></script>
+    <script src="main.js?v=ecc0ae2"></script>
+    <script src="sw-register.js?v=ecc0ae2"></script>
+    <script src="analytics.js?v=ecc0ae2" defer></script>
+    <script src="next-step.js?v=ecc0ae2" defer></script>
 </body>
 </html>
