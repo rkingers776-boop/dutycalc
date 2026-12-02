@@ -493,6 +493,64 @@ var RATE_DATABASE = {
   },
 
   // ── CHINA → GERMANY ────────────────────────────────────────
+
+  'vn-de-apparel': {
+    id: 'vn-de-apparel',
+    origin: 'Vietnam', destination: 'Germany',
+    category: 'Apparel & Footwear',
+    dutyRate: 0.0, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/vietnam-to-germany-apparel',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=VN, queried 2 Dec 2026 at SimDate 20261202. Ten lines over HS 61, 62, 64, 42 and 52; all ten carry a Viet Nam tariff preference under the EU-Vietnam FTA, nine at 0% and 62046231 at 1.5%.',
+    riskNote: 'Zero is conditional on a statement of origin. EVFTA uses a fabric-forward rule for Chapters 61 and 62 - cloth woven or knitted in Vietnam or the EU - so garments cut and sewn from imported fabric do not qualify. Without origin proof the MFN rate applies: 12% on garments, 16.8% on 64029998 synthetic footwear, 8% on leather footwear. One line stays above zero: 62046231 women-s woven cotton trousers at 1.5%.',
+    rateHistory: [
+      { date: '2026-12-02', dutyRate: 0.0, note: 'New corridor. Ten codes sampled through TARIC with Vietnam as origin; nine return a 0% preference and 62046231 returns 1.5%, giving a basket mean of 0.15% rounded to zero. MFN on the same lines averages 10.85%.' }
+    ]
+  },
+  'bd-de-apparel': {
+    id: 'bd-de-apparel',
+    origin: 'Bangladesh', destination: 'Germany',
+    category: 'Apparel & Home Textiles',
+    dutyRate: 0.0, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/bangladesh-to-germany-apparel',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=BD, queried 2 Dec 2026 at SimDate 20261202. Eight lines over HS 61, 62 and 63; all eight carry a Bangladesh tariff preference at 0% under the Everything But Arms arrangement, against an ERGA OMNES third country duty of 12%.',
+    riskNote: 'The preference is complete on this basket but it rests on least-developed-country status, not on a treaty - the EU grants a three-year transition after graduation, then the standard GSP rate applies. Origin is documented with a REX statement. The LDC rules allow a single transformation, so imported fabric does not disqualify a Bangladeshi garment, unlike the EVFTA fabric-forward test. Without the statement the full 12% MFN applies.',
+    rateHistory: [
+      { date: '2026-12-02', dutyRate: 0.0, note: 'New corridor. Eight codes across Chapters 61, 62 and 63 sampled with Bangladesh as origin; every one returns a 0% preference against 12% MFN, so the basket mean is zero with no gaps.' }
+    ]
+  },
+  'in-de-textiles': {
+    id: 'in-de-textiles',
+    origin: 'India', destination: 'Germany',
+    category: 'Textiles & Home Textiles',
+    dutyRate: 9.3, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/india-to-germany-textiles',
+    lastVerified: '2026-12-02',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=IN, queried 2 Dec 2026 at SimDate 20261202. Five lines over HS 52, 61, 62 and 63; four carry an India tariff preference at 9.6% against 12% MFN under standard GSP, while 52094200 carries no preference and stays at 8% MFN.',
+    riskNote: 'The 9.3% is a basket mean over the textile codes, not a legal rate, and the corridor is split by section: garments and home textiles get 9.6%, woven cotton fabric gets nothing because India has graduated from that section and pays 8% MFN. Claiming the preference needs a REX statement of origin and the GSP manufacture test, which is stricter than the LDC rule - Indian garments made from imported cloth generally do not qualify. GSP is unilateral and time-limited.',
+    rateHistory: [
+      { date: '2026-12-02', dutyRate: 9.3, note: 'New corridor. Five textile codes sampled with India as origin: 61091000, 62052000, 62046231 and 63023100 return a 9.6% preference against 12% MFN, 52094200 returns none at 8% MFN. Basket mean 9.28% rounded to 9.3%.' }
+    ]
+  },
   'cn-de': {
     id: 'cn-de',
     origin: 'China', destination: 'Germany',

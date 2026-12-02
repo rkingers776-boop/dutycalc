@@ -19,6 +19,11 @@
   "category": "guide",
   "v": "fc7442b"
  },
+ "bangladesh-to-germany-apparel": {
+  "title": "Bangladesh to Germany Apparel — 0% Under EBA, 19% VAT",
+  "category": "guide",
+  "v": "7dcad2e"
+ },
  "canada-to-us-duty": {
   "title": "Canada to US Duty — USMCA Zero Rate and Lumber AD",
   "category": "corridor",
@@ -294,6 +299,11 @@
   "category": "site",
   "v": "2486d90"
  },
+ "india-to-germany-textiles": {
+  "title": "India to Germany Textiles — GSP 9.6% vs 12% MFN",
+  "category": "corridor",
+  "v": "8e53a9b"
+ },
  "india-to-us-jewelry": {
   "title": "India to US Jewelry Duty? (Free & Instant Calculator)",
   "category": "corridor",
@@ -458,6 +468,11 @@
   "title": "VAT & GST Calculator — Tax on Duty-Paid CIF, 7 Markets",
   "category": "tool",
   "v": "b3f1b99"
+ },
+ "vietnam-to-germany-apparel": {
+  "title": "Vietnam to Germany Apparel — 0% Under EVFTA, 19% VAT",
+  "category": "corridor",
+  "v": "85dd6ca"
  },
  "vietnam-to-us-textiles": {
   "title": "Vietnam to US Apparel Duty? (Free & Instant Calculator)",
