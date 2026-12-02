@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://www.dutycalc.online/us-import-customs-guide</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>https://www.dutycalc.online/eu-to-us-duty</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -453,7 +453,7 @@
   <!-- 参考指南 -->
   <url>
     <loc>https://www.dutycalc.online/section-301-china-tariffs-guide</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -477,13 +477,13 @@
   </url>
   <url>
     <loc>https://www.dutycalc.online/section-122-tariffs-guide</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/section-232-tariffs-guide</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -581,7 +581,7 @@
   </url>
   <url>
     <loc>https://www.dutycalc.online/duty-stack-calculator</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -612,6 +612,13 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.dutycalc.online/section-301-forced-labour-tariffs</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
 </urlset>
