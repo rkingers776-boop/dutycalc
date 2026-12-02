@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-gcc-duty.jpg?v=228ce2d">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -77,8 +77,17 @@
 
         <header>
             <h1>China to Saudi Arabia &amp; UAE Import Duty</h1>
-            <p class="page-meta-line"><span class="meta-dot fresh" data-last-verified="2026-09-14"></span> GCC Common External Tariff · Verified September 2026</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 5 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <!-- ═══ Calculator: Saudi Arabia═══ -->
         <section class="calculator-section" data-duty-rate="5" data-vat-rate="15" data-deminimis="1000" data-currency="SAR" data-threshold-base="cif">
@@ -154,7 +163,31 @@
                 <h2>The part no landed-cost model sees: cash on delivery</h2>
                 <p>Every tariff number on this page assumes the buyer accepts the parcel. In the Gulf, that assumption is wrong about half the time. Cash on delivery still accounts for roughly 45–55% of Gulf e-commerce orders, and a COD parcel that's refused comes back on your freight bill with nothing collected — the duty and VAT you paid to clear it are a sunk cost. That's why experienced Gulf sellers price the refusal rate into the landed cost before they ever price the tariff. The <a href="/ddp-pricing-calculator">DDP pricing calculator</a> is built for exactly that: turning the duty-inclusive landed cost into a selling price that survives the returns. For the market side of the same decision — Saudi vs UAE entry order, COD pricing, localisation — the <a href="/gcc-ecommerce-market-guide">GCC market guide</a> covers what the tariff tables can't.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: general cargo into Saudi Arabia</h2>
+        <p>900 units at SAR 75.56 FOB, shipped to Jeddah.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>SAR 68,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>SAR 6,500.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>SAR 680.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>SAR 75,180.00</td></tr>
+            <tr><td>Customs duty (5%)</td><td>SAR 75,180.00 × 5%</td><td>SAR 3,759.00</td></tr>
+            <tr><td>VAT (15%)</td><td>(SAR 75,180.00 + duty) × 15%</td><td>SAR 11,840.85</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>SAR 90,779.85</strong></td></tr>
+            <tr><td>Per unit</td><td>SAR 90,779.85 ÷ 900 pieces</td><td>SAR 100.87</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The low-value threshold on this corridor is SAR 1,000. At SAR 75,180.00 the consignment is far above it, so a full declaration applies &mdash; a threshold is not a per-item allowance.</p>
+        <p>The GCC common tariff is a flat 5% on most goods, which makes it one of the simplest bills in this set — the difficulty is not the rate but the conformity route. SABER certification and the product certificate of conformity are conditions of clearance, and goods that fail them are not assessed at a higher rate, they are simply not released. The UAE differs in two ways worth knowing: Dubai keeps its own AED 1,000 threshold for cross-border e-commerce parcels, and its VAT is 5% rather than Saudi Arabia's 15% — so the same consignment clears for materially less on the other side of the peninsula.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Is the GCC import duty really a flat 5% for everything?</h3>
                 <p>Mostly, but not universally. 5% is the common external tariff for most manufactured goods; staples and medicines are zero, tobacco and alcohol carry heavy excise, and Saudi Arabia adds 12–20% protective duty on goods competing with local production. Always confirm your HS code against ZATCA (Saudi) or the UAE's tariff tool before committing to the 5% assumption.</p>
@@ -172,7 +205,28 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on both lanes this page covers, newest first. Where the recorded rate moved, the difference is shown against the previous check on that same lane.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Lane</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>14 Sep 2026</td><td><a href="/china-to-gcc-duty">China → Saudi Arabia</a></td><td>5% <small>no change</small></td><td>Verified. GCC 5% tariff and 15% VAT unchanged. SABER requirement confirmed for consumer goods.</td></tr>
+            <tr><td>14 Sep 2026</td><td><a href="/china-to-gcc-duty">China → United Arab Emirates</a></td><td>5% <small>no change</small></td><td>Verified. 5% duty and 5% VAT unchanged. AED 1,000 Dubai e-commerce de minimis confirmed.</td></tr>
+            <tr><td>3 Aug 2026</td><td><a href="/china-to-gcc-duty">China → United Arab Emirates</a></td><td>5% <small>no change</small></td><td>Dubai Customs Notice 16/2026 raised the cross-border e-commerce duty-free threshold from AED 300 to AED 1,000.</td></tr>
+            <tr><td>1 Jul 2025</td><td><a href="/china-to-gcc-duty">China → Saudi Arabia</a></td><td>5% <small>first record</small></td><td>Saudi VAT stable at 15% since July 2020 increase.</td></tr>
+            <tr><td>1 Mar 2023</td><td><a href="/china-to-gcc-duty">China → United Arab Emirates</a></td><td>5% <small>first record</small></td><td>De minimis reverted to GCC-wide AED 980 after the brief AED 300 period.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.gcc-sg.org/en-us/Pages/default.aspx" target="_blank" rel="noopener noreferrer">GCC General Secretariat</a> &mdash; the GCC common customs tariff and the unified customs law</li>
@@ -254,9 +308,9 @@
         </div>
     </footer>
 
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

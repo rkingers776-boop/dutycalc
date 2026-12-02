@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="China to US Apparel Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty on clothing shipped from China to the US. 16.5% base tariff plus the 12.5% Section 301 forced-labour layer, with Section 321 de minimis suspended since 29 August 2025.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-us-clothing.jpg?v=37c1726">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -79,6 +79,16 @@
             <h1>China to US Apparel Duty Calculator</h1>
             <p>Free instant estimator for clothing, textiles, and fashion imports from China — duty, landed cost, and all the fine print in one place</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 4 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <!-- ═══ Ad slot 1: above the calculator═══ -->
         <div class="trade-tip"><span class="tip-label">This lane is under active review</span><br><strong>Section 301 exclusions for Chinese apparel are up for renewal.</strong> USTR took public comments on this round through July 15, 2026. If your product line depends on a specific exclusion, watch the Federal Register notice that follows &mdash; that is where the next round is announced. <a href="/section-301-china-tariffs-guide">Read the full Section 301 breakdown →</a></div>
@@ -180,7 +190,32 @@
                 <p>The commercial invoice must show, in English: seller and buyer names and addresses, a detailed description of each garment (including fiber content, knit/woven construction, and gender), quantity, unit value, total value, and the country of origin. Vague descriptions like "clothing" or "garments" are a red flag — CBP will hold the shipment until you provide a proper description. Write "100% cotton men's knitted t-shirts" not "shirts."</p>
                 <p>For the HTS classification, you need the full 10-digit code. If you're unsure, hire a licensed customs broker — the broker's fee ($75-$200 per entry) is almost always cheaper than the penalty for a misclassification audit. Brokers also know which categories are under Section 301, which have active anti-dumping orders, and which qualify for special programs like the Generalized System of Preferences (though China is not a GSP beneficiary).</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: 2,400 garments into the US</h2>
+        <p>A mixed order of cotton and synthetic tops: 2,400 pieces at an average $7.50 FOB, $18,000 on the commercial invoice, shipping as one LCL consignment.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$18,000.00</td></tr>
+            <tr><td>MFN duty (16.5%)</td><td>$18,000.00 × 16.5%</td><td>$2,970.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$18,000.00 × 12.5%, additive</td><td>$2,250.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$18,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$62.35</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$18,000.00 × 0.125%, ocean cargo</td><td>$22.50</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$5,304.85</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$2,580.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$25,884.85</strong></td></tr>
+            <tr><td>Per unit</td><td>$25,884.85 ÷ 2,400 pieces</td><td>$10.79</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>Additive means the two rates are separate charges on the same value, not a blended rate. Cutting the factory price by 10% cuts both lines by 10% — but moving the goods to a country with a trade agreement only removes the MFN line. The Section 301 layer is applied by origin of the action, not by tariff preference, so a 0% MFN rate under a free trade agreement still leaves the full 301 percentage payable.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What is the duty rate for clothing shipped from China to the US?</h3>
                 <p>For most common garments the composite rate is around <strong>16.5%</strong>, but the actual MFN range is wide — 12% to 32% depending on the garment type, fiber, and construction.</p>
@@ -209,7 +244,27 @@
         <!-- ═══ Ad slot 3: above the footer═══ -->
         
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>16.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>16.5% <small>no change</small></td><td>Verified against USITC 2026 HTS Revision 6. No change.</td></tr>
+            <tr><td>15 Sep 2025</td><td>16.5% <small class="up">+0.5 pp</small></td><td>Section 301 exclusions for certain cotton knit tops reinstated; net rate unchanged for most categories.</td></tr>
+            <tr><td>1 Jan 2024</td><td>16% <small>first record</small></td><td>MFN rate adjusted upward 0.5 pp on woven cotton garments (HTS 6205.20).</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -295,10 +350,10 @@
     </footer>
 
     <!-- Load the calculation engine and rate database -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

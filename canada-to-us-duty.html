@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Canada to US Customs Duty — USMCA, Lumber AD/CVD &amp; 2026 Tariff Guide">
     <meta name="twitter:description" content="How Canadian goods clear US customs. USMCA zero-duty rules, softwood lumber AD/CVD, energy exemptions, auto parts origin requirements.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <style>
         .pg-hd { margin: 48px 0 20px; }
         .pg-hd h1 { font-size: 2rem; margin-bottom: 8px; }
@@ -104,6 +104,16 @@
             <div class="c"><b>USMCA</b><span>Governing FTA (since Jul 2020)</span></div>
         </div>
     </div>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 3 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
     <div class="calculator-card" data-duty-rate="3.5" data-vat-rate="0" data-deminimis="0" data-duty-surcharge="10" data-layer-note="Includes the Section 301 forced-labour duty: +10% on top of the base rate (in force 24 July 2026).">
         <h3>Canada → US Customs Duty Estimator</h3>
@@ -202,7 +212,32 @@
             <a href="/taiwan-to-us-semiconductors" style="display:inline-block;padding:8px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:6px;font-size:.85rem;font-weight:500;color:#1E293B;">Taiwan → US Semiconductors</a>
         </div>
 
-        <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: Canadian lumber and parts into the US</h2>
+        <p>45 bundles and pallets of softwood lumber and automotive parts, $27,000, crossing by ocean from Halifax.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$27,000.00</td></tr>
+            <tr><td>MFN duty (3.5%)</td><td>$27,000.00 × 3.5%</td><td>$945.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$27,000.00 × 10%, additive</td><td>$2,700.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$27,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$93.53</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$27,000.00 × 0.125%, ocean cargo</td><td>$33.75</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$3,772.28</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$3,170.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$33,942.28</strong></td></tr>
+            <tr><td>Per unit</td><td>$33,942.28 ÷ 45 pieces</td><td>$754.27</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>USMCA would make most of this duty-free, but softwood lumber sits outside the agreement in practice — it is subject to AD/CVD orders, and those are not tariff preferences that USMCA can waive. The 301 band compounds the problem: it is additive, so an origin claim that zeroes the 3.5% MFN still leaves 10% payable.</p>
+        <!-- /dc-example -->
+
+                <h2>Frequently Asked Questions</h2>
         <h3>Do most Canadian goods pay US customs duty?</h3>
         <p>No. Under USMCA, the overwhelming majority of goods that originate in Canada enter the United States with <strong>zero duty</strong>. The main exceptions: softwood lumber (AD/CVD), steel and aluminum under Section 232 — which applies to Canada at full rate since the country quotas were revoked in March 2025 — and certain agricultural TRQ products. File the USMCA origin certification. Products manufactured outside North America and transshipped through Canada do not qualify — they pay the MFN rate of the actual country of origin.</p>
 
@@ -218,7 +253,26 @@
         <p style="margin-top:36px;"><a href="/">&larr; Back to All Calculators &amp; Corridors</a></p>
     </article>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>3.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>26 Jul 2026</td><td>3.5% <small>no change</small></td><td>Verified. 3.5% default MFN. USMCA-qualifying goods: 0%. Softwood lumber AD/CVD unchanged in latest DOC review.</td></tr>
+            <tr><td>1 Jan 2025</td><td>3.5% <small>first record</small></td><td>USMCA Year 5 — full auto RVC rules now in effect.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-182/subpart-A/section-182.1" target="_blank" rel="noopener noreferrer">19 CFR &sect; 182.1</a> &mdash; USMCA rules-of-origin definitions and the de minimis allowance</li>
@@ -303,10 +357,10 @@
         </div>
     </footer>
 
-<script src="rate-data.js?v=0465ff8"></script>
-<script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+<script src="rate-data.js?v=4557b70"></script>
+<script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-france-customs.jpg?v=517cea5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,6 +78,16 @@
             <h1>China to France Freight Duty Calculator</h1>
             <p class="subtitle">Estimate TARIC duties, 20% TVA, and Douane clearance charges on e-commerce cargo from China to France — free, instant, no sign-up.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <div class="calculator-card" data-duty-rate="4.5" data-vat-rate="20" data-deminimis="0" data-currency="EUR" data-vat-deminimis="0" data-threshold-base="cif" data-low-value-flat="3" data-low-value-ceiling="150" data-layer-note="EU low-value rule from 1 July 2026: a flat €3 per item replaces duty on consignments up to €150. One item assumed.">
@@ -155,7 +165,30 @@
                 <h2>French Product Compliance Requirements</h2>
                 <p>CE marking is mandatory for electronics. EN 71 applies to toys. Textiles need fiber composition labels in French (&eacute;tiquetage de composition). The DGCCRF actively monitors e-commerce imports and can seize non-compliant goods on the spot. Packaging waste rules: if you ship into France commercially, you may need to register with <strong>Citeo</strong>, the eco-contributor scheme. Since 2022, all consumer products sold in France must carry the <strong>Triman recycling logo</strong> and sorting instructions on the packaging.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: general e-commerce cargo into France</h2>
+        <p>1,200 mixed e-commerce units at €10.83 FOB, consolidated into one entry.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>€13,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>€1,500.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>€130.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>€14,630.00</td></tr>
+            <tr><td>Customs duty (4.5%)</td><td>€14,630.00 × 4.5%</td><td>€658.35</td></tr>
+            <tr><td>Import VAT (20%)</td><td>(€14,630.00 + duty) × 20%</td><td>€3,057.67</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>€18,346.02</strong></td></tr>
+            <tr><td>Per unit</td><td>€18,346.02 ÷ 1,200 pieces</td><td>€15.29</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>This is the corridor that shows the €150 change most clearly: at €14,630 the consignment was always going to be dutiable, but the parcels inside it would previously have entered free if split below €150 and declared correctly. Since 1 July 2026 splitting no longer helps — the relief is replaced by a €3 per-item charge, so the arithmetic no longer rewards fragmentation.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate from China to France?</h3>
                 <p>The average TARIC rate is <strong>4.5%</strong> for general e-commerce goods. Actual rates range from 0% (ITA electronics) to 12% (certain textiles). The 4.5% figure is a realistic blended estimate — it won't be exact for every HS code, but it's close enough for most shipment planning.</p>
@@ -173,7 +206,25 @@
             <div class="trade-tip"><span class="tip-label">CDG airport clearance times</span><br>Charles de Gaulle handles the bulk of Chinese e-commerce parcels into the EU. Clearance at CDG is generally faster than at German or Dutch ports for air freight — but ground-handling fees are higher. <a href="/china-to-netherlands-hub">Rotterdam offers bonded warehousing →</a></div>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>4.5% <small>no change</small></td><td>Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>4.5% <small>first record</small></td><td>Verified. EU TARIC uniform external tariff unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://taxation-customs.ec.europa.eu/ioss_en" target="_blank" rel="noopener noreferrer">European Commission &mdash; Import One Stop Shop</a> &mdash; the &euro;150 IOSS threshold and the deemed-supplier rule</li>
@@ -256,10 +307,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

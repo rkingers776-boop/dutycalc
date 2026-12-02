@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Mexico to US Customs Duty — USMCA Auto &amp; Maquiladora Guide (2026)">
     <meta name="twitter:description" content="USMCA auto parts origin rules, IMMEX framework, fresh produce seasonal tariffs, and the nearshoring playbook for Mexican exporters.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <style>
         .pg-hd { margin: 48px 0 20px; }
         .pg-hd h1 { font-size: 2rem; margin-bottom: 8px; }
@@ -105,6 +105,16 @@
         </div>
     </div>
 
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 3 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
+
     <div class="calculator-card" data-duty-rate="4.0" data-vat-rate="0" data-deminimis="0" data-duty-surcharge="10" data-layer-note="Includes the Section 301 forced-labour duty: +10% on top of the base rate (in force 24 July 2026).">
         <h3>Mexico → US Customs Duty Estimator</h3>
         <p class="card-desc">Defaults to 4.0% — a reasonable average MFN rate for manufactured goods that don't meet USMCA origin rules. Most Mexican-made goods qualify for zero. Goods assembled in Mexico from non-North American components may not. Enter values in USD.</p>
@@ -187,7 +197,32 @@
             <a href="/us-to-canada-duty" style="padding:8px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:6px;font-size:.85rem;font-weight:500;color:#1E293B;">US → Canada Duty</a>
         </div>
 
-        <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: Mexican wiring harnesses into the US</h2>
+        <p>1,800 wiring harnesses and electronic assemblies at $18.33 FOB, shipped from Veracruz.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$33,000.00</td></tr>
+            <tr><td>MFN duty (4%)</td><td>$33,000.00 × 4%</td><td>$1,320.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$33,000.00 × 10%, additive</td><td>$3,300.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$33,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$114.31</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$33,000.00 × 0.125%, ocean cargo</td><td>$41.25</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$4,775.56</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$3,530.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$41,305.56</strong></td></tr>
+            <tr><td>Per unit</td><td>$41,305.56 ÷ 1,800 pieces</td><td>$22.95</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>The same asymmetry as Canada: USMCA can zero the 4% MFN line, and the 10% forced-labour band remains payable because it is additive and assessed by origin. Nearshoring shortens the freight leg and removes most of the MFN duty, but the band is now the floor cost of importing from any of the sixty economies it covers.</p>
+        <!-- /dc-example -->
+
+                <h2>Frequently Asked Questions</h2>
         <h3>Do Mexican goods pay US customs duty?</h3>
         <p>Most do not. USMCA-qualifying goods enter at <strong>zero duty</strong> — vehicles, auto parts, electronics, medical devices, produce. Exceptions: products with predominantly non-North American content not substantially transformed in Mexico, steel/aluminum that triggers Section 232 quotas (currently exempted), and a small number of seasonal agricultural items.</p>
 
@@ -209,7 +244,26 @@
         <p style="margin-top:36px;"><a href="/">&larr; Back to All Calculators &amp; Corridors</a></p>
     </article>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>4% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>26 Jul 2026</td><td>4% <small>no change</small></td><td>Verified. 4.0% default MFN. USMCA auto RVC rules fully phased. Seasonal produce rates unchanged for 2026.</td></tr>
+            <tr><td>1 Jun 2025</td><td>4% <small>first record</small></td><td>CBP intensified Mexico nearshoring origin audits. Enforcement actions on electronics and solar products.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-182/subpart-A/section-182.1" target="_blank" rel="noopener noreferrer">19 CFR &sect; 182.1</a> &mdash; USMCA rules-of-origin definitions and the de minimis allowance</li>
@@ -293,10 +347,10 @@
         </div>
     </footer>
 
-<script src="rate-data.js?v=0465ff8"></script>
-<script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+<script src="rate-data.js?v=4557b70"></script>
+<script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

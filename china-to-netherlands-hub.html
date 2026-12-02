@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-netherlands-hub.jpg?v=57b9275">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,6 +78,16 @@
             <h1>China to Netherlands Distribution Hub Duty Calculator</h1>
             <p class="subtitle">Estimate TARIC duties, 21% BTW, and Douane clearance charges on cargo from China through Rotterdam — Europe's largest port — free, instant, no sign-up.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <div class="calculator-card" data-duty-rate="3.5" data-vat-rate="21" data-deminimis="0" data-currency="EUR" data-vat-deminimis="0" data-threshold-base="cif" data-low-value-flat="3" data-low-value-ceiling="150" data-layer-note="EU low-value rule from 1 July 2026: a flat €3 per item replaces duty on consignments up to €150. One item assumed.">
@@ -154,7 +164,30 @@
                 <p>The Netherlands enforces EU product safety rules through the <strong>NVWA (Nederlandse Voedsel- en Warenautoriteit)</strong>. Standard EU requirements apply: <strong>CE marking</strong> for electronics and machinery, <strong>REACH</strong> chemical compliance, and <strong>RoHS</strong> for electrical and electronic equipment. The EMC Directive (2014/30/EU) and Low Voltage Directive (2014/35/EU) are the two most commonly enforced directives for consumer electronics entering through Rotterdam. For toys, EN 71 testing and CE marking are mandatory.</p>
                 <p>Dutch packaging rules: companies placing packaged goods on the Dutch market must register with <strong>Verpact</strong> (formerly Afvalfonds Verpakkingen), the producer responsibility organization for packaging waste. Registration triggers an annual packaging levy based on the weight and material type of packaging you place on the Dutch market. <strong>WEEE registration</strong> is mandatory for electronics importers through Stichting OPEN. The Dutch are particularly active on sustainability enforcement — expect scrutiny on packaging composition claims and recyclability statements. The NVWA has been ramping up e-commerce import inspections since 2025, particularly on consumer electronics and toys entering through Rotterdam and Schiphol. Non-compliant goods can be detained at the border, re-exported, or destroyed at the importer's expense.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: a consolidated container through Rotterdam</h2>
+        <p>1,000 units of bulk cargo at €31 FOB, cleared at Rotterdam as the point of first entry into the union.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>€31,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>€3,300.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>€310.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>€34,610.00</td></tr>
+            <tr><td>Customs duty (3.5%)</td><td>€34,610.00 × 3.5%</td><td>€1,211.35</td></tr>
+            <tr><td>Import VAT (21%)</td><td>(€34,610.00 + duty) × 21%</td><td>€7,522.48</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>€43,343.83</strong></td></tr>
+            <tr><td>Per unit</td><td>€43,343.83 ÷ 1,000 pieces</td><td>€43.34</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>Dutch import VAT is 21% and, unusually, the Netherlands operates a licence to postpone import VAT to the periodic return rather than paying it at the border. That does not reduce the amount — the line above still applies — but it removes the cash-flow requirement, which on an entry of this size is the difference between finding five figures at the border and not.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Why ship Chinese goods through the Netherlands instead of directly to Germany or France?</h3>
                 <p>Rotterdam's infrastructure, Article 23 VAT deferral, competitive brokerage fees (€75–150 per entry vs. €150–300 in some other EU states), and rapid 1–2 day clearance make it the most cost-effective EU entry point. Once goods clear Dutch customs, they move freely to any EU country — so a shipment destined for German or French customers can enter through Rotterdam, clear once, and be trucked to its final destination without additional customs formalities. The Netherlands has also invested heavily in port automation and digital customs infrastructure: Rotterdam's ECT Delta terminal is among the most automated in the world, and the Port Community System (Portbase) integrates all logistics parties onto a single data platform. Dutch logistics providers offer integrated warehousing, pick-and-pack, and last-mile delivery across the EU, making the Netherlands the default EU market entry point for Chinese exporters at scale. For specific destination-country guides, see our <a href="/china-to-germany-customs">Germany</a> and <a href="/china-to-france-customs">France</a> calculators.</p>
@@ -173,7 +206,25 @@
             <div class="trade-tip"><span class="tip-label">21% BTW — plan for it</span><br>The Netherlands has the second-highest VAT in the EU. If you're shipping into Rotterdam but your end customer is in Germany, you can reclaim Dutch BTW — but the paperwork is not trivial. <a href="/import-vat-guide">How VAT works across all 7 markets →</a></div>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>3.5% <small>no change</small></td><td>Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>3.5% <small>first record</small></td><td>Verified. No changes to Netherlands-specific procedures.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://taxation-customs.ec.europa.eu/ioss_en" target="_blank" rel="noopener noreferrer">European Commission &mdash; Import One Stop Shop</a> &mdash; the &euro;150 IOSS threshold and the deemed-supplier rule</li>
@@ -256,10 +307,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

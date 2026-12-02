@@ -298,7 +298,9 @@
 
         var tier = getFreshnessTier(data.lastVerified);
         var tierLabel = tier === 'fresh' ? 'Verified' : (tier === 'stale' ? 'Due for review' : 'Rates may be outdated');
-        var statusClass = data.rateStatus;
+        // CSS ships .changed, .stable, .under-review — the DB value is 'changed-recently',
+        // so map it rather than emitting a class rule that does not exist.
+        var statusClass = data.rateStatus === 'changed-recently' ? 'changed' : data.rateStatus;
         var statusLabel = data.rateStatus === 'stable' ? 'Stable' :
                           (data.rateStatus === 'under-review' ? 'Under Review' : 'Recently Changed');
 

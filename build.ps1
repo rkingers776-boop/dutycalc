@@ -289,6 +289,29 @@ else
     Write-Host "  Social card check SKIPPED (python or script not found)" -ForegroundColor Yellow
 }
 
+# ── GATE 8: worked examples must still add up ───────────────────────────────
+# Each corridor page carries an invoice ledger generated from rate-data.js. The
+# ledger is the one place on the site where the arithmetic is visible to a
+# reader, so a wrong subtotal is worse than no table at all — and nothing else
+# checks it. This gate re-derives every line from rate-data.js and fails on a
+# mismatch, on a rate that drifted, on an MPF outside its band, and on a
+# #rate-history row that no longer matches the database.
+$mathScript = Join-Path (Split-Path $PSScriptRoot -Parent) '.workbuddy\assert_example_math.py'
+
+if ((Test-Path $mathScript) -and (Test-Path $pyExe)) {
+    & $pyExe $mathScript
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host ""
+        Write-Host "  BUILD FAILED - a worked example does not sit on top of rate-data.js (see above)." -ForegroundColor Red
+        Write-Host "===========================================" -ForegroundColor Cyan
+        exit 1
+    }
+}
+else
+{
+    Write-Host "  Worked example check SKIPPED (python or script not found)" -ForegroundColor Yellow
+}
+
 
 if ($errors -gt 0 -or $bomCount -gt 0 -or $bareCount -gt 0) {
     exit 1

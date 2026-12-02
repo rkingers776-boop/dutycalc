@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="US to Canada Customs Duty Calculator — 2026 Duty Estimator">
     <meta name="twitter:description" content="Calculate cross-border duty and GST on goods shipped from the US to Canada. USMCA zero-tariff rules, CBSA de minimis tiers, provincial tax breakdown.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/us-to-canada-duty.jpg?v=e3e6270">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -79,6 +79,16 @@
             <h1>US to Canada Customs Duty Calculator</h1>
             <p>Duty and tax estimator for cross-border shipments — USMCA tariff rules, federal GST, provincial taxes, and the real landed cost into Canada</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div class="trade-tip"><span class="tip-label">USMCA makes this lane straightforward</span><br><strong>Most US-origin goods enter Canada duty-free under USMCA.</strong> The 5% rate shown is for non-qualifying items. File the USMCA certificate of origin — it is one page and it saves the 5%. <a href="/china-to-canada-freight">China→Canada is much more expensive →</a></div>
 
@@ -176,7 +186,32 @@
                 <h2>Related Calculators</h2>
                 <p>For cross-border comparisons: our <a href="/china-to-canada-freight">China to Canada calculator</a> covers the non-USMCA lane (Chinese goods pay full MFN rates), and our <a href="/china-to-us-electronics">China to US Electronics</a> calculator shows the parallel US import regime for comparison.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: US goods into Canada</h2>
+        <p>500 units at C$32 FOB, shipped north under USMCA.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>C$16,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>C$1,700.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>C$160.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>C$17,860.00</td></tr>
+            <tr><td>Dutiable base</td><td>goods value only &mdash; this market assesses duty on FOB</td><td>C$16,000.00</td></tr>
+            <tr><td>Customs duty (5%)</td><td>C$16,000.00 × 5%</td><td>C$800.00</td></tr>
+            <tr><td>GST (5%)</td><td>(C$17,860.00 + duty) × 5%</td><td>C$933.00</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>C$19,593.00</strong></td></tr>
+            <tr><td>Per unit</td><td>C$19,593.00 ÷ 500 pieces</td><td>C$39.19</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The low-value threshold on this corridor is C$20. At C$17,860.00 the consignment is far above it, so a full declaration applies &mdash; a threshold is not a per-item allowance.</p>
+        <p>USMCA makes most of this duty-free, and the 5% shown is what applies when origin cannot be supported — a supplier declaration is the usual gap. GST at 5% is charged either way on the duty-inclusive value, so an origin claim saves the duty and never the tax.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Do US goods shipped to Canada pay import duty?</h3>
                 <p>Most don't. USMCA eliminates tariffs on goods that meet the origin rules — at least 60% US/Canadian regional value content or wholly obtained in the US. For qualifying goods: <strong>0% duty</strong>.</p>
@@ -199,7 +234,25 @@
 
         
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>8 Sep 2026</td><td>5% <small>no change</small></td><td>Canada imposed 15/25/50% surtaxes on listed US-origin goods (United States Surtax Order 2026, CBSA Customs Notice 26-23). The surtax applies even below the de minimis threshold.</td></tr>
+            <tr><td>15 Jul 2026</td><td>5% <small>first record</small></td><td>Verified. USMCA preference rules unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-182/subpart-A/section-182.1" target="_blank" rel="noopener noreferrer">19 CFR &sect; 182.1</a> &mdash; USMCA rules-of-origin definitions and the de minimis allowance</li>
@@ -282,10 +335,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

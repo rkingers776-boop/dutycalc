@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/korea-to-us-electronics.jpg?v=df2845f">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -82,6 +82,16 @@
             floor. The old $800 de minimis threshold was suspended on 29 August 2025, so duty runs from the first
             dollar.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <section class="calculator-section">
@@ -167,7 +177,32 @@
                 <p>FCC certification for Korean electronics typically follows one of two paths: FCC Certification (for intentional radiators — phones, Wi-Fi, Bluetooth) or FCC Supplier's Declaration of Conformity (SDoC, for unintentional radiators — computer monitors, power supplies). An FCC-certified Korean product will carry an FCC ID (e.g., A3LSMG998U for a Samsung phone). You can verify any FCC ID on the FCC OET equipment authorization database at fcc.gov/oet/ea. For UL/ETL, look for the certification mark on the product label or request a copy of the test report from the supplier.</p>
                 <p>Electronics importers fall under CBP's Electronics Center of Excellence and Expertise (CEE) based in Los Angeles. The CEE provides specialized guidance for electronics classification and valuation. If your entry gets flagged for review, it may be routed to an electronics specialist at the CEE rather than a generalist at the local port — this can be faster for correctly classified, well-documented shipments.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: Korean memory modules into the US</h2>
+        <p>400 memory modules at $130 FOB, air-freighted. Under KORUS the MFN rate on these lines is zero, which is why this lane is the clearest illustration of what fill-to actually does.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$52,000.00</td></tr>
+            <tr><td>MFN rate for this line</td><td>0% &mdash; reference only</td><td>&mdash;</td></tr>
+            <tr><td>Forced-labour band, fill-to</td><td>12.5% &mdash; the higher of the two applies</td><td>&mdash;</td></tr>
+            <tr><td>Duty actually charged</td><td>$52,000.00 × 12.5%, not 0% + 12.5%</td><td>$6,500.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$52,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$180.13</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$6,680.13</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$3,320.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$62,000.13</strong></td></tr>
+            <tr><td>Per unit</td><td>$62,000.13 ÷ 400 pieces</td><td>$155.00</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>The KORUS rate is 0%. The forced-labour band is 12.5%. Fill-to takes the higher of the two, so this shipment pays 12.5% — $6,500 — despite qualifying for duty-free entry under a trade agreement the US signed. The preference is not reduced, it is absorbed. Sourcing elsewhere would change nothing unless the alternative origin sits in a lower band.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate for Korean electronics entering the US?</h3>
                 <p>0% for most products under the KORUS FTA. MFN rates are also 0% for the few categories where KORUS doesn't apply. ITA-covered products (phones, laptops, chips) are 0% even under MFN.</p>
@@ -191,7 +226,25 @@
             </section>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>0% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>0% <small>first record</small></td><td>Verified. KORUS FTA preference rules unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -277,10 +330,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

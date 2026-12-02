@@ -16,7 +16,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <link rel="canonical" href="https://www.dutycalc.online/de-minimis-value-guide">
 <meta property="og:image" content="https://www.dutycalc.online/og/de-minimis-value-guide.jpg?v=4274ab1">
 <meta property="og:image:width" content="1200">
@@ -78,6 +78,16 @@
             <h1>De Minimis Value Checker Guide</h1>
             <p>Understanding tax-free import thresholds around the world — and why they matter more than the duty rate itself</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge under-review">Under Review</span>
+         &middot; 1 recorded check
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <section class="seo-section">
@@ -143,7 +153,58 @@
             </section>
         </div>
 
-            <div class="dc-sources">
+                                            <!-- dc-example -->
+        <h2 id="worked-example">Two consignments, either side of the threshold</h2>
+        <p>The threshold is easier to understand from a pair than from a definition. Both consignments below are clothing into the UK, cleared on the same terms — one just under £135 of CIF value, one just over. What changes at the line is duty, and only duty.</p>
+        <h3>£120 &mdash; below the threshold</h3>
+                <div class="table-scroll">
+                <table class="fee-table">
+                <thead>
+                <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+                </thead>
+                <tbody>
+            <tr><td>Consignment value (CIF)</td><td>goods + freight + insurance</td><td>£120.00</td></tr>
+            <tr><td>Against the £135 threshold</td><td>below it</td><td>no duty</td></tr>
+            <tr><td>Customs duty</td><td>relieved at or below the threshold</td><td>£0.00</td></tr>
+            <tr><td>Import VAT (20%)</td><td>£120.00 × 20% &mdash; charged regardless of the threshold</td><td>£24.00</td></tr>
+            <tr><td><strong>Total at the border</strong></td><td>VAT only, no duty</td><td><strong>£24.00</strong></td></tr>
+                </tbody>
+                </table>
+                </div>
+        <h3>£400 &mdash; above the threshold</h3>
+                <div class="table-scroll">
+                <table class="fee-table">
+                <thead>
+                <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+                </thead>
+                <tbody>
+            <tr><td>Consignment value (CIF)</td><td>goods + freight + insurance</td><td>£400.00</td></tr>
+            <tr><td>Against the £135 threshold</td><td>above it</td><td>full declaration</td></tr>
+            <tr><td>Customs duty (12%)</td><td>£400.00 × 12%</td><td>£48.00</td></tr>
+            <tr><td>Import VAT (20%)</td><td>(£400.00 + duty) × 20%</td><td>£89.60</td></tr>
+            <tr><td><strong>Total at the border</strong></td><td>duty + VAT</td><td><strong>£137.60</strong></td></tr>
+                </tbody>
+                </table>
+                </div>
+        <p>The £24 VAT on the smaller consignment is the point most people get wrong. £135 is not a tax-free allowance — it is where duty stops being charged. VAT has run from the first pound since the UK abolished its £15 VAT relief in 2021, so a £120 parcel still produces a VAT bill, and a non-VAT-registered seller eats all of it. Crossing the line to £400 adds £48 of duty and, because VAT is then charged on duty too, a further £9.60 of VAT — the effective rate on the extra £280 of goods is higher than the headline rates suggest.</p>
+        <!-- /dc-example -->
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>The single recorded check on this lane. The wording is kept as it was written in the rate database rather than paraphrased here.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>15 Jul 2026</td><td>5% <small>first record</small></td><td>Global de minimis reform proposals tracked. US, EU, and UK all have active legislative proceedings.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://taxation-customs.ec.europa.eu/ioss_en" target="_blank" rel="noopener noreferrer">European Commission &mdash; Import One Stop Shop</a> &mdash; the &euro;150 IOSS threshold and the deemed-supplier rule</li>
@@ -224,9 +285,9 @@
             <p class="footer-github"><a href="https://github.com/rkingers776-boop/dutycalc" target="_blank" rel="noopener noreferrer" title="View source code on GitHub">&#128194; View on GitHub</a></p>
         </div>
     </footer>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

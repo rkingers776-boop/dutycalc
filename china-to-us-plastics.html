@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="China to US Plastics Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty on plastics shipped from China to the US. 6.5% base MFN, Section 301 List 2 at 25%, the 12.5% forced-labour layer, and no de minimis since 29 August 2025.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-us-plastics.jpg?v=d4ff7e2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,6 +78,16 @@
             <h1>China to US Plastics Duty Calculator</h1>
             <p>Free instant estimator for plastic resins, films, sheets, molded articles, and packaging from China — MFN rates, Section 301 List 2 at 25%, and real landed cost</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
         <div class="trade-tip"><span class="tip-label">Compliance trap for toys</span><br><strong>CPSIA certificates are mandatory for all children's products.</strong> CBP will detain a shipment at the port — even if the duty is paid correctly — if the testing paperwork isn't in order. <a href="/us-import-customs-guide">Read the US import clearance guide →</a></div>
         <div class="calculator-card" data-duty-rate="6.5" data-vat-rate="0" data-deminimis="0" data-duty-surcharge="12.5" data-layer-note="Includes the Section 301 forced-labour duty: +12.5% on top of the base rate (in force 24 July 2026).">
             <h3>China → US Plastics Duty Estimator</h3>
@@ -174,7 +184,32 @@
                 <p>This is especially relevant for plastics because so many imported resins and films become components of exported goods. A US molder who imports Chinese polypropylene resin, molds it into automotive connectors, and ships those connectors to a Mexican assembly plant can claim drawback on the original resin import. A packaging converter who imports Chinese polyethylene film, prints and converts it into retail bags, and exports the finished bags to Canada can do the same. The key requirements: you need to track the imported material through your manufacturing process (substitution drawback lets you use commercially interchangeable domestic material, which simplifies things), maintain records for three years, and file drawback claims within five years of import.</p>
                 <p>At a 31.5% combined duty rate, drawback recovery can be the difference between profit and loss on a plastics manufacturing operation. If you're paying six figures in Section 301 duties annually and exporting even a portion of your finished output, drawback is worth investigating. Talk to a customs attorney or a licensed drawback specialist — the paperwork is non-trivial but the refunds are real.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: 12,000 plastic toys into the US</h2>
+        <p>12,000 units at $0.80 FOB, packed 200 to a carton. Cheap per piece, so the fixed charges matter proportionally more than the ad valorem rate does.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$9,600.00</td></tr>
+            <tr><td>MFN duty (6.5%)</td><td>$9,600.00 × 6.5%</td><td>$624.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$9,600.00 × 12.5%, additive</td><td>$1,200.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$9,600.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$34.58</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$9,600.00 × 0.125%, ocean cargo</td><td>$12.00</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$1,870.58</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$1,546.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$13,016.58</strong></td></tr>
+            <tr><td>Per unit</td><td>$13,016.58 ÷ 12,000 pieces</td><td>$1.08</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>This is an entry where the MPF floor is close: 0.3464% of $9,600 is $33.25, just under the $34.58 minimum, so the minimum applies. The floor is not a rounding detail — on a small entry it is the difference between a fee that scales and a flat charge, and it makes splitting a shipment into two entries more expensive than filing one.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
                 <dl>
                     <dt><strong>What's the duty rate for plastics from China?</strong></dt>
                     <dd>6.5% MFN plus 25% Section 301 List 2, for a combined 31.5% on most plastic materials and articles under Chapter 39. Some specific HTS subheadings carry lower MFN rates — a handful are duty-free at 0% — but the 25% List 2 additional duty applies to essentially all Chinese-origin goods in Chapter 39 regardless of the base rate. The floor is 25% (for 0% MFN subheadings) and the ceiling is 31.5% (for 6.5% MFN subheadings). Either way, Section 301 dominates the bill.</dd>
@@ -216,7 +251,25 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>6.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>6.5% <small>first record</small></td><td>Verified. No change.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -300,10 +353,10 @@
             <p class="footer-github"><a href="https://github.com/rkingers776-boop/dutycalc" target="_blank" rel="noopener noreferrer" title="View source code on GitHub">&#128194; View on GitHub</a></p>
         </div>
     </footer>
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

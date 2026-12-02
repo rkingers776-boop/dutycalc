@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/us-to-germany-machinery.jpg?v=ae5e532">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -79,6 +79,16 @@
             <h1>US to Germany Machinery Duty Calculator</h1>
             <p>American industrial machinery exports to Germany face low TARIC MFN rates averaging just 1.7%, plus 19% German VAT (Einfuhrumsatzsteuer) on the CIF value. Standard Zoll customs clearance applies to all commercial machinery shipments entering Germany from the United States.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 3 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <p class="intro-note">Use the estimator below to calculate the total import cost on any US-manufactured industrial machine shipped to Germany. Enter the machinery value and shipping cost in EUR — the tool applies the 1.7% average TARIC MFN rate and 19% German VAT on the CIF-plus-duty base.</p>
@@ -160,7 +170,30 @@
 
             <div class="trade-tip"><span class="tip-label">19% EUSt is the biggest line item</span><br>On a €50,000 machinery shipment, German import VAT (19%) is about €9,500 — far more than the duty (1.7% = €850). Article 23 deferral is available for US importers too — if you are VAT-registered in Germany. <a href="/import-vat-guide">How import VAT works →</a></div>
 
-            <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: US machinery into Germany</h2>
+        <p>60 industrial machines at €400 FOB, shipped to Bremerhaven.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>€24,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>€2,500.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>€240.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>€26,740.00</td></tr>
+            <tr><td>Customs duty (1.7%)</td><td>€26,740.00 × 1.7%</td><td>€454.58</td></tr>
+            <tr><td>Import VAT (19%)</td><td>(€26,740.00 + duty) × 19%</td><td>€5,166.97</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>€32,361.55</strong></td></tr>
+            <tr><td>Per unit</td><td>€32,361.55 ÷ 60 pieces</td><td>€539.36</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>German MFN on machinery is low at 1.7% — among the lowest in this set — but the 19% VAT on the duty-inclusive value dominates the bill by an order of magnitude. For a VAT-registered German importer that VAT is recoverable and the true cost is 1.7%; for anyone else it is not, and the effective rate is over 20%. Same bill, two different answers depending on a registration you either have or do not.</p>
+        <!-- /dc-example -->
+
+                        <h2>Frequently Asked Questions</h2>
             <p>Quick answers to the most common questions from US machinery exporters shipping to Germany for the first time. For binding advice on your specific situation, consult a German customs broker or a Zollberater familiar with US-origin industrial equipment.</p>
 
             <h3>What's the duty rate for US machinery exported to Germany?</h3>
@@ -189,7 +222,26 @@
             <p><a href="/">&larr; Back to All Calculators</a></p>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>1.7% <small>no change</small></td><td>Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>1.7% <small class="down">&minus;1.3 pp</small></td><td>Verified against EU TARIC 2026. Rate corrected from 3.0% to 1.7% to match actual industrial machinery MFN rates.</td></tr>
+            <tr><td>15 Jul 2026</td><td>3% <small>first record</small></td><td>Prior verification. Rate was incorrect — 3.0% reflected medical devices, not industrial machinery.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://taxation-customs.ec.europa.eu/customs-4/calculation-customs-duties_en" target="_blank" rel="noopener noreferrer">European Commission &mdash; Calculation of customs duties</a> &mdash; the CIF duty base and how duty and import VAT stack in the EU</li>
@@ -272,10 +324,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

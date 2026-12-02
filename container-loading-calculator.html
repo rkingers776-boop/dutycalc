@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/container-loading-calculator.jpg?v=9621d9d">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -139,7 +139,25 @@
                 <h2>Pallets change the arithmetic</h2>
                 <p>If your cartons ride on pallets, stop using the carton math and use the pallet math. Standard pallets are 1200×1000 mm in North America and most of Asia, 1200×800 mm in much of Europe. A 20GP takes 10–11 GMA pallets on the floor, a 40GP about 21–25, and a 40HQ the same floor count with a taller stack — the <em>floor</em>, not the height, is the constraint for palletized cargo, and palletized loading typically runs 75–80% of theoretical capacity rather than 85%. If your buyer's destination uses the other pallet standard, your pallet count changes too, which is a conversation worth having before the factory picks the pallets, not after the container is staged.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">Dividing internal volume by carton volume does not give you the load</h2>
+        <p>A 40HQ holds 76 CBM and this carton is 0.096 CBM, so the arithmetic says 791 cartons. The container holds 600. The gap is not slack — it is the space a rigid carton cannot occupy once it has to sit in rows.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Container</th><th>Best orientation found</th><th>Cartons</th><th>CBM used</th><th>CBM available</th><th>Fill</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>20GP</td><td>0.60 along length, 0.40 across and up</td><td>225</td><td>21.6</td><td>33</td><td>65%</td></tr>
+            <tr><td>40HQ</td><td>0.60 along length, 0.40 across and up</td><td>600</td><td>57.6</td><td>76</td><td>76%</td></tr>
+            <tr><td><strong>Volume-only estimate</strong></td><td>76 ÷ 0.096</td><td><strong>791</strong></td><td>76.0</td><td>76</td><td>100%</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The estimate is 191 cartons too optimistic on a 40HQ and the error is structural: it counts the gap above the top row and the strip beside the last column as usable volume. At $12 a carton in freight terms the difference is not academic. The practical fix is a carton that tiles the floor, not a tighter packing diagram — 0.60 m along the length divides 12.03 m twenty times cleanly, and that is why this orientation wins.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>How many cartons fit in a 20GP container?</h3>
                 <p>Divide 33 CBM by your carton's volume for the theoretical number, then apply ~85% for the realistic one. A 60×40×35 cm carton is 0.084 CBM: theory says 392 cartons in a 20GP, reality says roughly 333. The calculator does this for your actual carton in both container sizes.</p>
@@ -157,7 +175,9 @@
             </article>
         </div>
 
-    </main>
+                        
+
+            </main>
 
     <!-- Semantic Footer -->
                         <footer class="site-footer">
@@ -270,8 +290,8 @@
             calc();
         })();
     </script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

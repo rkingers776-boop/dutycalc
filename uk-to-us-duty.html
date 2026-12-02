@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/uk-to-us-duty.jpg?v=910e37b">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -85,6 +85,16 @@
                 then read on for category-specific rates and what UK exporters actually pay at the US border.
             </p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <section class="calculator-section">
@@ -202,7 +212,32 @@
                     integrator — and the entry type it files — matters more than it used to.
                 </p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: mixed UK consumer goods into the US</h2>
+        <p>900 mixed consumer units at around $16.67 FOB, shipped from Felixstowe as one entry.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$15,000.00</td></tr>
+            <tr><td>MFN duty (3.5%)</td><td>$15,000.00 × 3.5%</td><td>$525.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$15,000.00 × 10%, additive</td><td>$1,500.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$15,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$51.96</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$15,000.00 × 0.125%, ocean cargo</td><td>$18.75</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$2,095.71</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$1,950.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$19,045.71</strong></td></tr>
+            <tr><td>Per unit</td><td>$19,045.71 ÷ 900 pieces</td><td>$21.16</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>There is no UK–US free trade agreement, so no preference exists to be absorbed or preserved. The 10% band adds directly to the 3.5% MFN. That is the difference between this lane and the EU one: same action, same band logic, but additive rather than fill-to, chosen per economy.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate for UK goods entering the US?</h3>
                 <p>
@@ -250,7 +285,25 @@
             <p><a href="/">&larr; Back to All Calculators</a></p>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>3.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>3.5% <small>first record</small></td><td>Verified. MFN rates unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-A/section-10.151" target="_blank" rel="noopener noreferrer">19 CFR &sect; 10.151</a> &mdash; the $800 administrative exemption and the entry mechanics built on it</li>
@@ -333,10 +386,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/de-minimis-checker.jpg?v=4ce365e">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -279,7 +279,24 @@
 
         <p style="margin-top:32px;"><a href="/">&larr; Back to All Calculators</a> &nbsp;|&nbsp; <a href="/de-minimis-value-guide">Full De Minimis Guide</a> &nbsp;|&nbsp; <a href="/corridors">All Trade Corridors</a></p>
 
-            <div class="dc-sources">
+                                    <!-- dc-example -->
+        <h2 id="worked-example">The same consignment, two different answers</h2>
+        <p>A £130 consignment of clothing with £10 of freight and insurance. Whether it clears duty-free depends on which number the threshold is compared against, and the two numbers sit on opposite sides of £135.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Read as</th><th>Compared against</th><th>Test</th><th>Duty</th><th>VAT</th><th>Total</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value only</td><td>£130.00</td><td>£130.00 ≤ £135</td><td>£0.00</td><td>£28.00</td><td>£28.00</td></tr>
+            <tr><td><strong>CIF value (correct)</strong></td><td>£140.00</td><td>£140.00 &gt; £135</td><td>£16.80</td><td>£31.36</td><td><strong>£48.16</strong></td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The gap is £16.80 on a consignment this small, and it comes from one question: does freight count towards the threshold. For the UK and Japan it does. A seller who runs the comparison against the invoice value alone will quote a landed price that is short by the duty, and will find out at the first shipment that crosses the line — which, given the size of typical freight bills, is most of them.</p>
+        <!-- /dc-example -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-A/section-10.151" target="_blank" rel="noopener noreferrer">19 CFR &sect; 10.151</a> &mdash; the $800 administrative exemption and the entry mechanics built on it</li>
@@ -637,9 +654,9 @@
     })();
     </script>
 
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

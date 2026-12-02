@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-japan-cargo.jpg?v=9f926aa">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -85,6 +85,16 @@
                 JCT, and the JPY 10,000 de minimis threshold automatically.
             </p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 1 recorded check
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <div class="calculator" data-duty-rate="3.5" data-vat-rate="10" data-deminimis="10000" data-threshold-base="cif" data-currency="JPY" data-vat-deminimis="10000">
@@ -253,7 +263,31 @@
 
             <div class="trade-tip"><span class="tip-label">PSE certification — do not skip it</span><br>Japan requires PSE (Product Safety of Electrical) certification for many electronics and appliances. This is separate from customs clearance. Ship without it and your goods get held — duty payment or not. <a href="/china-to-us-electronics">US electronics import is simpler →</a></div>
 
-            <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: general cargo into Japan</h2>
+        <p>400 units at ¥7,000 FOB, shipped to Yokohama.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>¥2,800,000</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>¥260,000</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>¥28,000</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>¥3,088,000</td></tr>
+            <tr><td>Customs duty (3.5%)</td><td>¥3,088,000 × 3.5%</td><td>¥108,080</td></tr>
+            <tr><td>Consumption tax (10%)</td><td>(¥3,088,000 + duty) × 10%</td><td>¥319,608</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>¥3,515,688</strong></td></tr>
+            <tr><td>Per unit</td><td>¥3,515,688 ÷ 400 pieces</td><td>¥8,789</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The low-value threshold on this corridor is ¥10,000. At ¥3,088,000 the consignment is far above it, so a full declaration applies &mdash; a threshold is not a per-item allowance.</p>
+        <p>Japan compares the ¥10,000 threshold against the CIF value, and at ¥3,088,000 this consignment is three hundred times past it. Consumption tax is 10% on CIF plus duty. Japan is also the destination in this set where the threshold is highest in local currency, which is why small parcels genuinely do clear without a declaration here while the same parcel into Canada would not.</p>
+        <!-- /dc-example -->
+
+                        <h2>Frequently Asked Questions</h2>
 
             <h3>What is the actual duty rate for Chinese goods shipped to Japan?</h3>
             <p>
@@ -303,7 +337,24 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>The single recorded check on this lane. The wording is kept as it was written in the rate database rather than paraphrased here.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>15 Jul 2026</td><td>3.5% <small>first record</small></td><td>RCEP tariff reductions progressing. Japan Customs 2026 tariff schedule verified.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.customs.go.jp/english/" target="_blank" rel="noopener noreferrer">Japan Customs</a> &mdash; the Japanese tariff schedule and import procedures</li>
@@ -385,10 +436,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

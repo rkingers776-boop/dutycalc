@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <style>
         /* ── Tariff Calculator — Rate Dossier Layout ── */
         /* Terminal query bar */
@@ -630,7 +630,28 @@
             <a href="/corridors">All Trade Corridors</a>
         </p>
 
-            <div class="dc-sources">
+                                    <!-- dc-example -->
+        <h2 id="worked-example">A sample order and a container order, same rate</h2>
+        <p>The rate does not change with order size, but the mechanics of collecting it do. Two apparel orders from China, one large enough for a formal entry and one small enough to feel like a sample.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>8,000 of apparel, MFN 16.5%</td><td>$8,000 × 16.5%</td><td>$1,320.00</td></tr>
+            <tr><td>Same order, forced-labour 301 12.5%</td><td>$8,000 × 12.5%</td><td>$1,000.00</td></tr>
+            <tr><td><strong>Total on the container</strong></td><td>16.5% + 12.5% = 29%</td><td><strong>$2,320.00</strong></td></tr>
+            <tr><td>600 of samples, same goods</td><td>$600 × 29%</td><td>$174.00</td></tr>
+            <tr><td>MPF on the samples</td><td>raw $2.08, so the $34.58 floor applies</td><td>$34.58</td></tr>
+            <tr><td><strong>Total on the samples</strong></td><td>duty + MPF</td><td><strong>$208.58</strong></td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The sample order pays $208.58 in customs charges on $600 of goods — 34.8% of value against 29.4% on the container. The 5.4-point gap is not the rate, which is identical on both; it is the MPF floor, which accounts for 16.6% of the sample bill and 1.5% of the container bill. There is no low-value route out of it either: the $800 exemption is suspended, so the first dollar of the first sample is dutiable.</p>
+        <!-- /dc-example -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-III/part-351/subpart-A/section-351.101" target="_blank" rel="noopener noreferrer">19 CFR &sect; 351.101</a> &mdash; antidumping and countervailing duty procedure &mdash; how scope and rates are set</li>
@@ -1178,9 +1199,9 @@
     })();
     </script>
 
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

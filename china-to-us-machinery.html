@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="China to US Machinery Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty on industrial machinery shipped from China to the US. 4.2% base MFN, Section 301 List 1 at 25%, the 12.5% forced-labour layer, and no de minimis since 29 August 2025.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/china-to-us-machinery.jpg?v=b9df4b5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,6 +78,16 @@
             <h1>China to US Machinery Duty Calculator</h1>
             <p>Free instant estimator for industrial machinery, equipment, and mechanical parts from China — MFN rates, Section 301 List 1 at 25%, and real landed cost math</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 3 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
         <div class="trade-tip"><span class="tip-label">Exclusion roulette</span><br><strong>The Section 301 machinery exclusion list changes quarterly.</strong> CNC machines, industrial pumps, and bearings are the most affected categories. A part that was excluded last quarter might not be this quarter. <a href="/tariff-calculator">Look up your HS code now →</a></div>
         <div class="calculator-card" data-duty-rate="4.2" data-vat-rate="0" data-deminimis="0" data-duty-surcharge="12.5" data-layer-note="Includes the Section 301 forced-labour duty: +12.5% on top of the base rate (in force 24 July 2026).">
             <h3>China → US Machinery Duty Estimator</h3>
@@ -182,7 +192,32 @@
                     <li><strong>Do not misclassify to dodge List 1.</strong> Customs and Border Protection has a five-year lookback period for customs fraud. If you classify a CNC lathe as a general-purpose machine to avoid Section 301, you will get caught, and the penalties plus back duties plus interest will make the 25% look cheap. CBP's Centers of Excellence and Expertise (CEEs) have industry-specific auditors who know machinery classifications inside out. The Machinery CEE, based in Laredo, Texas, handles classification and valuation issues for Chapters 84 and 85 nationwide.</li>
                 </ol>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: eight machine tools into the US</h2>
+        <p>Eight CNC accessories at $5,750 each, crated and shipped as one entry. High value, low piece count, and heavy enough that freight is a real line rather than a rounding error.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$46,000.00</td></tr>
+            <tr><td>MFN duty (4.2%)</td><td>$46,000.00 × 4.2%</td><td>$1,932.00</td></tr>
+            <tr><td>Section 301 - forced-labour action</td><td>$46,000.00 × 12.5%, additive</td><td>$5,750.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$46,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$159.34</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$46,000.00 × 0.125%, ocean cargo</td><td>$57.50</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$7,898.84</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$6,060.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$59,958.84</strong></td></tr>
+            <tr><td>Per unit</td><td>$59,958.84 ÷ 8 pieces</td><td>$7,494.86</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>At this value MPF is nowhere near its floor or ceiling: 0.3464% of $46,000 is $159.34, comfortably inside the $34.58–$670.86 band. The band only bites at the extremes — below about $9,983 the floor applies and the effective fee rate rises, above about $193,666 the cap applies and the marginal fee rate falls to zero.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
                 <dl>
                     <dt>What is the actual duty rate for Chinese machinery entering the US?</dt>
                     <dd>Three layers stack. The base MFN rate for machinery runs around 4.2%. The Section 301 China lists add 25% where List 1 applies (7.5% on List 4A lines), and the Section 301 forced-labour action of 24 July 2026 adds a further <strong>12.5%</strong> for Chinese-origin goods. On a List 1 line that is 4.2% + 25% + 12.5% = <strong>41.7%</strong> in tariff; on a non-List 1 line it is 4.2% + 12.5% = 16.7%. Add MPF at 0.3464% and HMF at 0.125% for ocean shipments on top. Verify your specific HTS code and its list assignment — do not assume either one.</dd>
@@ -219,7 +254,26 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>4.2% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>4.2% <small class="up">+0.4 pp</small></td><td>Verified. Section 301 machinery exclusion review ongoing.</td></tr>
+            <tr><td>20 Nov 2025</td><td>3.8% <small>first record</small></td><td>MFN rate revised upward 0.4 pp for certain industrial pumps (HTS 8413).</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -303,10 +357,10 @@
             <p class="footer-github"><a href="https://github.com/rkingers776-boop/dutycalc" target="_blank" rel="noopener noreferrer" title="View source code on GitHub">&#128194; View on GitHub</a></p>
         </div>
     </footer>
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

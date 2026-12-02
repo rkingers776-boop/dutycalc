@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <style>
         .bond-panel {
             background: var(--steel-dark);
@@ -260,7 +260,30 @@
             <p style="margin-top:28px;"><a href="/landed-cost-calculator">Next: Landed Cost Calculator →</a> &nbsp;|&nbsp; <a href="/">&larr; Back to All Tools</a></p>
         </article>
 
-            <div class="dc-sources">
+                                    <!-- dc-example -->
+        <h2 id="worked-example">Single-entry bonds against one continuous bond</h2>
+        <p>A single-entry bond is priced per entry; a continuous bond is priced per year. The crossover depends on how often you file, and it is lower than most occasional importers assume.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Position</th><th>How it is worked out</th><th>Cost</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Estimated duty per entry</td><td>given</td><td>$800.00</td></tr>
+            <tr><td>Bond amount required</td><td>duties + $10,000 minimum</td><td>$10,800.00</td></tr>
+            <tr><td>Single-entry premium</td><td>$10,800.00 × 0.5%, floor about $50</td><td>$54.00</td></tr>
+            <tr><td>4 entries a year</td><td>4 × $54.00</td><td>$216.00</td></tr>
+            <tr><td>10 entries a year</td><td>10 × $54.00</td><td>$540.00</td></tr>
+            <tr><td>12 entries a year</td><td>12 × $54.00</td><td>$648.00</td></tr>
+            <tr><td>Continuous bond</td><td>typical annual range</td><td>$500 – $600</td></tr>
+            <tr><td><strong>Crossover</strong></td><td>$550 ÷ $54.00</td><td><strong>about 10 entries</strong></td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>At the 0.5% rate the crossover sits near ten entries a year. At the top of the 0.5–1.5% premium range the single-entry cost triples and the crossover falls to about four — which is why the answer depends on the surety quote, not on a rule of thumb. The bond amount also moves with duty, so a year of high-tariff entries raises the single-entry premium while leaving the continuous bond price unchanged.</p>
+        <!-- /dc-example -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-113/subpart-G/section-113.62" target="_blank" rel="noopener noreferrer">19 CFR &sect; 113.62</a> &mdash; basic importation and entry bond conditions &mdash; what a continuous or single-entry bond secures</li>
@@ -434,8 +457,8 @@
     })();
     </script>
 
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

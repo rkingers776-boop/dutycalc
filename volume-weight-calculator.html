@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/volume-weight-calculator.jpg?v=718e409">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -140,7 +140,28 @@
                 <h2>How the freight bill and the duty bill split apart</h2>
                 <p>One confusion persists across every corridor: freight and duty are unrelated calculations that happen to land on the same invoice. Freight pays for space — actual or volumetric, whichever is larger. Duty pays for the goods — assessed on the CIF value (goods plus freight plus insurance), not on the weight at all. A light, bulky shipment can carry a brutal freight bill and a tiny duty bill; a dense one, the reverse. The <a href="/landed-cost-calculator">landed cost calculator</a> handles the duty half; this one handles the freight half. Between them, the two numbers are the whole bill.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">One carton, three ways of charging it</h2>
+        <p>A 60×40×40 cm carton weighing 12 kg. Every carrier prices it differently, and none of them prices it on the scale in your warehouse.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Measure</th><th>How it is worked out</th><th>Chargeable weight</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Actual weight</td><td>on the scale</td><td>12.0 kg</td></tr>
+            <tr><td>Volume</td><td>60 × 40 × 40 cm</td><td>0.096 CBM</td></tr>
+            <tr><td>Air freight</td><td>96,000 cm³ ÷ 6,000</td><td>16.0 kg</td></tr>
+            <tr><td>Express courier</td><td>96,000 cm³ ÷ 5,000</td><td>19.2 kg</td></tr>
+            <tr><td>Ocean LCL</td><td>W/M: 1 CBM = 1 tonne</td><td>0.096 revenue tons</td></tr>
+            <tr><td><strong>Worst case, 100 cartons</strong></td><td>100 × 19.2 kg</td><td><strong>1,920 kg</strong></td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The carton weighs 12 kg and the courier charges for 19.2 — a 60% surcharge that never appears as a line item, because it is folded into the rate. The only lever is the divisor, and the only way to move it is to shrink the carton: at 60×40×40 cm this box is 60% air, and cutting 5 cm off the longest side takes the courier chargeable weight to 17.6 kg.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Why is my chargeable weight higher than my actual weight?</h3>
                 <p>Because your cargo is "light for its size" — the volumetric weight exceeds the actual weight. Carriers charge for the space the shipment occupies, so the bigger the box relative to its contents, the bigger the chargeable weight. It is not an error; it is the entire premise of the system.</p>
@@ -155,7 +176,9 @@
             </article>
         </div>
 
-    </main>
+                        
+
+            </main>
 
     <!-- Semantic Footer -->
                         <footer class="site-footer">
@@ -269,8 +292,8 @@
             calc();
         })();
     </script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

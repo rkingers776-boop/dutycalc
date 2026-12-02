@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Italy to US Machinery Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty on Italian industrial machinery shipped to the US. 3.8% base MFN topped up to 10% by the Section 301 forced-labour layer, and no de minimis since 29 August 2025.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/italy-to-us-machinery.jpg?v=386df92">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -80,6 +80,16 @@
             processing lines, pumps, and woodworking equipment. 3.8% average MFN rate, topped up to a 10% floor by the
             2026 Section 301 forced-labour action.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div class="trade-tip"><span class="tip-label">Medical devices often enter duty-free</span><br><strong>Chapter 90 has specific duty-free provisions for medical and scientific instruments.</strong> If your Italian machinery has a medical application, check whether you qualify. <a href="/us-to-germany-machinery">US→Germany medical equipment →</a></div>
 
@@ -218,7 +228,33 @@
                 <p>To claim the standard MFN rate, CBP needs the country of origin clearly stated on the commercial invoice. A detail that trips up new importers every month: "EU" is not an acceptable country of origin on a CBP entry. You need the specific member state — Italy. Every article of foreign origin must be marked in a conspicuous, legible, and permanent manner (19 USC 1304). For machinery, that typically means a metal plate, etched marking, or permanent label attached to the machine itself — not just the packaging.</p>
                 <p>Goods shipped from an Italian warehouse but manufactured in China carry Chinese origin and pay China's rates, including Section 301 if applicable. The shipping country on the bill of lading does not determine the rate — the manufacturing country does. CBP has gotten very good at detecting transshipment: goods manufactured in China, shipped to an Italian warehouse, and re-exported with Italian paperwork claiming EU origin. If the machine was actually made in China, the origin is China, and Section 301 applies regardless of what the Italian intermediary's invoice says. CBP will catch this.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: Italian industrial hardware into the US</h2>
+        <p>3,000 pieces of fasteners and fittings at $6.50 FOB, shipped as a single LCL booking.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$19,500.00</td></tr>
+            <tr><td>MFN rate for this line</td><td>3.8% &mdash; reference only</td><td>&mdash;</td></tr>
+            <tr><td>Forced-labour band, fill-to</td><td>6.2% &mdash; the higher of the two applies</td><td>&mdash;</td></tr>
+            <tr><td>Duty actually charged</td><td>$19,500.00 × 6.2%, not 3.8% + 6.2%</td><td>$1,209.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$19,500.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$67.55</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$19,500.00 × 0.125%, ocean cargo</td><td>$24.38</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$1,300.92</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$2,295.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$23,095.92</strong></td></tr>
+            <tr><td>Per unit</td><td>$23,095.92 ÷ 3,000 pieces</td><td>$7.70</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>MFN 3.8%, band 6.2%, fill-to — so 6.2% applies and the difference between the two rates is invisible in the total. On a lower-valued entry the picture flips: 0.3464% of $19,500 is $67.55, so MPF scales normally here, but drop the invoice below $9,983 and the floor starts to dominate.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate for Italian machinery entering the US?</h3>
                 <p>3.8% average MFN, topped up to a 10% floor by the Section 301 forced-labour action that took effect
@@ -260,7 +296,25 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>3.8% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>3.8% <small>first record</small></td><td>Verified. No change.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -345,10 +399,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

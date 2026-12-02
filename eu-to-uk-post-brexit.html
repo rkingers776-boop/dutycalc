@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="EU to UK Post-Brexit Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate post-Brexit import duty and VAT on goods shipped from the EU to the UK. 2% average tariff, £135 consignment rule, TCA rules of origin.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/eu-to-uk-post-brexit.jpg?v=8907ead">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -79,6 +79,16 @@
             <h1>EU to UK Post-Brexit Duty Calculator</h1>
             <p>Free instant estimator for EU goods entering Great Britain — TCA tariff preferences, the £135 consignment mechanism, 20% VAT, and post-Brexit customs rules</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 1 recorded check
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div class="trade-tip"><span class="tip-label">Zero tariff — but only if you prove origin</span><br><strong>TCA zero rates are not automatic.</strong> You need to demonstrate that your goods meet the rules of origin. "Shipped from France" is not enough if the goods were originally manufactured in China. <a href="/eu-to-uk-tca-origin-rules">How TCA origin rules work →</a></div>
 
@@ -197,7 +207,31 @@
 
                 <p>This page covers the overall post-Brexit duty framework. For deeper dives into specific topics, see our guides on <a href="/eu-to-uk-tca-origin-rules">TCA Rules of Origin</a>, <a href="/eu-to-uk-135-consignment-rule">The £135 Consignment Rule</a>, <a href="/eu-to-uk-vat-registration">UK VAT Registration for EU Sellers</a>, <a href="/eu-to-uk-customs-clearance">Customs Clearance Procedures</a>, and <a href="/eu-to-uk-commodity-codes">UK Commodity Codes</a>.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: EU goods into the UK after Brexit</h2>
+        <p>700 mixed units at £17.14 FOB moving from the EU into the UK, post-TCA.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>£12,000.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>£1,400.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>£120.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>£13,520.00</td></tr>
+            <tr><td>Customs duty (2%)</td><td>£13,520.00 × 2%</td><td>£270.40</td></tr>
+            <tr><td>Import VAT (20%)</td><td>(£13,520.00 + duty) × 20%</td><td>£2,758.08</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>£16,548.48</strong></td></tr>
+            <tr><td>Per unit</td><td>£16,548.48 ÷ 700 pieces</td><td>£23.64</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The low-value threshold on this corridor is £135. At £13,520.00 the consignment is far above it, so a full declaration applies &mdash; a threshold is not a per-item allowance.</p>
+        <p>The TCA removes the duty when origin rules are met, but it never removes VAT — and this is the misunderstanding that costs EU sellers the most. The 2% here is what remains when preference is not claimed or not supported. Whatever the duty outcome, the 20% VAT on CIF plus duty is charged at the border and recovered later only by a UK-registered importer.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Do EU goods shipped to the UK pay import duty after Brexit?</h3>
                 <p>EU goods can enter the UK at <strong>0% duty</strong> under the TCA — but only if they meet the rules of origin (wholly obtained or sufficiently processed in the EU) and the preference is claimed on the customs declaration. No claim = UKGT default rate applies, averaging around 2% for most goods.</p>
@@ -221,7 +255,24 @@
 
         
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>The single recorded check on this lane. The wording is kept as it was written in the rate database rather than paraphrased here.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>15 Jul 2026</td><td>2% <small>first record</small></td><td>TCA verification review complete. No changes to preference rules.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.legislation.gov.uk/ukpga/2020/1/contents" target="_blank" rel="noopener noreferrer">legislation.gov.uk &mdash; European Union (Withdrawal Agreement) Act 2020</a> &mdash; the statutory basis for the TCA and the Northern Ireland arrangements</li>
@@ -304,10 +355,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

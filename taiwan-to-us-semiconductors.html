@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Taiwan to US Semiconductors Duty — ITA Zero Rates &amp; 2026 Guide">
     <meta name="twitter:description" content="Most Taiwanese chips and electronics enter the US duty-free under the WTO ITA. What gets charged, what doesn't, and the CHIPS Act impact on Taiwan→US trade.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
     <style>
         .pg-hd { margin: 48px 0 20px; }
         .pg-hd h1 { font-size: 2rem; margin-bottom: 10px; }
@@ -105,6 +105,16 @@
             <div class="c"><b>No FTA</b><span>Taiwan-US: WTO rules</span></div>
         </div>
     </div>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 3 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
     <div class="calculator-card" data-duty-rate="1.5" data-vat-rate="0" data-deminimis="0" data-duty-floor="10" data-layer-note="Base rate topped up to 10% by the Section 301 forced-labour duty (in force 24 July 2026).">
         <h3>Taiwan → US Customs Duty Estimator</h3>
@@ -210,7 +220,32 @@
             <a href="/section-301-china-tariffs-guide" style="padding:8px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:6px;font-size:.85rem;font-weight:500;color:#1E293B;">Section 301 Guide</a>
         </div>
 
-        <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: Taiwanese wafers and packaged parts into the US</h2>
+        <p>120 lots of wafers and packaged die at an average of about $567 each, air-freighted under security handling. The highest-value entry in this set.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$68,000.00</td></tr>
+            <tr><td>MFN rate for this line</td><td>1.5% &mdash; reference only</td><td>&mdash;</td></tr>
+            <tr><td>Forced-labour band, fill-to</td><td>8.5% &mdash; the higher of the two applies</td><td>&mdash;</td></tr>
+            <tr><td>Duty actually charged</td><td>$68,000.00 × 8.5%, not 1.5% + 8.5%</td><td>$5,780.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$68,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$235.55</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$6,015.55</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$4,080.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$78,095.55</strong></td></tr>
+            <tr><td>Per unit</td><td>$78,095.55 ÷ 120 pieces</td><td>$650.80</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>At $68,000 this entry is still below the MPF ceiling of $193,666, so the 0.3464% rate applies in full: $235.55. The cap only becomes relevant around $193,666 of entered value, and above it every additional dollar of goods carries zero marginal MPF — which changes the calculus on consolidating several entries into one.</p>
+        <!-- /dc-example -->
+
+                <h2>Frequently Asked Questions</h2>
         <h3>Do semiconductors from Taiwan pay US import duty?</h3>
         <p>No. Semiconductors (HS 8541) and integrated circuits (HS 8542) are covered by the WTO ITA, which commits the US to a bound rate of <strong>zero percent</strong>. This applies regardless of whether the chips are advanced logic from TSMC, memory chips, analog ICs, or discrete semiconductors. The zero rate is automatic — no origin certificate, no preference claim, no paperwork beyond the standard entry with the correct HS code. Taiwan's entire semiconductor export industry — roughly $50–60 billion annually to the US — clears customs without paying a dollar of duty.</p>
 
@@ -226,7 +261,26 @@
         <p style="margin-top:36px;"><a href="/">&larr; Back to All Calculators &amp; Corridors</a></p>
     </article>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>1.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>26 Jul 2026</td><td>1.5% <small>no change</small></td><td>Verified. ITA zero rates on chips/ICs/PCBs unchanged. 1.5% blended default for non-ITA electronics.</td></tr>
+            <tr><td>1 Mar 2025</td><td>1.5% <small>first record</small></td><td>ITA-II expansion products confirmed at zero. Taiwan steel AD orders unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://ustr.gov/issue-areas/enforcement/section-301-investigations" target="_blank" rel="noopener noreferrer">USTR &mdash; Section 301 investigations</a> &mdash; the statutory basis and the four China lists</li>
@@ -309,10 +363,10 @@
         </div>
     </footer>
 
-<script src="rate-data.js?v=0465ff8"></script>
-<script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+<script src="rate-data.js?v=4557b70"></script>
+<script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

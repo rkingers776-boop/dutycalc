@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="US to UK Import Duty Calculator — Free Instant Estimator">
     <meta name="twitter:description" content="Calculate import duty and VAT on US goods shipped to the UK. 4.5% average UKGT tariff, 20% VAT, £135 consignment rule.">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/us-to-uk-duty.jpg?v=2b3f28a">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -80,6 +80,16 @@
             <p>Free instant estimator for American goods entering Great Britain — post-Brexit UKGT averaging 4.5%, 20% VAT on duty-paid CIF,
                the £135 consignment mechanism, and what US exporters actually need to know before shipping across the Atlantic</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge stable">Stable</span>
+         &middot; 1 recorded check
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div class="trade-tip"><span class="tip-label">No FTA means full UK Global Tariff</span><br><strong>US exports to the UK pay the same rates as any other non-FTA country.</strong> 20% VAT applies from the first pound. The £135 consignment threshold only covers customs duty — VAT is assessed regardless. <a href="/uk-to-us-duty">UK→US comparison →</a></div>
 
@@ -187,7 +197,31 @@
                    But for volume importers shipping containers of consumer goods in virgin plastic packaging, it is an extra £210.82 per tonne on top of customs duty and VAT. If you are anywhere near the 10-tonne threshold,
                    calculate your annual plastic packaging weight across all UK imports — including pallet wrap, bubble wrap, poly bags, and product packaging. The tax is assessed on total packaging weight, not the product weight inside it.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: US goods into the UK</h2>
+        <p>400 mixed units at £23.75 FOB, shipped to the UK with no trade agreement behind them.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>£9,500.00</td></tr>
+            <tr><td>International freight</td><td>forwarder invoice</td><td>£1,200.00</td></tr>
+            <tr><td>Cargo insurance</td><td>policy</td><td>£95.00</td></tr>
+            <tr><td>CIF value</td><td>goods + freight + insurance</td><td>£10,795.00</td></tr>
+            <tr><td>Customs duty (4.5%)</td><td>£10,795.00 × 4.5%</td><td>£485.77</td></tr>
+            <tr><td>Import VAT (20%)</td><td>(£10,795.00 + duty) × 20%</td><td>£2,256.16</td></tr>
+            <tr><td><strong>Landed cost at the border</strong></td><td>CIF + duty + tax</td><td><strong>£13,536.93</strong></td></tr>
+            <tr><td>Per unit</td><td>£13,536.93 ÷ 400 pieces</td><td>£33.84</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The low-value threshold on this corridor is £135. At £10,795.00 the consignment is far above it, so a full declaration applies &mdash; a threshold is not a per-item allowance.</p>
+        <p>No UK–US agreement means the 4.5% applies without any preference to claim, and the £135 threshold is irrelevant at this value. The interesting figure is the effective rate: duty plus irrecoverable VAT on a non-registered importer lands near 29% of the goods value, over six times what the tariff schedule alone suggests.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate for US goods entering the UK?</h3>
                 <p>The average UKGT rate on US goods is <strong>4.5%</strong> — but this is a blended average. Electronics and IT equipment are often 0% under the Information Technology Agreement. Clothing and textiles run 8–12%.
@@ -213,7 +247,24 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>The single recorded check on this lane. The wording is kept as it was written in the rate database rather than paraphrased here.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>15 Jul 2026</td><td>4.5% <small>first record</small></td><td>Verified. UK Global Tariff unchanged.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.gov.uk/trade-tariff" target="_blank" rel="noopener noreferrer">GOV.UK &mdash; Trade Tariff</a> &mdash; UK Global Tariff rates, import VAT and commodity codes</li>
@@ -295,10 +346,10 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

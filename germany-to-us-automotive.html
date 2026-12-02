@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/germany-to-us-automotive.jpg?v=0c270ed">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -84,6 +84,16 @@
             the EU in its fill-to 10% band, topping both rates up to <strong>10%</strong> at the border. Use the
             calculator below to get your landed cost instantly.</p>
         </header>
+
+        <!-- dc-evidence:meta -->
+        <p class="page-meta-line">
+        <span id="page-freshness-dot" class="meta-dot stale" data-last-verified="2026-10-16" title="Due for review"></span>
+        Due for review <strong>16 Oct 2026</strong>
+         &middot; <span class="rate-status-badge changed">Recently Changed</span>
+         &middot; 2 recorded checks
+         &middot; <a href="#rate-history">history</a>
+        </p>
+        <!-- /dc-evidence:meta -->
 
         <div>
             <div class="trade-tip"><span class="tip-label">Engine blocks, transmissions, ECUs — each has its own HTS</span><br><strong>Do not lump them under one code on your invoice.</strong> CBP expects automotive parts to be itemized by 10-digit HTS subheading. A consolidated "auto parts" line will get your shipment flagged for manual review. <a href="/japan-to-us-auto-parts">Japan auto parts use different HTS codes →</a></div>
@@ -175,7 +185,33 @@
                 <p>A note on scale that surprises many importers: BMW's Spartanburg, South Carolina plant is the <strong>largest US vehicle exporter by value</strong>, producing X3, X4, X5, X6, X7, and XM SUVs for global markets. Mercedes-Benz operates a major plant in Tuscaloosa, Alabama (GLE, GLS, GLE Coupe), and Volkswagen runs a plant in Chattanooga, Tennessee (Atlas, Atlas Cross Sport, ID.4). These US-built German-brand vehicles ship to customers worldwide through export clearance — not import — so they pay zero US customs on the way out. For German-made vehicles entering the US, the 2.5% passenger car rate applies. For US-built German-brand vehicles exported from the US, there is no US customs obligation. The distinction is purely based on country of origin — where the last substantial transformation occurred — not the brand name on the hood.</p>
                 <p>The volume is staggering: BMW Spartanburg alone exported over $10 billion in vehicles in 2025, making it a larger US exporter than any Detroit-brand plant. This two-way flow — German-made vehicles coming in, US-made German-brand vehicles going out — is one of the most balanced and mature automotive trade relationships in the world. For importers, the key takeaway is that parts shipped to these US assembly plants for production use face the same 2.5% duty as parts shipped to a dealership parts counter. The destination makes no difference — a ZF transmission going into a BMW built in Spartanburg and a ZF transmission going to an independent repair shop in Chicago both enter under the same HTS code at the same rate. The CBP entry process is identical; the only difference is the consignee name on the commercial invoice and the delivery address after customs release. The US has no "manufacturing drawback" or duty-relief program for parts that are incorporated into vehicles subsequently exported — the 2.5% paid on the inbound part is a sunk cost whether the finished vehicle stays in the US or ships to a customer in Dubai.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">A worked example: German automotive parts into the US</h2>
+        <p>520 brake and suspension components at an average of about $73 FOB, shipped from Bremerhaven to Baltimore.</p>
+        <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Goods value, FOB origin</td><td>commercial invoice</td><td>$38,000.00</td></tr>
+            <tr><td>MFN rate for this line</td><td>2.5% &mdash; reference only</td><td>&mdash;</td></tr>
+            <tr><td>Forced-labour band, fill-to</td><td>7.5% &mdash; the higher of the two applies</td><td>&mdash;</td></tr>
+            <tr><td>Duty actually charged</td><td>$38,000.00 × 7.5%, not 2.5% + 7.5%</td><td>$2,850.00</td></tr>
+            <tr><td>Merchandise Processing Fee</td><td>$38,000.00 × 0.3464% (floor $34.58, cap $670.86)</td><td>$131.63</td></tr>
+            <tr><td>Harbor Maintenance Fee</td><td>$38,000.00 × 0.125%, ocean cargo</td><td>$47.50</td></tr>
+            <tr><td><strong>Total customs charges</strong></td><td>duty + fees</td><td><strong>$3,029.13</strong></td></tr>
+            <tr><td>Freight and insurance</td><td>not part of the US dutiable value</td><td>$4,180.00</td></tr>
+            <tr><td><strong>Landed cost at the US port</strong></td><td>goods + charges + freight</td><td><strong>$45,209.13</strong></td></tr>
+            <tr><td>Per unit</td><td>$45,209.13 ÷ 520 pieces</td><td>$86.94</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>The $800 Section 321 exemption is suspended for every country, so this entry is dutiable from the first dollar and there is no low-value route to avoid it.</p>
+        <p>At 2.5% MFN against a 7.5% band, the fill-to rule sets the bill at 7.5% and the MFN rate is irrelevant to the arithmetic. That is worth saying plainly: for this lane the tariff schedule you look up does not determine what you pay. Reducing the declared value still reduces the duty, because the base is the same — but improving the rate cannot.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>What's the duty rate for German cars imported to the US?</h3>
                 <p><strong>2.5% for passenger cars</strong> classified under HTS 8703 — this covers sedans, coupes, wagons, and SUVs from BMW, Mercedes, Audi, Porsche, and VW. <strong>25% for light trucks</strong> under HTS 8704 — the chicken tax rate that has been in effect since 1963. The classification distinction depends on vehicle characteristics, not marketing categories. When in doubt, request a binding CBP ruling before import. A post-entry reclassification from 8703 to 8704 means the duty jumps tenfold.</p>
@@ -197,7 +233,25 @@
             </section>
         </div>
 
-            <div class="dc-sources">
+                                            
+
+        <!-- dc-evidence:history -->
+        <h2 id="rate-history">How this rate has been checked</h2>
+        <p>Every recorded check on this lane, newest first. A row is a verification rather than necessarily a change &mdash; where the recorded rate moved, the difference is shown against the previous check. The wording is kept as it was written in the rate database.</p>
+        <div class="table-scroll">
+        <table class="rate-history-table">
+        <thead>
+            <tr><th>Date</th><th>Rate recorded</th><th>What the check recorded</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>16 Oct 2026</td><td>2.5% <small>no change</small></td><td>Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.</td></tr>
+            <tr><td>15 Jul 2026</td><td>2.5% <small>first record</small></td><td>Verified. No change.</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <!-- /dc-evidence:history -->
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-111/subpart-B/section-111.11" target="_blank" rel="noopener noreferrer">19 CFR &sect; 111.11</a> &mdash; broker licensing requirements, the cost base behind broker fees</li>
@@ -283,10 +337,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=0465ff8"></script>
-    <script src="main.js?v=0465ff8"></script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="rate-data.js?v=4557b70"></script>
+    <script src="main.js?v=4557b70"></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>

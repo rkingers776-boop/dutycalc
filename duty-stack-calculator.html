@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=0465ff8">
+    <link rel="stylesheet" href="style.css?v=4557b70">
 <meta property="og:image" content="https://www.dutycalc.online/og/duty-stack-calculator.jpg?v=d0a68d0">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -199,7 +199,28 @@
                 <p>It cannot know your AD/CVD case. Antidumping and countervailing duties are set per case and per producer, from 0% for a cooperating respondent to rates above 300% for a non-cooperating one, and they are frequently specific amounts per kilogram rather than a percentage. That is why the box is an input and not a lookup: the <a href="/anti-dumping-duties-guide">AD/CVD guide</a> explains how to read an order.</p>
                 <p>It does not add the fees. The merchandise processing fee and the harbor maintenance fee are assessed on the same value but are not duties, and they have their own minimums and caps &mdash; the <a href="/mpf-hmf-calculator">MPF and HMF calculator</a> does that sum, and it is the difference between a duty estimate and a landed cost.</p>
 
-                <h2>Frequently Asked Questions</h2>
+<!-- dc-example -->
+        <h2 id="worked-example">One steel shipment under four different stackings</h2>
+        <p>A $25,000 steel consignment from China, MFN 0%. The Section 232 question is not how much it adds — it is whether anything else survives once it applies. Change one dropdown and the bill moves by almost 40% of the goods value.</p>
+                <div class="table-scroll">
+        <table class="fee-table">
+        <thead>
+        <tr><th>Section 232 position</th><th>What stacks</th><th>Rate on value</th><th>Duty</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>No 232 duty</td><td>MFN 0% + forced-labour 301 12.5%</td><td>12.5%</td><td>$3,125.00</td></tr>
+            <tr><td>Bulk steel or aluminium</td><td>232 50%; the 301 layer exits</td><td>50%</td><td>$12,500.00</td></tr>
+            <tr><td>Derivative, metal above 15%</td><td>232 25%; the 301 layer exits</td><td>25%</td><td>$6,250.00</td></tr>
+            <tr><td>Derivative, metal 15% or less</td><td>232 0%; the 301 layer returns</td><td>12.5%</td><td>$3,125.00</td></tr>
+            <tr><td>Made of US-melted metal</td><td>232 10%; the 301 layer exits</td><td>10%</td><td>$2,500.00</td></tr>
+            <tr><td><strong>Spread, bulk against none</strong></td><td>the same goods, one classification apart</td><td><strong>37.5 pp</strong></td><td><strong>$9,375.00</strong></td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>Note what does not happen in rows two, three and five: the 12.5% does not get added to the 50%, it disappears. Two duty regimes pointing at the same goods do not both collect — the more specific one displaces the other, and the rule is written into the stacking logic rather than left to the broker. Anyone budgeting 50% + 12.5% = 62.5% is overstating this shipment by $3,125.00.</p>
+        <!-- /dc-example -->
+
+                                <h2>Frequently Asked Questions</h2>
 
                 <h3>Does Section 301 stack with Section 232?</h3>
                 <p>The forced-labour 301 layer does not: when a 232 duty applies, that layer drops out. The older Section 301 China lists are a separate question and mostly do not reach 232-covered lines, but "mostly" is doing real work in that sentence &mdash; check your HTS line against both lists rather than assuming either answer.</p>
@@ -217,7 +238,9 @@
             </article>
         </div>
 
-            <div class="dc-sources">
+                                    
+
+        <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
                 <ul>
                     <li><a href="https://www.bis.doc.gov/index.php/232-investigations" target="_blank" rel="noopener noreferrer">BIS &mdash; Section 232 investigations</a> &mdash; the scope of each metals and derivative investigation</li>
@@ -302,7 +325,7 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=0465ff8"></script>
+    <script src="rate-data.js?v=4557b70"></script>
     <script>
         (function () {
             'use strict';
@@ -513,8 +536,8 @@
             selC.dispatchEvent(new Event('change'));
         })();
     </script>
-    <script src="sw-register.js?v=0465ff8"></script>
-    <script src="analytics.js?v=0465ff8" defer></script>
-    <script src="next-step.js?v=0465ff8" defer></script>
+    <script src="sw-register.js?v=4557b70"></script>
+    <script src="analytics.js?v=4557b70" defer></script>
+    <script src="next-step.js?v=4557b70" defer></script>
 </body>
 </html>
