@@ -211,12 +211,12 @@
             <div class="cliff-table-wrap">
                 <table class="cliff-table">
                     <thead>
-                        <tr><th>Scenario</th><th>US (suspended)</th><th>EU (flat €3 ≤ €150)</th><th>UK (£135)</th><th>AU (AUD $1K)</th><th>JP (¥10K)</th></tr>
+                        <tr><th>Scenario</th><th>US (suspended)</th><th>EU (€3+€2 ≤ €150)</th><th>UK (£135)</th><th>AU (AUD $1K)</th><th>JP (¥10K)</th></tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td><strong>$1 under</strong></td> <td class="cliff-fail">Duty due anyway</td>
-                            <td class="cliff-fail">€3/item duty</td> <td class="cliff-pass">$0 duty*</td>
+                            <td class="cliff-fail">€5/item (€3+€2)</td> <td class="cliff-pass">$0 duty*</td>
                             <td class="cliff-pass">$0 duty</td>
                             <td class="cliff-pass">$0 duty + tax</td>
                         </tr>
@@ -254,7 +254,7 @@
             Australia ($1,000) tests de minimis against the <strong>goods value only</strong> — shipping and insurance
             are excluded from the threshold test but get swept into the CIF base once the threshold is crossed. The EU
             (€150) also tests against the goods value excluding shipping, and at or below that line the charge is a
-            flat €3 per item rather than duty. The UK (£135) tests against the <strong>consignment value</strong> —
+            flat €3 duty per item plus a €2 handling fee rather than duty. The UK (£135) tests against the <strong>consignment value</strong> —
             which is the total transaction value including shipping paid by the buyer. Japan's ¥10,000 threshold
             applies to the <strong>CIF total</strong> including freight. Canada and Mexico: at CAD $20 and USD 50
             respectively, the distinction is academic — everything exceeds the threshold. When in doubt, assume the
@@ -273,7 +273,7 @@
             VAT or sales tax at the border and a Type 86 e-entry that cleared in seconds without a broker. That is
             over: Section 321 was suspended with effect from 29 August 2025 for every origin, so there is no US de
             minimis regime left to compare. The EU comes next, and only because the €150 line now costs a flat €3 per
-            item rather than full TARIC duty — it is still paired with universal VAT from €1, which adds friction. For
+            item plus a €2 handling fee rather than full TARIC duty — it is still paired with universal VAT from €1, which adds friction. For
             the full cross-country comparison, see our <a href="/de-minimis-value-guide">de minimis value guide</a>.</p>
         </section>
 
@@ -409,9 +409,9 @@
                                 dutyThreshold: 150,
                 vatThreshold: 0,
                 flatDuty: 3,
-                flatDutyLabel: '€3 flat',
-                thresholdLabel: '€3 per item up to €150',
-                note: 'The €150 duty exemption ended on 1 July 2026. At or below that line the charge is a flat €3 per item instead of duty; above it, ordinary TARIC rates apply. VAT applies from the first euro either way.',
+                flatDutyLabel: '€3 duty',
+                thresholdLabel: '€3 + €2 per item up to €150',
+                note: 'The €150 duty exemption ended on 1 July 2026. At or below that line the charge is a flat €3 duty per item plus a €2 Union handling fee (R2108/26), both from 1 November 2026; above it, ordinary TARIC rates apply. VAT applies from the first euro either way.',
                 corridorLink: '/china-to-france-customs',
                 corridorLabel: 'China→France calculator',
                                 overNote: 'Ordinary TARIC duty on the full CIF above €150, plus VAT from the first euro.',
@@ -554,7 +554,7 @@
                     // Flat charge replaced the exemption (EU: €3 per item up to €150)
                     statusClass = 'cliff-warn';
                     statusText = (t.flatDutyLabel || 'FLAT') + ' per item';
-                    detail = 'The duty exemption is gone, but no ad valorem duty applies at this value — the charge is a flat €3 per item instead. VAT applies from the first euro.';
+                    detail = 'The duty exemption is gone, but no ad valorem duty applies at this value — the charge is a flat €3 duty per item plus a €2 Union handling fee, so €5 per item. VAT applies from the first euro.';
                     warnCount++;
                 } else if (!overThreshold && !overVat) {
                     // Fully under both thresholds
