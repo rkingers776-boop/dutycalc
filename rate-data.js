@@ -551,6 +551,64 @@ var RATE_DATABASE = {
       { date: '2026-12-02', dutyRate: 9.3, note: 'New corridor. Five textile codes sampled with India as origin: 61091000, 62052000, 62046231 and 63023100 return a 9.6% preference against 12% MFN, 52094200 returns none at 8% MFN. Basket mean 9.28% rounded to 9.3%.' }
     ]
   },
+
+  'jp-de-machinery': {
+    id: 'jp-de-machinery',
+    origin: 'Japan', destination: 'Germany',
+    category: 'Machinery & Auto Parts',
+    dutyRate: 0.0, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/japan-to-germany-machinery',
+    lastVerified: '2026-12-07',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=JP, queried 7 Dec 2026 at SimDate 20261202. Twelve lines over HS 84, 85, 87 and 90; ten carry a Japan tariff preference at 0% under the EU-Japan EPA against an ERGA OMNES third country duty running from 1.7% on gear pumps to 10% on 87032319 passenger cars. The other two lines, 85176200 and 90273000, are 0% at MFN and need no preference. No anti-dumping measure appeared on any line.',
+    riskNote: 'Zero is conditional on an origin declaration from the exporter, which the EPA puts on the invoice rather than in an EUR.1 - so there is no certificate to chase and no excuse for shipping without one. Chapters 84, 85 and 87 are judged on where the parts were made rather than where the machine was finally assembled: a Japanese-assembled instrument built from Chinese modules can miss the rule even with Japanese final labour. Without a valid declaration the corridor pays MFN, and the spread is wide - 8% on ball bearings, 4.5% on brake parts, 3.5% on other auto parts, 10% on cars.',
+    rateHistory: [
+      { date: '2026-12-07', dutyRate: 0.0, note: 'New corridor. Twelve codes across Chapters 84, 85, 87 and 90 sampled with Japan as origin; every one returns 0%, either as a Japan tariff preference (ten lines) or because MFN is already zero (85176200, 90273000). MFN on the same basket averages 3.14%, topping out at 10% on passenger cars.' }
+    ]
+  },
+  'kr-de-electronics': {
+    id: 'kr-de-electronics',
+    origin: 'South Korea', destination: 'Germany',
+    category: 'Electronics & Auto Parts',
+    dutyRate: 0.0, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/korea-to-germany-electronics',
+    lastVerified: '2026-12-07',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=KR, queried 7 Dec 2026 at SimDate 20261202. Ten lines over HS 39, 84, 85, 87 and 90; nine carry a Korea tariff preference at 0% under the EU-Korea FTA against an ERGA OMNES third country duty running from 1.7% on gear pumps to 10% on 87032319 passenger cars. The tenth line, 85176200, is 0% at MFN and needs no preference. No anti-dumping measure appeared on any line.',
+    riskNote: 'The oldest of the EU agreements with Asia, in force since July 2011, and the one most often taken for granted: the zero is claimed with an origin declaration, and a shipment that loses it pays MFN - 8% on bearings, 6.5% on plastic parts, 3.5% on auto parts, 10% on cars. Origin here is a value test: non-originating materials have to stay at or below 45% of the ex-works price, or the parts have to change heading. That is a different test from the product-specific rules of the EPA, so a bill of materials cleared under one agreement does not automatically clear under the other. Transhipment through a third country only keeps the preference with evidence that the goods stayed under customs supervision.',
+    rateHistory: [
+      { date: '2026-12-07', dutyRate: 0.0, note: 'New corridor. Ten codes across Chapters 39, 84, 85, 87 and 90 sampled with Korea as origin; every one returns 0%, either as a Korea tariff preference (nine lines) or because MFN is already zero (85176200). MFN on the same basket averages 3.95%, topping out at 10% on passenger cars.' }
+    ]
+  },
+  'tw-de-industrial': {
+    id: 'tw-de-industrial',
+    origin: 'Taiwan', destination: 'Germany',
+    category: 'Electronics, Machinery & Bicycles',
+    dutyRate: 4.6, vatRate: 19, deMinimis: 0,
+    currency: 'EUR',
+    thresholdBase: 'cif',
+    deMinimisStatus: 'abolished',
+    deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. From 1 November 2026 the TARIC schedule shows two separate charges on low-value consignments: the 3 EUR per-item low-value customs duty (R0382/26) and a 2 EUR Union handling fee per item (R2108/26), so a low-value parcel now clears at about 5 EUR per item.',
+    lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01' },
+    detailPage: '/taiwan-to-germany-machinery',
+    lastVerified: '2026-12-07',
+    rateStatus: 'changed-recently',
+    rateSource: 'EU TARIC measures_details, Area=TW, queried 7 Dec 2026 at SimDate 20261202. Nine lines over HS 39, 84, 85, 87 and 90; not one carries a Taiwan preference row, so the corridor pays the ERGA OMNES third country duty, which runs from 0% on 84733020 computer parts and 85176200 routers to 14% on 87120030 bicycles. No anti-dumping measure appeared on these nine lines.',
+    riskNote: 'There is no agreement to claim and no GSP: Taiwan does not sit in the EU preference schemes, so the tariff schedule is simply the price. That removes the origin-paperwork lever and moves the work to classification and valuation - a bicycle clears at 14% while a bicycle part clears at 4.7%, and the two are one heading apart. Anti-dumping is line-specific rather than corridor-wide: none of the nine lines sampled carries a measure, but the EU runs anti-dumping actions in product areas Taiwan supplies, so anything outside these chapters needs its own check against the TARIC measures list. The 4.6% is a basket mean; a semiconductor-heavy shipment lands nearer 0%, a bicycle-heavy one nearer 14%.',
+    rateHistory: [
+      { date: '2026-12-07', dutyRate: 4.6, note: 'New corridor. Nine codes across Chapters 39, 84, 85, 87 and 90 sampled with Taiwan as origin; none returns a preference, so the basket mean is the MFN mean: 4.56%, rounded to 4.6%. Range 0% (computer parts, routers) to 14% (bicycles).' }
+    ]
+  },
   'cn-de': {
     id: 'cn-de',
     origin: 'China', destination: 'Germany',

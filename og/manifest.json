@@ -324,10 +324,20 @@
   "category": "corridor",
   "v": "386df92"
  },
+ "japan-to-germany-machinery": {
+  "title": "Japan to Germany Machinery — 0% Under the EPA, 19% VAT",
+  "category": "corridor",
+  "v": "c92a40c"
+ },
  "japan-to-us-auto-parts": {
   "title": "Japan to US Auto Parts Duty? (Free & Instant Calculator)",
   "category": "corridor",
   "v": "2800fd0"
+ },
+ "korea-to-germany-electronics": {
+  "title": "Korea to Germany Duty — 0% Under the FTA, 19% VAT",
+  "category": "corridor",
+  "v": "e9d4c95"
  },
  "korea-to-us-electronics": {
   "title": "Korea to US Electronics — 0% Under KORUS, Then 12.5%",
@@ -403,6 +413,11 @@
   "title": "Thailand, Indonesia & Malaysia to US Import Duty (2026)",
   "category": "guide",
   "v": "374e74f"
+ },
+ "taiwan-to-germany-machinery": {
+  "title": "Taiwan to Germany Duty — No FTA, So MFN From 0% to 14%",
+  "category": "corridor",
+  "v": "2713e53"
  },
  "taiwan-to-us-semiconductors": {
   "title": "Taiwan to US Duty — Why Most Chips Enter at Zero",
