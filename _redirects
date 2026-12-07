@@ -99,3 +99,38 @@
 # Index pages
 /tools.html              /tools                301
 /guides.html             /guides               301
+
+
+# Remaining static pages — explicit 301 so the whole site answers
+# the same way instead of mixing 301 (rule) with 308 (automatic).
+/bangladesh-to-germany-apparel.html       /bangladesh-to-germany-apparel            301
+/cbam-import-guide.html                   /cbam-import-guide                        301
+/china-to-gcc-duty.html                   /china-to-gcc-duty                        301
+/cif-value-calculator.html                /cif-value-calculator                     301
+/container-loading-calculator.html        /container-loading-calculator             301
+/corridors.html                           /corridors                                301
+/country-of-origin-rules.html             /country-of-origin-rules                  301
+/customs-bond-calculator.html             /customs-bond-calculator                  301
+/customs-hold-guide.html                  /customs-hold-guide                       301
+/ddp-pricing-calculator.html              /ddp-pricing-calculator                   301
+/dropshipping-duty-guide.html             /dropshipping-duty-guide                  301
+/duty-stack-calculator.html               /duty-stack-calculator                    301
+/fba-import-guide.html                    /fba-import-guide                         301
+/gcc-ecommerce-market-guide.html          /gcc-ecommerce-market-guide               301
+/how-to-find-hs-code.html                 /how-to-find-hs-code                      301
+/importer-of-record-guide.html            /importer-of-record-guide                 301
+/india-to-germany-textiles.html           /india-to-germany-textiles                301
+/ioss-eu-vat-guide.html                   /ioss-eu-vat-guide                        301
+/japan-to-germany-machinery.html          /japan-to-germany-machinery               301
+/korea-to-germany-electronics.html        /korea-to-germany-electronics             301
+/mpf-hmf-calculator.html                  /mpf-hmf-calculator                       301
+/section-232-tariffs-guide.html           /section-232-tariffs-guide                301
+/section-301-forced-labour-tariffs.html   /section-301-forced-labour-tariffs        301
+/sourcing-comparison.html                 /sourcing-comparison                      301
+/southeast-asia-to-us-duty.html           /southeast-asia-to-us-duty                301
+/taiwan-to-germany-machinery.html         /taiwan-to-germany-machinery              301
+/trade-terms-glossary.html                /trade-terms-glossary                     301
+/uflpa-forced-labor-compliance.html       /uflpa-forced-labor-compliance            301
+/uk-cbam-2027-import-guide.html           /uk-cbam-2027-import-guide                301
+/vietnam-to-germany-apparel.html          /vietnam-to-germany-apparel               301
+/volume-weight-calculator.html            /volume-weight-calculator                 301
