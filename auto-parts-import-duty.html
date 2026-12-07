@@ -26,42 +26,50 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What import duty applies to auto parts entering the US?",
+          "name": "What's the duty rate for auto parts imported to the US?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Auto parts are classified primarily in HS Chapters 87 (vehicles and parts), 84 (engines and components), and 85 (electrical, including EV batteries and harnesses). MFN rates are generally 2.5% on most parts, with some subheadings at 0% or 5.5%. But the layered picture matters: Section 232 auto tariffs at 25% apply to passenger vehicles and certain parts under specified HTS subheadings (see the Section 232 guide at /section-232-tariffs-guide for how the metals tiers interact with the auto programme), Section 301 at 7.5–25% hits Chinese-origin parts, and the Section 122 10% global surcharge runs through July 24, 2026. A Chinese EV battery pack (MFN 2.5% + Section 301 List 1 25% + Section 122 10%) faces roughly 37.5% in mid-2026. After Section 122 expires, that drops to 27.5% — unless USTR's Section 301 replacement refills the gap."
+            "text": "2.5% MFN for most parts — brake components, engine internals, transmission parts, suspension systems, ignition/electrical, and body panels all cluster around this rate. Tires (Chapter 4011) run 3.4–4%. The rate is the same for OEM and aftermarket parts of the same type — CBP classifies by what the part is, not who made it or which brand is on the box. China-origin parts face an additional 25% Section 301 surcharge (List 1) unless a specific exclusion applies, bringing the effective rate to 27.5%."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the 'Chicken Tax' and does it still apply?",
+          "name": "Why do Chinese brake rotors cost so much to import?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The 'Chicken Tax' is a 25% tariff on light trucks (pickup trucks and cargo vans) imported into the US, imposed in 1964 as retaliation against European poultry tariffs. It's still in effect and applies to complete vehicles — not parts. This is why foreign pickup brands manufacture in the US rather than importing assembled trucks. For parts importers, the Chicken Tax itself is generally not a concern, but its legacy is relevant: it demonstrates that sector-specific US tariffs can remain in place for decades. The 25% Section 232 auto tariff imposed in 2025 uses a similar legal framework and could have similar longevity."
+            "text": "Three layers: 2.5% MFN base + 25% Section 301 List 1 + anti-dumping deposits that vary by factory (some published margins exceed 40%). The combined effective rate can reach 60–90% for a non-cooperating factory, though most importers source from factories with individually determined lower AD rates. The AD deposit is collected at entry as a cash deposit to CBP and is technically refundable if the final rate in the administrative review is lower — but reviews take years and most importers treat the deposit as a sunk cost."
           }
         },
         {
           "@type": "Question",
-          "name": "Do USMCA rules make auto parts duty-free from Mexico and Canada?",
+          "name": "Do OEM parts pay different duty than aftermarket parts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if they meet USMCA rules of origin. Auto parts that are wholly obtained or sufficiently transformed within the USMCA region qualify for 0% MFN — but the regional value content (RVC) threshold is 75% for core parts (engines, transmissions, axles) and 70% for principal parts, calculated using the net cost method. Steel and aluminum used in the part must also be USMCA-origin (melted and poured in North America). The documentation requirement: a USMCA certification of origin from the exporter, not just a commercial invoice. Parts that don't meet the RVC threshold pay standard MFN. The USMCA advantage: no Section 301 (that's China-only) and no Section 232 auto tariff if the part qualifies as USMCA-origin."
+            "text": "No. A Denso OEM alternator made in Japan and a generic aftermarket alternator made in Japan go under the same HTS subheading at the same 2.5% rate. Brand, OEM certification, and IATF 16949 compliance affect the commercial invoice value — a $400 Denso unit generates $10 in duty vs $5 on a $200 generic unit — but the rate is identical. CBP classifies by the physical article, not the box."
           }
         },
         {
           "@type": "Question",
-          "name": "Are OEM and aftermarket auto parts classified differently for duty?",
+          "name": "How does the Chicken Tax affect auto parts imports?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not for duty purposes — HTS classification is by function and material, not by whether the part is OEM-branded or aftermarket. A Toyota-brand alternator and a Denso aftermarket alternator for the same vehicle typically share the same HTS subheading and duty rate. The difference that matters is in compliance: OEM parts often come with automaker documentation that simplifies customs entry (known-supplier declaration, material certifications), while aftermarket parts may face more CBP scrutiny on classification and valuation. For EPA-regulated parts (catalytic converters, ECUs, emission sensors), both OEM and aftermarket must meet EPA Anti-Tampering rules and may require an EPA Import Declaration (Form 3520-1)."
+            "text": "It doesn't — it applies to complete light trucks (HTS 8704), not loose parts. A Mercedes Sprinter cargo van pays 25% to import as a vehicle; a Sprinter brake caliper imported as a replacement part pays 2.5%. The chicken tax is why Sprinters are built in South Carolina, but it doesn't touch the parts supply chain. The classification distinction between a complete vehicle and a loose part is well-established and rarely contested."
           }
         },
         {
           "@type": "Question",
-          "name": "Do imported auto parts need DOT or NHTSA approval?",
+          "name": "Can I import auto parts without DOT or EPA certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the part. Safety-critical replacement parts (brake hoses, brake fluid, lighting equipment, tires, glazing, seat belts, airbag components) must meet Federal Motor Vehicle Safety Standards (FMVSS) and the manufacturer must register with NHTSA. These parts require DOT marking and a NHTSA Manufacturer Identification. Non-safety parts (alternators, radiators, body panels, interior trim) generally do not need DOT approval. The practical test: if the part's failure would affect vehicle stopping, steering, visibility, or occupant protection, it's probably regulated. CBP coordinates with NHTSA on flagged shipments, and non-compliant safety parts can be refused entry or recalled. Documentation: keep the NHTSA registration number and FMVSS test reports accessible — CBP can request them."
+            "text": "Depends on the part. Brake hoses, lighting, glazing, tires, airbags, and seat belts require DOT compliance and manufacturer registration. Emissions components — catalytic converters, oxygen sensors, ECUs — require EPA certification if sold for on-road use. Non-regulated parts like brake rotors, suspension arms, gaskets, filters, and most mechanical components require no federal certification. But even for non-regulated parts, NHTSA can issue a recall if a defect is discovered post-import, and the importer of record is the party on the hook."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there still a de minimis exemption for auto parts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Section 321 was suspended with effect from 29 August 2025 for every country of origin, so a single sensor, a set of spark plugs, or a gasket kit is dutiable from the first dollar just as a container-load is. There is no line at which a shipment turns from free to dutiable. Auto parts distributors moving pallets or containers should budget the full duty rate on the whole shipment. See the de minimis guide for the full rules across all markets."
           }
         }
       ]

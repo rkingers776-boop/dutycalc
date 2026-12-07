@@ -26,42 +26,50 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What import duty do I pay on consumer electronics from China?",
+          "name": "What's the real duty rate on imported electronics?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the HTS code. Phones, laptops, and most consumer IT hardware enter duty-free under WTO ITA agreements (0% MFN). Accessories, peripherals, and non-ITA goods pull the blend to 1.1% MFN across the five headings this corridor covers. Add Section 301 tariffs: List 1 at 25% applies to many electronics subheadings, while List 4A at 7.5% covers others. A PCB (bare board) can reach 37.5% for China origin through Section 301 plus the 12.5% forced-labour layer, while the same-origin finished smartphone pays 12.5% — same 'electronics' category, a 25-point difference. Korea and Japan are floored at 12.5% and Taiwan at 10% by that same action, so no origin clears at zero any more. Always check the 10-digit HTS before quoting."
+            "text": "There isn't one. Finished phones and laptops are typically 0% under the ITA, audio and accessories run 0–3.5%, and bare PCBs and networking gear can reach 25–37.5% for China origin once Section 301 is added. Then the forced-labour layer applies to whatever the total is: +12.5% for China, Vietnam or Thailand, a 12.5% floor for Korea and Japan, a 10% floor for Taiwan and the EU. The rate is set by your 10-digit HTS code and your origin tier, not by the word \"electronics.\" Check both before you trust any single percentage."
           }
         },
         {
           "@type": "Question",
-          "name": "Why do cellphones and laptops have zero import duty?",
+          "name": "Why does a phone pay 12.5% but a circuit board pay 37.5%?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "They're covered by the WTO Information Technology Agreement (ITA), a 1996 multilateral treaty that eliminated tariffs on defined IT products. The US, EU, China, Japan, and 80+ other countries are signatories. The ITA covers semiconductors, computers, telecommunications equipment, and certain electronic components. But coverage is product-by-product — a tablet may be ITA-covered while its charger is not. Section 301 tariffs can still apply to Chinese-origin ITA goods, and since 24 July 2026 the forced-labour Section 301 action floors the total duty at 12.5% for Korea and Japan and at 10% for Taiwan and the EU — so 'MFN 0%' never means 'total 0%' now. Always check for Section 301 Chapter 99 subheadings on your specific HTS code."
+            "text": "Because of which agreement covers which product. Phones and laptops are ITA products with bound zero tariffs; bare PCBs aren't ITA products and, for China origin, landed on Section 301 List 1 at 25%. The ITA zeroes the base rate but does nothing about Section 301 — and nothing about the 12.5% forced-labour layer either, which is why a zero-rated phone still pays 12.5% and a Chinese board lands at 37.5%. The part inside the device is taxed more than twice as heavily as the finished device."
           }
         },
         {
           "@type": "Question",
-          "name": "What FCC certification do I need to import electronics into the US?",
+          "name": "Do I need FCC certification to import electronics?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most electronic devices that emit radio frequency energy require FCC approval before entering the US. There are three paths: FCC Certification (for intentional radiators like Bluetooth/Wi-Fi devices — requires testing at an FCC-accredited lab), FCC Declaration of Conformity (for unintentional radiators like computers and peripherals — test at an accredited lab, no FCC filing required), and FCC Verification (lower-risk devices like LED lighting — self-declare compliance). If CBP flags your shipment and you can't produce an FCC ID or compliance statement, the goods can be detained or refused entry."
+            "text": "Only if the device transmits or emits RF — Wi-Fi, Bluetooth, cellular. Those need FCC equipment authorization (Certification for intentional radiators, SDoC for unintentional). Non-RF products like a basic power adapter or a wired keyboard don't. But \"no FCC\" doesn't mean \"no rules\": lithium batteries, Prop 65, and retailer UL requirements still apply."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I import products with lithium batteries by air?",
+          "name": "Does shipping from Korea or Japan avoid the China tariffs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — but with strict packaging and documentation rules. Lithium-ion cells must be at 30% state of charge or less for air transport under IATA DGR 2026. UN 38.3 test certification is mandatory. Standalone lithium batteries cannot go as 'Section II' (reduced requirements) by air — they must ship as fully regulated Class 9 dangerous goods, with DG paperwork and hazard labeling. Many forwarders refuse air lithium shipments outright. For ocean freight, the rules are less restrictive but still require UN 38.3, proper packaging, and a MSDS. Budget extra time and cost — lithium compliance adds 2–4 days of prep and significant freight premiums."
+            "text": "Only the China-specific part. Korean and Japanese goods are outside the China Section 301 lists, so that 7.5–25% surcharge does not apply. But both countries sit in the forced-labour action's fill-to-12.5 tier: KORUS takes Korean electronics to 0% MFN, and the layer then floors the total at 12.5%. Japan is the same, from a ~1.5% MFN base. So the saving versus China is real but bounded — and \"origin\" still means substantial transformation, not the last port of load."
           }
         },
         {
           "@type": "Question",
-          "name": "How does the de minimis rule apply to electronics imports?",
+          "name": "Is the de minimis still a thing for electronics?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The US $800 Section 321 de minimis exemption has been suspended globally since August 2025 and the suspension was made indefinite in June 2026. So for practical purposes in mid-2026: no, de minimis does not protect small electronics shipments — they are subject to full MFN and Section 301 duties regardless of value. This is a significant change from the pre-2025 regime where millions of consumer electronics shipped duty-free under $800 per day. Plan duties into your cost model even for small orders."
+            "text": "No. Section 321 was suspended on 29 August 2025 for every origin, so there is no sub-$800 duty-free lane left — for electronics or anything else. The old \"just keep it under $800\" playbook is dead, not narrowed. Re-check the 2026 reform page for the current position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who's responsible for compliance — me or the factory?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You are. The importer of record is legally on the hook for FCC authorization, accurate classification, country-of-origin marking, and declared value, even if your supplier provided the test reports. Get the reports from the factory, but verify them yourself — model numbers, recognized lab, current validity. Customs doesn't care that \"the supplier said it was certified.\""
           }
         }
       ]

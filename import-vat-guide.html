@@ -44,7 +44,7 @@
           "name": "How is import VAT calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The formula every country uses: VAT = (CIF value + customs duty) × VAT rate. CIF is the goods cost plus freight plus insurance. Customs duty is added to CIF before VAT is applied — this means VAT is calculated on the duty-paid value, which makes it a tax on a tax. For example: $10,000 CIF + $500 duty = $10,500 taxable base. At 20% VAT, that's $2,100 in tax. The United States is the only G7 country that does not charge a federal VAT or GST on imports."
+            "text": "The formula every country uses: VAT = (CIF value + customs duty) × VAT rate. CIF is the goods cost plus freight plus insurance. Customs duty is added to CIF before VAT is applied — this means VAT is calculated on the duty-paid value, which makes it a tax on a tax. For example: $10,000 CIF + $500 duty = $10,500 taxable base. At 20% VAT, that's $2,100 in tax. The United States is the only G7 country that does not charge a federal VAT or GST on imports. Use the VAT Calculator to run your numbers across all 7 markets."
           }
         },
         {
@@ -52,15 +52,15 @@
           "name": "Do I pay VAT on the customs duty itself?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every country that charges VAT or GST at import calculates it on CIF + duty — not CIF alone. Customs duty becomes part of the taxable base. This means VAT compounds on top of duty: a 20% VAT rate on a shipment carrying 10% duty produces an effective VAT burden of 22% of the original CIF, not 20%. A $10,000 CIF shipment at 10% duty pays $1,000 in duty, then 20% VAT on $11,000 = $2,200. Total border charges: $3,200 — 32% of CIF. The duty line alone understates the real cost by nearly half."
+            "text": "Yes. Every country that charges VAT or GST at import calculates it on CIF + duty — not CIF alone. Customs duty becomes part of the taxable base. A 20% VAT rate on a shipment carrying 10% duty produces an effective VAT burden of 22% of the original CIF, not 20%. $10,000 CIF at 10% duty = $1,000 duty. Then 20% VAT on $11,000 = $2,200. Total border charges: $3,200 — 32% of CIF. The duty line alone understates the real cost by nearly half. This is not a quirk or a loophole — it's the explicit design of import VAT in every jurisdiction that charges it. Customs authorities define the taxable value as CIF plus all duties paid, including the customs duty."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between customs duty de minimis and VAT de minimis?",
+          "name": "What's the difference between customs duty de minimis and VAT de minimis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are different numbers in most markets. The EU charges a flat €3 per item at or below €150 instead of duty, and has no VAT de minimis at all — VAT applies from the first euro. The UK exempts duty under £135 but VAT from £1. Australia exempts duty under AUD $1,000 but GST from AUD $1. Assuming a shipment clears tax-free because it's under the customs de minimis is the single most common mistake first-time importers make. The duty line and the VAT line are checked separately."
+            "text": "Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are separate thresholds in most markets — and the VAT threshold is almost always lower, often zero. The EU charges a flat €3 per item up to €150 instead of duty, and charges VAT from the first euro. The UK exempts duty under £135 but VAT from the first pound. Australia exempts duty under AUD $1,000 but GST from AUD $1. Assuming a shipment clears tax-free because it's under the customs de minimis is the single most common import costing mistake. The duty line and the VAT line are checked independently. Check the De Minimis Cliff Detector to see both thresholds for each market on your shipment value."
           }
         },
         {
@@ -68,15 +68,15 @@
           "name": "Which country charges the lowest import VAT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The United States — it charges no federal VAT or GST at the border. The next lowest is Canada at 5% federal GST, though provinces with harmonized sales tax charge 13-15%. Australia charges 10% GST. Japan charges 10% JCT (with a combined duty-and-tax de minimis of ¥10,000). Mexico charges 16% IVA. The UK charges 20% VAT. EU member states range from 19% (Germany) to 22% (Italy). Canada's 5% is the lowest non-zero rate among G7 countries, but its CAD $20 de minimis is so low that virtually every commercial shipment pays it — making Canada's effective tax friction higher than the rate suggests."
+            "text": "The United States — it doesn't charge VAT at the border. Among countries that do: Canada at 5% federal GST has the lowest standard rate, but its CAD $20 de minimis means virtually every commercial shipment pays it. Australia's 10% GST is the next lowest. Japan's 10% JCT comes with a combined ¥10,000 de minimis that exempts many smaller shipments entirely. Mexico charges 16% IVA with no meaningful de minimis. The UK charges 20% VAT from the first pound. EU rates range from 19% (Germany) to 22% (Italy), with no VAT de minimis since July 2021. Comparing rates alone is misleading — a 5% rate with no de minimis exemption produces more tax friction than a 10% rate with a generous threshold. The effective burden depends on your shipment value and the threshold, not just the rate. Run it through the VAT Calculator to see the actual dollar amount per market."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I reclaim import VAT if I'm registered for VAT in the importing country?",
+          "name": "Can I reclaim import VAT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you're VAT-registered in the importing country: usually yes. Import VAT is typically recoverable as input tax on your next VAT return. You pay it at the border, then deduct it from the VAT you owe on your sales. The net cash-flow impact is the float between payment and recovery — typically 1-3 months. If you're not VAT-registered locally: no, you cannot reclaim it. The import VAT becomes a permanent cost in your landed cost calculation. For B2B importers, VAT is a cash-flow item. For DTC sellers shipping from abroad without local registration, VAT is a hard cost."
+            "text": "If you're VAT-registered in the importing country: usually yes. Import VAT is recoverable as input tax on your next VAT return. You pay it at the border, then deduct it from the VAT you owe on your sales. The cash-flow impact is the float between payment and recovery — typically 1–3 months. If you're not VAT-registered in the importing country: no, you cannot reclaim it. The import VAT becomes a permanent cost. This distinction is important: for B2B importers with local VAT registration, VAT is a cash-flow item. For DTC sellers shipping from abroad without local registration, VAT is a hard cost embedded in the landed cost calculation. If you're doing volume into a market, registering for VAT/GST is worth it both for recovery and for the ability to ship tax-paid. The recovery alone often justifies the compliance cost at surprisingly low volumes — a monthly duty-paid CIF of $20,000 into the UK at 20% VAT generates $4,000 in recoverable VAT per month. A VAT accountant costs $1,000–2,000/year."
           }
         },
         {
@@ -84,7 +84,23 @@
           "name": "Why doesn't the United States charge VAT on imports?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The US has no federal value-added tax system — it's the only G7 economy without one. US customs assesses duty on the goods value, then stops. State sales taxes are collected on the domestic sale, not at the border. This structural difference means importing into the US is cheaper at the border than importing into any other developed market: a $10,000 CIF shipment pays duty only (typically 2-5%), while the same shipment into Germany pays duty plus 19% EUSt on the duty-paid CIF — often 3-4× the total border cost. The absence of a federal VAT layer is the single largest cost advantage of the US as an import market."
+            "text": "The US has no federal value-added tax system — the only G7 economy without one. US customs assesses duty on the goods value, then stops. The government collects revenue through federal income tax and state-level sales taxes, neither of which are assessed at the port of entry. State sales tax is a transaction between the seller and the buyer's state — customs has no involvement. This structural feature makes the US the cheapest major economy to import into: a shipment that pays $1,468 in combined duty and VAT to enter the UK pays $237 to enter the US for the same goods at the same CIF. No tax policy change, no FTA negotiation, no logistics optimization can close a gap that large. The US's lack of VAT is a permanent structural advantage for importers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the seller doesn't collect VAT when they should?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the seller should have collected VAT at the point of sale (under the UK's £135 rule, the EU's IOSS regime, or Australia's low-value GST system) and didn't: the carrier collects the VAT at the border plus a handling fee, and the customer pays before delivery. The customer experience is a surprise invoice of £20–50 on an order they thought was paid in full. Some customers refuse delivery, dispute the charge, or return the goods — and the seller eats the return shipping. If a pattern of non-collection is identified, the tax authority can assess back taxes plus penalties. HMRC, the EU tax authorities, and the ATO have all increased enforcement on overseas seller VAT compliance since 2021. The cost of compliance is the cost of registration and quarterly filing. The cost of non-compliance is angry customers today and a tax bill with penalties tomorrow. Neither is zero — but one is predictable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the carrier's handling fee count as part of the VAT calculation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The carrier's disbursement fee — the £8–15 DHL charges for advancing the VAT payment at the border — is a separate service charge, not part of the taxable value. You pay VAT on the CIF + duty. You pay the carrier fee on top of that. The fee is not subject to VAT itself in most cases (it's a financial service). But it's a real cost: on a £50 VAT amount, a £12 handling charge is effectively a 24% surcharge on the tax — a surcharge that disappears entirely if the seller collects VAT at the point of sale and ships tax-paid. This is the hidden cost of border-collected VAT that rate comparisons never capture."
           }
         }
       ]

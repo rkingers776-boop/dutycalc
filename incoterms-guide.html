@@ -43,7 +43,7 @@
           "name": "Which Incoterm should I use for my import duty calculation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whether customs taxes the CIF value or just the goods value depends on the destination market. The EU, UK, Mexico, and Japan assess duty on CIF — Cost, Insurance, and Freight to the port of entry. The United States, Canada, and Australia assess it on the goods value alone, with international freight and insurance excluded. If your supplier quotes EXW you must add inland transport at origin, export clearance, and any buying commission to reach the correct dutiable figure before running any duty calculation. Using the EXW price directly will understate your duty bill, sometimes by thousands of dollars."
+            "text": "Depends on the destination, not on preference. The US assesses duty on transaction value, which is an FOB-type basis — freight and insurance come out of the base when the invoice states them separately. The EU, UK, Japan, Mexico and the GCC assess on a CIF-type value that includes them. So in a CIF market a CIF invoice is already the dutiable number, while in the US a CIF invoice has to be split before you have one. On EXW you have neither, because freight and insurance are still to be added."
           }
         },
         {
@@ -51,7 +51,7 @@
           "name": "What's the difference between FOB and CIF?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "FOB (Free On Board) means the seller pays all costs until the goods are loaded onto the vessel at the origin port. CIF (Cost, Insurance, Freight) means the seller also pays for ocean freight and marine insurance to the destination port. For a typical China-to-US shipment, the gap between FOB and CIF is roughly 8-15% of the goods value. Note that the United States taxes the transaction value rather than CIF, so that gap does not enter the US duty base — but you still pay it, and it does enter the duty base for EU, UK, Japanese, and Mexican entries."
+            "text": "FOB ends the seller's cost at the ship's rail at the origin port: the goods, inland haulage to the port and export clearance. CIF adds ocean freight and marine insurance on top of that. In a CIF market the gap between the two invoice prices is also the gap between the two duty bases — on the example above it is $2,200 of value and $264 of duty at 12%."
           }
         },
         {
@@ -59,7 +59,7 @@
           "name": "Should I ask my supplier for FOB or CIF pricing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For most first-time importers, CIF is the safer choice — the supplier handles freight, and you get a single number to plug into your landed cost calculation. For experienced importers shipping full containers, FOB gives you more control: your own forwarder, your own routing, and often better rates than what the supplier marks up. Either way, you need both numbers: FOB to compare factory-gate prices across suppliers, and an estimated CIF to run your actual duty calculation."
+            "text": "By shipment type rather than by habit. On a first shipment from a new supplier, in LCL, ask for CIF: one number, no freight relationship needed, and the supplier's markup is small next to the cost of getting the duty base wrong. On a full container with an established supplier, negotiate FOB and buy the freight yourself, because your forwarder will usually beat the supplier's markup. The mistake that costs money is comparing one supplier's FOB quote against another's CIF quote — convert both to the same basis first."
           }
         },
         {
@@ -67,7 +67,7 @@
           "name": "Does DDP mean I pay nothing at the border?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — DDP (Delivered Duty Paid) means the seller is responsible for all costs including import duties, VAT, customs clearance, and last-mile delivery. You receive the goods at your door, cleared and tax-paid. But 'the seller pays' really means 'the seller priced it in.' A DDP quote that looks 25% higher than a CIF quote may simply reflect the actual duty and VAT that you'd have to pay anyway — the seller isn't absorbing those costs, they're estimating them and wrapping them into the unit price."
+            "text": "Nothing to pay at the border is not the same as nothing to pay. The duty is inside the invoice. Under DDP the seller is normally the importer of record, so the declaration carries the seller's name, and if the classification is challenged later the liability follows whoever is on the entry. Ask for the duty line broken out even when you are not the one paying it."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "What Incoterm gives me the lowest landed cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "EXW (Ex Works) gives you the lowest supplier invoice price — but that's because you're taking on every cost after the factory gate: inland trucking, export clearance, ocean freight, insurance, import duty, VAT, customs brokerage, and last-mile delivery. The 'cheapest' Incoterm on the purchase order is often the most expensive by the time the goods reach your warehouse. Always compare total landed cost — not just the supplier's quoted price — when evaluating offers across different Incoterms."
+            "text": "None of them. On the worked example above, FOB, CIF and DDP all land at $29,836.80 — only the invoice on which the money sits changes. What does change is what you can audit. EXW hides the most, DDP hides it in a single number you cannot verify, and an FOB or CIF figure can be checked against a forwarder quote. Pick the term whose hidden costs you can actually check."
           }
         },
         {
@@ -83,7 +83,7 @@
           "name": "How do I convert an FOB price to CIF for my duty calculation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Add ocean freight and marine insurance to the FOB value. As a rough rule of thumb for 2026 container shipping: add 8-12% of the goods value for full container loads (FCL) and 12-18% for less-than-container loads (LCL) from China to the US. From China to Europe, add 10-14% for FCL. From intra-Asia lanes, add 5-8%. For air freight, the FOB-to-CIF gap is smaller (2-5%) because the transit time is shorter and insurance costs less. These are estimates — your freight forwarder's quote is the real number."
+            "text": "Add freight and insurance to the goods value. Rules of thumb for 2026: 8–12% for FCL from China to the US West Coast, 12–15% for the US East Coast or Europe, 5–8% intra-Asia, and 2–5% for air. The example above uses $20,000 FOB plus 11%, which gives the $22,200 CIF figure the table is built on."
           }
         }
       ]
@@ -488,6 +488,26 @@
         </div>
         <p>A buyer sees three very different prices for identical goods and only one true cost: $29,836.80. The FOB price looks cheapest and leaves $9,836.80 of charges to be discovered later; the DDP price looks expensive and is the only one that cannot grow. The distinction that actually matters is not who pays but who files — under DDP the seller is importer of record, which means the seller's name is on the declaration if the classification is ever challenged.</p>
         <!-- /dc-example -->
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Which Incoterm should I use for my import duty calculation?</h3>
+        <p>Depends on the destination, not on preference. The US assesses duty on transaction value, which is an FOB-type basis — freight and insurance come out of the base when the invoice states them separately. The EU, UK, Japan, Mexico and the GCC assess on a CIF-type value that includes them. So in a CIF market a CIF invoice is already the dutiable number, while in the US a CIF invoice has to be split before you have one. On EXW you have neither, because freight and insurance are still to be added.</p>
+
+        <h3>What's the difference between FOB and CIF?</h3>
+        <p>FOB ends the seller's cost at the ship's rail at the origin port: the goods, inland haulage to the port and export clearance. CIF adds ocean freight and marine insurance on top of that. In a CIF market the gap between the two invoice prices is also the gap between the two duty bases — on the example above it is $2,200 of value and $264 of duty at 12%.</p>
+
+        <h3>Should I ask my supplier for FOB or CIF pricing?</h3>
+        <p>By shipment type rather than by habit. On a first shipment from a new supplier, in LCL, ask for CIF: one number, no freight relationship needed, and the supplier's markup is small next to the cost of getting the duty base wrong. On a full container with an established supplier, negotiate FOB and buy the freight yourself, because your forwarder will usually beat the supplier's markup. The mistake that costs money is comparing one supplier's FOB quote against another's CIF quote — convert both to the same basis first.</p>
+
+        <h3>Does DDP mean I pay nothing at the border?</h3>
+        <p>Nothing to pay at the border is not the same as nothing to pay. The duty is inside the invoice. Under DDP the seller is normally the importer of record, so the declaration carries the seller's name, and if the classification is challenged later the liability follows whoever is on the entry. Ask for the duty line broken out even when you are not the one paying it.</p>
+
+        <h3>What Incoterm gives me the lowest landed cost?</h3>
+        <p>None of them. On the worked example above, FOB, CIF and DDP all land at $29,836.80 — only the invoice on which the money sits changes. What does change is what you can audit. EXW hides the most, DDP hides it in a single number you cannot verify, and an FOB or CIF figure can be checked against a forwarder quote. Pick the term whose hidden costs you can actually check.</p>
+
+        <h3>How do I convert an FOB price to CIF for my duty calculation?</h3>
+        <p>Add freight and insurance to the goods value. Rules of thumb for 2026: 8–12% for FCL from China to the US West Coast, 12–15% for the US East Coast or Europe, 5–8% intra-Asia, and 2–5% for air. The example above uses $20,000 FOB plus 11%, which gives the $22,200 CIF figure the table is built on.</p>
 
         <div class="dc-sources">
                 <p class="sources-title">Primary sources</p>
