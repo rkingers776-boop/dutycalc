@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=b72a39b">
+    <link rel="stylesheet" href="style.css?v=d53ce19">
 
     <!-- Structured Data: Article + FAQ + Breadcrumb -->
     <script type="application/ld+json">
@@ -60,7 +60,7 @@
           "name": "What's the difference between customs duty de minimis and VAT de minimis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are separate thresholds in most markets — and the VAT threshold is almost always lower, often zero. The EU charges a flat €3 per item up to €150 instead of duty, and charges VAT from the first euro. The UK exempts duty under £135 but VAT from the first pound. Australia exempts duty under AUD $1,000 but GST from AUD $1. Assuming a shipment clears tax-free because it's under the customs de minimis is the single most common import costing mistake. The duty line and the VAT line are checked independently. Check the De Minimis Cliff Detector to see both thresholds for each market on your shipment value."
+            "text": "Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are separate thresholds in most markets — and the VAT threshold is almost always lower, often zero. The EU charges a flat €3 per item plus a €2 Union handling fee up to €150 instead of duty, and charges VAT from the first euro. The UK exempts duty under £135 but VAT from the first pound. Australia exempts duty under AUD $1,000 but GST from AUD $1. Assuming a shipment clears tax-free because it's under the customs de minimis is the single most common import costing mistake. The duty line and the VAT line are checked independently. Check the De Minimis Cliff Detector to see both thresholds for each market on your shipment value."
           }
         },
         {
@@ -348,7 +348,7 @@
             <div class="tldr-label">▌ TL;DR — The 30-Second Import VAT Map</div>
             <ul>
                 <li><strong>The formula never changes:</strong> VAT = (CIF + Duty) × Rate. Every country. Every time.</li>
-                <li><strong>Duty de minimis × VAT de minimis.</strong> The EU charges a flat €3 per item at or below €150,
+                <li><strong>Duty de minimis × VAT de minimis.</strong> The EU charges a flat €3 per item plus a €2 Union handling fee at or below €150,
                 and charges VAT from euro one. These are separate thresholds — assuming a shipment clears tax-free because it's under the customs line is the most common import costing mistake.</li>
                 <li><strong>VAT compounds on duty.</strong> 10% duty + 20% VAT = 22% effective VAT on CIF, not 20%. The duty becomes part of the taxable base. This is a tax on a tax, by design.</li>
                 <li><strong>The US has no VAT.</strong> It's the only G7 country without a border-level consumption tax. Importing into the US is structurally cheaper than importing into any other developed market — often by 15–22% of CIF.</li>
@@ -393,9 +393,9 @@
             <p>Every major market publishes a de minimis figure. Most importers assume one number covers everything — that below the threshold, the shipment clears free of all charges. That assumption is wrong in almost every jurisdiction outside the US and Japan.</p>
 
             <p>The EU is the starkest example. The €150 de minimis for customs duty used to be well-publicized; since 1
-            July 2026 it has been replaced by a flat €3 per item, so a €30 shipment is no longer duty-free either. The
-            EU abolished its €22 VAT de minimis back in July 2021. A €30 shipment from China to Germany now pays €3 in
-            duty plus 19% EUSt on the CIF value — because VAT applies from the first euro. No floor. The seller either registered for IOSS and collected the VAT at checkout, or the carrier collects it at delivery plus a €10–20 handling fee. Either way, the tax gets paid.</p>
+            July 2026 it has been replaced by a flat €3 duty plus a €2 handling fee, so a €30 shipment is no longer duty-free either. The
+            EU abolished its €22 VAT de minimis back in July 2021. A €30 shipment from China to Germany now pays €5 in
+            fixed charges plus 19% EUSt on the CIF value — because VAT applies from the first euro. No floor. The seller either registered for IOSS and collected the VAT at checkout, or the carrier collects it at delivery plus a €10–20 handling fee. Either way, the tax gets paid.</p>
 
             <p>The UK has a similar split: £135 for customs duty, but VAT from the first pound on commercial imports. Australia: AUD $1,000 FOB for customs duty, but GST from AUD $1 on low-value imported goods, collected at the point of sale by the seller or marketplace. Only Japan bundles both under one combined threshold (¥10,000), and the US has no VAT at all to split. Every other market — you check two numbers, not one.</p>
 
@@ -454,7 +454,7 @@
                         <td class="fee-num" style="color:#991b1b;">19–22%</td>
                         <td>CIF + Duty</td>
                         <td style="color:#991b1b;font-weight:700;">None — VAT from €0.01</td>
-                        <td>Flat €3 per item at or below €150</td>
+                        <td>Flat €3 + €2 per item at or below €150</td>
                         <td>IOSS (seller) or border (carrier)</td>
                     </tr>
                     <tr class="vs-red">
@@ -526,7 +526,7 @@
             <p>The EU applies a uniform external customs tariff (the TARIC) and a single set of customs rules across all 27 member states. But VAT rates are set nationally — 19% in Germany, 20% in France, 21% in the Netherlands, 22% in Italy. The rate you pay is the rate of the member state where the goods enter free circulation. If your goods clear through Rotterdam (Netherlands) but are destined for a warehouse in Frankfurt (Germany), Dutch BTW at 21% applies at the border — unless you use a bonded warehouse or customs suspension procedure to defer the tax to the destination country. Most importers don't, because bonded warehousing adds administrative cost that only makes sense at volume.</p>
 
             <p>Since July 2021, the €22 VAT exemption has been gone. Every commercial import — every single one — pays VAT from the first euro of CIF. The €150 duty line still marks a boundary, but it no longer separates free from dutiable: since 1 July
-            2026, goods at or below €150 pay a flat €3 per item instead of duty, and goods above it pay ordinary TARIC
+            2026, goods at or below €150 pay a flat €3 duty plus a €2 handling fee instead of duty, and goods above it pay ordinary TARIC
             duty plus VAT. The split catches a lot of importers who read "€150 de minimis" and stop reading before the VAT paragraph.</p>
 
             <p>The IOSS (Import One-Stop Shop) system is the EU's answer to DTC e-commerce. Non-EU sellers register in one EU member state, collect VAT at the applicable rate for the customer's country at checkout, and remit quarterly through a single portal. Shipments with IOSS-registered VAT IDs clear customs as tax-paid — no carrier fees, no surprise invoice. Without IOSS: the carrier collects VAT at delivery plus a €10–20 brokerage fee, the customer pays before receiving the package, and the customer is unhappy. The registration itself is straightforward — an online application through any EU member state's IOSS portal. The ongoing compliance — 27 different VAT rates, quarterly filings, transaction records — is what costs. Most small DTC brands use a VAT intermediary (Avalara, TaxJar, SimplyVAT) to handle the filings rather than doing it manually.</p>
@@ -670,7 +670,7 @@
             <p>Yes. Every country that charges VAT or GST at import calculates it on CIF + duty — not CIF alone. Customs duty becomes part of the taxable base. A 20% VAT rate on a shipment carrying 10% duty produces an effective VAT burden of 22% of the original CIF, not 20%. $10,000 CIF at 10% duty = $1,000 duty. Then 20% VAT on $11,000 = $2,200. Total border charges: $3,200 — 32% of CIF. The duty line alone understates the real cost by nearly half. This is not a quirk or a loophole — it's the explicit design of import VAT in every jurisdiction that charges it. Customs authorities define the taxable value as CIF plus all duties paid, including the customs duty.</p>
 
             <h3>What's the difference between customs duty de minimis and VAT de minimis?</h3>
-            <p>Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are separate thresholds in most markets — and the VAT threshold is almost always lower, often zero. The EU charges a flat €3 per item up to €150 instead of duty, and charges VAT from the first euro. The UK
+            <p>Customs duty de minimis is the shipment value below which no customs duty is charged. VAT de minimis is the value below which no VAT is charged. These are separate thresholds in most markets — and the VAT threshold is almost always lower, often zero. The EU charges a flat €3 per item plus a €2 Union handling fee up to €150 instead of duty, and charges VAT from the first euro. The UK
             exempts duty under £135 but VAT from the first pound. Australia exempts duty under AUD $1,000 but GST from AUD $1. Assuming a shipment clears tax-free because it's under the customs de minimis is the single most common import costing mistake. The duty line and the VAT line are checked independently. Check the <a href="/de-minimis-checker">De Minimis Cliff Detector</a> to see both thresholds for each market on your shipment value.</p>
 
             <h3>Which country charges the lowest import VAT?</h3>
@@ -821,9 +821,9 @@
         </div>
     </footer>
 
-    <script src="main.js?v=b72a39b"></script>
-    <script src="sw-register.js?v=b72a39b"></script>
-    <script src="analytics.js?v=b72a39b" defer></script>
-    <script src="next-step.js?v=b72a39b" defer></script>
+    <script src="main.js?v=d53ce19"></script>
+    <script src="sw-register.js?v=d53ce19"></script>
+    <script src="analytics.js?v=d53ce19" defer></script>
+    <script src="next-step.js?v=d53ce19" defer></script>
 </body>
 </html>

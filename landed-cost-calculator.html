@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=b72a39b">
+    <link rel="stylesheet" href="style.css?v=d53ce19">
     <style>
         /* ── Landed Cost Calculator — Component Styles ── */
         .lc-input-panel {
@@ -364,7 +364,7 @@
                 </thead>
                 <tbody id="lc-tbody" role="status" aria-live="polite"></tbody>
             </table>
-            <p style="font-size:0.78rem;color:#64748B;margin-top:10px;">Estimation notes: exchange rates are a June 2026 mid-market snapshot. Duty and VAT rates are market-average MFN estimates and can be adjusted per HS code. Valuation basis: the US, Canada and Australia assess goods value (FOB); the EU, UK, Mexico, Japan and the GCC states assess CIF. De minimis test: the UK tests the freight-inclusive consignment value against £135, Japan tests freight-inclusive CIF against ¥10,000, and Mexico tests consignment value against USD 50; other markets test goods value. Two 2025–26 changes are reflected above: the US Section 321 exemption has been suspended since 29 August 2025, and the EU replaced its €150 duty exemption with a flat €3 per item on 1 July 2026. Actual charges are determined by the customs authority.</p>
+            <p style="font-size:0.78rem;color:#64748B;margin-top:10px;">Estimation notes: exchange rates are a June 2026 mid-market snapshot. Duty and VAT rates are market-average MFN estimates and can be adjusted per HS code. Valuation basis: the US, Canada and Australia assess goods value (FOB); the EU, UK, Mexico, Japan and the GCC states assess CIF. De minimis test: the UK tests the freight-inclusive consignment value against £135, Japan tests freight-inclusive CIF against ¥10,000, and Mexico tests consignment value against USD 50; other markets test goods value. Two 2025–26 changes are reflected above: the US Section 321 exemption has been suspended since 29 August 2025, and the EU replaced its €150 duty exemption with a flat €3 per item on 1 July 2026, joined on 1 November 2026 by a €2 Union handling fee per item — the EU row assumes a single declared item line, so its low-value charge reads €5 before VAT. Actual charges are determined by the customs authority.</p>
         </div>
 
         <!-- ═══ HOW EACH MARKET CALCULATES ═══ -->
@@ -387,14 +387,17 @@
 
             <div class="lc-bd-card">
                 <h4>🇪🇺 European Union — VAT from Euro One</h4>
-                <div class="lc-bd-formula">CIF → Duty (flat €3 per item at or below €150; full TARIC above) → VAT (on
-                duty-paid value, from €1)</div>
+                <div class="lc-bd-formula">CIF → Duty (flat €3 per item at or below €150, plus €2 Union
+                handling fee; full TARIC above) → VAT (on duty-paid value, from €1)</div>
                 <p>The €150 line works differently than it used to. The EU ended its €150 duty exemption on 1 July
                 2026: a consignment at or below €150 now pays a flat <strong>€3 per item</strong> in duty instead of
-                nothing, and above €150 full TARIC duty applies on the CIF, not just the excess. VAT, separately, has
+                nothing, and from 1 November 2026 a <strong>€2 Union handling fee</strong> per item is charged on top,
+                so a single-line parcel clears at €5 before VAT. Above €150 full TARIC duty applies on the CIF,
+                not just the excess, and the €2 fee still rides on distance sales. VAT, separately, has
                 <em>no floor</em> — the €22 exemption was scrapped in July 2021. So a €30 shipment from China now pays
-                the €3 flat duty plus 21% VAT and the carrier's €10–20 clearance fee if the seller isn't
-                IOSS-registered. The EU's IOSS system lets non-EU sellers collect VAT at checkout and remit directly —
+                €3 of duty and €2 of handling fee plus 21% VAT and the carrier's €10–20 clearance fee if the seller isn't
+                IOSS-registered — the fee itself is inside the VAT base. The EU's IOSS system lets non-EU sellers
+                collect VAT at checkout and remit directly —
                 but only if you register. If you don't, your customer pays at delivery, and they won't be happy about
                 it. <a href="/china-to-germany-customs">China→Germany calculator</a> walks through the ATLAS filing
                 step by step.</p>
@@ -628,6 +631,9 @@
                 deMinimis: 150, vatDeMinimis: 0,
                 dmBasis: 'fob',   // €150 tests goods value only
                 vatRate: 21, dutyOn: 'cif', vatLabel: 'VAT 21%',
+                // At or below €150 the EU charges €3 duty + €2 Union handling fee
+                // per declared item (one item line assumed here). No duty relief is left.
+                lowValue: { duty: 3, fee: 2, ceiling: 150 },
                 corridorLink: '/china-to-germany-customs', corridorLabel: 'China→Germany'
             },
             uk: {
@@ -754,7 +760,10 @@
                 // De minimis check — UK/Japan compare CIF (incl. freight), others goods value
                 var dmBase = (mk.dmBasis === 'cif') ? cifLocal : fobLocal;
                 var underDM = dmBase <= mk.deMinimis;
-                var dutyAmount = underDM ? 0 : dutyBase * (dutyRate / 100);
+                var lv = mk.lowValue;
+                var underLV = !!(lv && dmBase <= lv.ceiling);
+                var dutyAmount = underLV ? (lv.duty + lv.fee)
+                                 : (underDM ? 0 : dutyBase * (dutyRate / 100));
 
                 // VAT check
                 var underVatDM = mk.vatDeMinimis > 0 && dmBase <= mk.vatDeMinimis;
@@ -767,7 +776,11 @@
                 var effectiveRate = cifLocal > 0 ? ((totalLanded - cifLocal) / cifLocal * 100) : 0;
 
                 var dutyCell, vatCell;
-                if (underDM && mk.vatRate === 0) {
+                if (underLV) {
+                    dutyCell = '<td class="lc-duty-cell">' + fmtMoney(dutyAmount, mk.currency) +
+                        '<br><span style="font-size:0.7rem;color:var(--text-muted);">€3 duty + €2 fee</span></td>';
+                    vatCell = '<td>' + fmtMoney(vatAmount, mk.currency) + '</td>';
+                } else if (underDM && mk.vatRate === 0) {
                     dutyCell = '<td class="lc-free-cell">Duty-free</td>';
                     vatCell = '<td class="lc-free-cell">N/A</td>';
                 } else if (underDM && mk.vatDeMinimis === 0) {
@@ -842,9 +855,9 @@
     })();
     </script>
 
-    <script src="main.js?v=b72a39b"></script>
-    <script src="sw-register.js?v=b72a39b"></script>
-    <script src="analytics.js?v=b72a39b" defer></script>
-    <script src="next-step.js?v=b72a39b" defer></script>
+    <script src="main.js?v=d53ce19"></script>
+    <script src="sw-register.js?v=d53ce19"></script>
+    <script src="analytics.js?v=d53ce19" defer></script>
+    <script src="next-step.js?v=d53ce19" defer></script>
 </body>
 </html>

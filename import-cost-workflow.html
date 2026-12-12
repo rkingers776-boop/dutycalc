@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=b72a39b">
+    <link rel="stylesheet" href="style.css?v=d53ce19">
     <style>
         .article-body { margin: 0 auto; }
         .article-lede { font-size: 1.15rem; color: var(--text-primary); line-height: 1.75; margin: 0 0 36px; font-weight: 500; border-left: 3px solid var(--offshore-green); padding-left: 24px; }
@@ -315,7 +315,7 @@
                         <tr><td>🇺🇸 United States</td><td>None — suspended 29 Aug
                         2025</td><td><strong>FOB</strong></td><td>0% (no federal VAT)</td><td>—</td><td>No (informal
                         entry at low values)</td></tr>
-                        <tr><td>🇪🇺 European Union</td><td>Flat €3 per item ≤ €150 (duty); no VAT de
+                        <tr><td>🇪🇺 European Union</td><td>Flat €3 + €2 per item ≤ €150; no VAT de
                         minimis</td><td>CIF</td><td>17–27% (varies by member state)</td><td>€0 (no floor since
                         2021)</td><td>No (IOSS for B2C)</td></tr>
                         <tr><td>🇬🇧 United Kingdom</td><td>£135 consignment</td><td>CIF</td><td>20%</td><td>£0 (seller collects under £135)</td><td>No</td></tr>
@@ -334,7 +334,7 @@
             <p style="font-size:0.78rem;color:var(--text-muted);margin-top:-16px;">Snapshot as of 16 October 2026. Thresholds can change — check our <a href="/de-minimis-value-guide">Global
             De Minimis Guide</a> for updates. Two of the seven lines above moved during 2025–26: the US exemption was
             suspended on 29 August 2025 and the EU’s €150 duty exemption was replaced by a flat €3 per item on 1 July
-            2026. "Dutiable Base" is the value customs multiplies the rate against, and it is the column most often
+            2026, with a €2 Union handling fee added from November. "Dutiable Base" is the value customs multiplies the rate against, and it is the column most often
             got wrong — the US, Canada and Australia use the goods value, everyone else here uses CIF. "VAT Floor"
             means the value below which VAT is not charged; "0" means VAT applies from the first dollar.</p>
 
@@ -399,15 +399,15 @@
             <!-- ═══ EU — Q&A embedded rhythm ═══ -->
             <div class="mkt-card">
                 <h3><span class="mkt-flag">🇪🇺</span> European Union</h3>
-                <span class="mkt-formula">CIF → Duty (flat €3 per item at or below €150, full TARIC on CIF above) →
+                <span class="mkt-formula">CIF → Duty (flat €3 duty + €2 handling fee per item at or below €150, full TARIC on CIF above) →
                 VAT (on duty-paid value, from €1) → + carrier clearance fee if no IOSS</span>
                 <p>The €150 line still exists, but it stopped being a free/dutiable boundary in July 2026 — which
                 catches first-time importers regularly.</p>
-                <p><strong>Duty:</strong> at or below €150 a consignment now pays a flat <strong>€3 per item</strong>
+                <p><strong>Duty:</strong> at or below €150 a consignment now pays a flat <strong>€3 per item</strong> plus a <strong>€2 handling fee</strong>
                 instead of duty — Council Regulation (EU) 2026/382 ended the old exemption on 1 July 2026 and the flat
                 charge runs until 1 July 2028. Above €150 — and our $5,000 shipment is well over — ordinary TARIC
                 rates apply to the CIF value. <strong>VAT:</strong> there is no floor. The €22 VAT exemption died back
-                in July 2021. A €30 shipment now pays €3 in duty rather than nothing, and still gets hit with 19–21%
+                in July 2021. A €30 shipment now pays €5 in fixed charges rather than nothing, and still gets hit with 19–21%
                 VAT plus the carrier’s €10–20 clearance fee if the seller isn’t IOSS-registered. The customs officer
                 processes this a hundred times a day. They’ve seen every variation of "but I thought it was
                 exempt."</p>
@@ -420,7 +420,7 @@
                         <tr><td>+ Ocean freight</td><td>€734</td></tr>
                         <tr><td>+ Marine insurance</td><td>€110</td></tr>
                         <tr style="border-top:1px solid var(--border-light);"><td><strong>CIF value</strong></td><td><strong>€5,431</strong></td></tr>
-                        <tr><td>€150 line</td><td>Above it — full TARIC on CIF (at or below: flat €3 per
+                        <tr><td>€150 line</td><td>Above it — full TARIC on CIF (at or below: flat €3 + €2 per
                         item)</td></tr>
                         <tr><td>MFN duty (electronics, 2.5% TARIC average)</td><td>€135.78</td></tr>
                         <tr><td>Duty-paid CIF</td><td>€5,566.78</td></tr>
@@ -674,7 +674,7 @@
             excess. Canada still offers only CAD $20, Australia AUD $1,000, the UK £135 and Japan ¥10,000. The US
             offers nothing — Section 321 was suspended on 29 August 2025, so there is no line to plan around and no
             reason to split a shipment. The EU no longer offers relief either: at or below €150 a consignment pays a
-            flat €3 per item, so the crossing is no longer free on either side. Where a real line does exist, being
+            flat €3 per item plus a €2 handling fee, so the crossing is no longer free on either side. Where a real line does exist, being
             within 10% of it is worth restructuring for. Our <a href="/de-minimis-checker">De Minimis Checker</a>
             shows which thresholds still stand and how close you are to each.</p>
 
@@ -809,7 +809,7 @@
                 <li><strong>Ready to run the full landed cost with freight, insurance, duty, and VAT?</strong> → <a href="/landed-cost-calculator">Landed Cost Calculator</a></li>
                 <li><strong>Worried your shipment value is near a de minimis cliff?</strong> → <a href="/de-minimis-checker">De Minimis Cliff Detector</a></li>
                 <li><strong>Need the Section 301 product exclusion list?</strong> → <a href="/section-301-china-tariffs-guide">Section 301 Guide</a></li>
-                <li><strong>Looking for product-specific corridor data?</strong> → <a href="/corridors">Trade Corridor Directory</a> (42 corridors)</li>
+                <li><strong>Looking for product-specific corridor data?</strong> → <a href="/corridors">Trade Corridor Directory</a> (45 corridors)</li>
             </ul>
 
         </div><!-- /.article-body -->
@@ -906,9 +906,9 @@
         </div>
     </footer>
 
-    <script src="main.js?v=b72a39b"></script>
-    <script src="sw-register.js?v=b72a39b"></script>
-    <script src="analytics.js?v=b72a39b" defer></script>
-    <script src="next-step.js?v=b72a39b" defer></script>
+    <script src="main.js?v=d53ce19"></script>
+    <script src="sw-register.js?v=d53ce19"></script>
+    <script src="analytics.js?v=d53ce19" defer></script>
+    <script src="next-step.js?v=d53ce19" defer></script>
 </body>
 </html>

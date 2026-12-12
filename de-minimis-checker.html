@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=b72a39b">
+    <link rel="stylesheet" href="style.css?v=d53ce19">
 <meta property="og:image" content="https://www.dutycalc.online/og/de-minimis-checker.jpg?v=4ce365e">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -139,11 +139,11 @@
             <div class="threshold-card" id="card-eu">
                 <div class="threshold-card-head">
                     <span class="threshold-flag">🇪🇺</span>
-                    <h3>European Union — €3 Flat (Duty) / €0 (VAT)</h3>
+                    <h3>European Union — €3 + €2 Flat (Duty) / €0 (VAT)</h3>
                 </div>
                 <p>The duty side of this threshold no longer exists. Council Regulation (EU) 2026/382 ended the
                 <strong>€150 duty exemption</strong> on 1 July 2026: consignments at or below €150 now pay a flat
-                <strong>€3 per item</strong> instead of duty, and ordinary TARIC rates apply above that line on the
+                <strong>€3 per item</strong> plus a <strong>€2 Union handling fee</strong> instead of duty, and ordinary TARIC rates apply above that line on the
                 CIF value. The flat charge runs until 1 July 2028. What has not changed is <strong>VAT</strong>, which
                 has had a zero de minimis floor since July 2021, when the EU abolished the old €22 exemption. Every euro of import value attracts VAT — collected either through IOSS at the point of sale or by the carrier at delivery with a handling fee. If you sell B2C into the EU and you're not IOSS-registered, your customer gets an email from DHL demanding 20%+ of the purchase price plus a €10-20 processing charge before they'll release the package. That email is the number one cause of refused deliveries and chargebacks for non-EU sellers. Duty is the easy part. VAT is the cliff.</p>
                 <p class="threshold-link"><a href="/china-to-france-customs">China→France calculator</a> &nbsp;|&nbsp; <a href="/china-to-germany-customs">China→Germany calculator</a> &nbsp;|&nbsp; <a href="/de-minimis-value-guide">Full threshold guide</a></p>
@@ -411,11 +411,11 @@
                 flatDuty: 3,
                 flatDutyLabel: '€3 duty',
                 thresholdLabel: '€3 + €2 per item up to €150',
-                note: 'The €150 duty exemption ended on 1 July 2026. At or below that line the charge is a flat €3 duty per item plus a €2 Union handling fee (R2108/26), both from 1 November 2026; above it, ordinary TARIC rates apply. VAT applies from the first euro either way.',
+                note: 'The €150 duty exemption ended on 1 July 2026. At or below that line the charge is a flat €3 duty per item since 1 July 2026 plus a €2 Union handling fee (R2108/26) from 1 November 2026; above it, ordinary TARIC rates apply. VAT applies from the first euro either way.',
                 corridorLink: '/china-to-france-customs',
                 corridorLabel: 'China→France calculator',
-                                overNote: 'Ordinary TARIC duty on the full CIF above €150, plus VAT from the first euro.',
-                nearNote: 'The €3 flat charge and ordinary duty are mutually exclusive — and the crossover is a cliff, not a ramp. A €149 item costs €3; a €151 item costs full TARIC duty.'
+                                overNote: 'Ordinary TARIC duty on the full CIF above €150, plus the €2 handling fee on distance sales, plus VAT from the first euro.',
+                nearNote: 'The €3 flat charge and ordinary duty are mutually exclusive — and the crossover is a cliff, not a ramp. A €149 item costs €5 in fixed charges; a €151 item costs full TARIC duty.'
             },
             {
                 id: 'uk',
@@ -654,9 +654,9 @@
     })();
     </script>
 
-    <script src="main.js?v=b72a39b"></script>
-    <script src="sw-register.js?v=b72a39b"></script>
-    <script src="analytics.js?v=b72a39b" defer></script>
-    <script src="next-step.js?v=b72a39b" defer></script>
+    <script src="main.js?v=d53ce19"></script>
+    <script src="sw-register.js?v=d53ce19"></script>
+    <script src="analytics.js?v=d53ce19" defer></script>
+    <script src="next-step.js?v=d53ce19" defer></script>
 </body>
 </html>

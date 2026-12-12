@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=b72a39b">
+    <link rel="stylesheet" href="style.css?v=d53ce19">
 <meta property="og:image" content="https://www.dutycalc.online/og/korea-to-germany-electronics.jpg?v=e9d4c95">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -93,7 +93,7 @@
             <p class="intro-note">Enter the goods value and the freight-and-insurance cost in EUR. The estimator applies the 0% FTA preference and 19% German VAT on the CIF-plus-duty base. If the origin declaration is missing, the corridor falls back to MFN — 8% on bearings, 6.5% on plastic parts, 3.5% on auto parts.</p>
             <p class="intro-note">The default values (€32,000 goods + €2,400 shipping and insurance) represent an electronics consignment into Hamburg. Adjust both fields to match your invoice.</p>
 
-            <section class="calculator" data-duty-rate="0.0" data-vat-rate="19" data-deminimis="0" data-currency="EUR" data-vat-deminimis="0" data-threshold-base="cif" data-low-value-flat="3" data-low-value-ceiling="150" data-layer-note="EU low-value rule: the €150 duty relief ended on 1 July 2026, and TARIC now carries two charges on small parcels — a flat €3 per item plus a €2 Union handling fee, both from 1 November 2026. This tool applies the €3 duty; the €2 fee is not added." data-autocalc>
+            <section class="calculator" data-duty-rate="0.0" data-vat-rate="19" data-deminimis="0" data-currency="EUR" data-vat-deminimis="0" data-threshold-base="cif" data-low-value-flat="3" data-low-value-ceiling="150" data-low-value-fee="2" data-layer-note="EU low-value rule: the &euro;150 duty relief ended on 1 July 2026 and a flat &euro;3 duty per declared item applies at or below it; from 1 November 2026 a &euro;2 Union handling fee is charged on top, so this tool books &euro;5 per item line. Each further distinct item adds another &euro;5. VAT runs from the first euro." data-autocalc>
                 <h2>Free Duty &amp; VAT Estimator</h2>
                 <div class="calc-row">
                     <label for="cargo-value">Electronics Commercial Value (EUR)</label>
@@ -292,10 +292,10 @@
     </footer>
 
     <!-- Calculator logic lives in main.js so every lane shares one engine. -->
-    <script src="rate-data.js?v=b72a39b"></script>
-    <script src="main.js?v=b72a39b"></script>
-    <script src="sw-register.js?v=b72a39b"></script>
-    <script src="analytics.js?v=b72a39b" defer></script>
-    <script src="next-step.js?v=b72a39b" defer></script>
+    <script src="rate-data.js?v=d53ce19"></script>
+    <script src="main.js?v=d53ce19"></script>
+    <script src="sw-register.js?v=d53ce19"></script>
+    <script src="analytics.js?v=d53ce19" defer></script>
+    <script src="next-step.js?v=d53ce19" defer></script>
 </body>
 </html>

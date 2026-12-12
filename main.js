@@ -32,6 +32,41 @@
         }
     }
 
+    // ── UNION HANDLING FEE ROW ──────────────────────
+    // The EU charges a separate €2 per declared item from 1 Nov 2026, on top of
+    // the €3 low-value duty and inside the VAT base. Only rendered when the
+    // low-value branch actually fires, so ad valorem consignments stay clean.
+    function renderFeeRow(root, host, sym, fee) {
+        if (!host) return;
+        var existing = root.querySelector('.res-fee-row');
+        if (!fee || fee <= 0) {
+            if (existing) existing.parentNode.removeChild(existing);
+            return;
+        }
+        if (!existing) {
+            var isList = host.tagName === 'UL';
+            var row = document.createElement(isList ? 'li' : 'div');
+            row.className = isList ? 'res-fee-row' : 'result-line res-fee-row';
+            var label = document.createElement('span');
+            if (!isList) label.className = 'result-label';
+            label.textContent = 'Union handling fee (\u20ac2 per item):';
+            var value = document.createElement('span');
+            value.className = isList ? 'res-fee' : 'result-value res-fee';
+            row.appendChild(label);
+            row.appendChild(value);
+            var anchor = isList ? host.querySelector('.res-total-tax') : host.querySelector('.result-total');
+            if (anchor) {
+                if (isList) anchor = anchor.closest('li') || anchor;
+                anchor.parentNode.insertBefore(row, anchor);
+            } else {
+                host.appendChild(row);
+            }
+            existing = row;
+        }
+        var span = existing.querySelector('.res-fee');
+        if (span) span.textContent = sym + fee.toFixed(2);
+    }
+
     // ── CORE DUTY CALCULATION ENGINE ─────────────────────
     function globalDutyCalc(buttonElement) {
         var card = buttonElement.closest('.calculator-card');
@@ -60,12 +95,16 @@
         var surcharge  = parseFloat(cfg.getAttribute('data-duty-surcharge')) || 0;
         var floorRate  = parseFloat(cfg.getAttribute('data-duty-floor')) || 0;
         // Low-value consignment rule: the EU replaced its €150 duty exemption with a
-        // flat per-item charge (Council Regulation (EU) 2026/382) on 1 July 2026.
-        // Charging the full ad valorem rate on a €40 parcel would overstate it badly.
+        // flat per-item charge (Council Regulation (EU) 2026/382) on 1 July 2026, and from
+        // 1 November 2026 a €2 Union handling fee per item (Delegated Reg (EU) 2026/2152)
+        // sits on top of it, inside the VAT base. Charging the full ad valorem rate on a
+        // €40 parcel would overstate it badly.
         var lowValueFlat    = parseFloat(cfg.getAttribute('data-low-value-flat'));
         var lowValueCeiling = parseFloat(cfg.getAttribute('data-low-value-ceiling'));
+        var lowValueFee     = parseFloat(cfg.getAttribute('data-low-value-fee'));
         if (isNaN(lowValueFlat)) lowValueFlat = 0;
         if (isNaN(lowValueCeiling)) lowValueCeiling = 0;
+        if (isNaN(lowValueFee)) lowValueFee = 0;
         var layerNote = cfg.getAttribute('data-layer-note') || '';
         // Valuation basis: 'fob' (goods value only — United States, Canada,
         // Australia) or 'cif' (goods plus international freight and insurance —
@@ -92,6 +131,7 @@
 
         var totalCIF       = itemValue + shippingCost;
         var calculatedDuty = 0;
+        var calculatedFee  = 0;
         var calculatedVAT  = 0;
         // The dutiable base, which is not the same number as the landed cost.
         // On an FOB market the rate lands on the goods value and the freight rides
@@ -109,16 +149,17 @@
             // Below the ceiling the flat charge replaces duty outright — it is not
             // added on top. It is charged per consignment item; one item is assumed here.
             calculatedDuty = lowValueFlat;
+            calculatedFee  = lowValueFee;
             layerApplied = layerNote;
         } else if (valueBase > deMinimis) {
             calculatedDuty = valueBase * (effectiveRate / 100);
             if (effectiveRate > dutyRate) layerApplied = layerNote;
         }
         if (valueBase > vatDeMinimis) {
-            calculatedVAT = (totalCIF + calculatedDuty) * (vatRate / 100);
+            calculatedVAT = (totalCIF + calculatedDuty + calculatedFee) * (vatRate / 100);
         }
 
-        var totalTax        = calculatedDuty + calculatedVAT;
+        var totalTax        = calculatedDuty + calculatedFee + calculatedVAT;
         var finalLandedCost = totalCIF + totalTax;
 
         var sym = getCurrencySymbol(card);
@@ -136,6 +177,7 @@
         setRes('.res-vat',       sym + calculatedVAT.toFixed(2));
         setRes('.res-total-tax', sym + totalTax.toFixed(2));
         setRes('.res-landed',    sym + finalLandedCost.toFixed(2));
+        renderFeeRow(cfg, resultBox ? resultBox.querySelector('ul') : null, sym, calculatedFee);
 
         // Policy-layer line, created on demand under the result list.
         renderLayerNote(card, resultBox ? resultBox.querySelector('ul') : null, layerApplied);
@@ -193,8 +235,10 @@
         var floorRate  = parseFloat(root.getAttribute('data-duty-floor')) || 0;
         var lowValueFlat    = parseFloat(root.getAttribute('data-low-value-flat'));
         var lowValueCeiling = parseFloat(root.getAttribute('data-low-value-ceiling'));
+        var lowValueFee     = parseFloat(root.getAttribute('data-low-value-fee'));
         if (isNaN(lowValueFlat)) lowValueFlat = 0;
         if (isNaN(lowValueCeiling)) lowValueCeiling = 0;
+        if (isNaN(lowValueFee)) lowValueFee = 0;
         var layerNote = root.getAttribute('data-layer-note') || '';
 
         var currency = root.getAttribute('data-currency') || 'USD';
@@ -219,15 +263,17 @@
         if (floorRate > 0 && effectiveRate < floorRate) effectiveRate = floorRate;
         var layerApplied = '';
         var duty;
+        var fee = 0;
         if (lowValueFlat > 0 && lowValueCeiling > 0 && valueBase <= lowValueCeiling) {
             duty = lowValueFlat;
+            fee = lowValueFee;
             layerApplied = layerNote;
         } else {
             duty = valueBase > deMinimis ? valueBase * (effectiveRate / 100) : 0;
             if (duty > 0 && effectiveRate > dutyRate) layerApplied = layerNote;
         }
-        var vat  = (valueBase > vatDeMin && vatRate > 0) ? (cif + duty) * (vatRate / 100) : 0;
-        var total = cif + duty + vat;
+        var vat  = (valueBase > vatDeMin && vatRate > 0) ? (cif + duty + fee) * (vatRate / 100) : 0;
+        var total = cif + duty + fee + vat;
 
         function fill(span, val) {
             if (!span) return;
@@ -238,6 +284,9 @@
         fill(legacyFirst(root, ['#duty-result', '#dutyResult', '#result-duty', '#tariff-result']), duty);
         fill(legacyFirst(root, ['#vat-result', '#vatResult', '#result-vat', '#jctResult']), vat);
         fill(legacyFirst(root, ['#total-result', '#landed-result', '#landedResult', '#result-total']), total);
+        renderFeeRow(root,
+            legacyFirst(root, ['#calc-results', '.calc-results', '#results', '#calc-result']),
+            sym, fee);
 
         // Policy-layer line, created on demand inside the legacy results block.
         renderLayerNote(root, legacyFirst(root, ['#calc-results', '.calc-results', '#results', '#calc-result']), layerApplied);

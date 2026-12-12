@@ -1,6 +1,6 @@
 # DutyCalc Online — Global Customs Duty & Landed Cost Platform
 
-**Know your true landed cost before you ship.** Free, browser-local customs duty, VAT, and landed cost calculators covering 36 international trade corridors. No accounts, no tracking — all computation runs in your browser.
+**Know your true landed cost before you ship.** Free, browser-local customs duty, VAT, and landed cost calculators covering 45 international trade corridors. No accounts, no tracking — all computation runs in your browser.
 
 🌐 **Live site:** [dutycalc.online](https://www.dutycalc.online/)  
 📦 **GitHub Pages mirror:** [rkingers776-boop.github.io/dutycalc](https://rkingers776-boop.github.io/dutycalc/)
@@ -9,7 +9,7 @@
 
 ## What This Is
 
-DutyCalc is a suite of **80+ static HTML pages** that answer the single hardest question in international trade: *"What will this actually cost me, door-to-door, after all duties, taxes, and fees?"*
+DutyCalc is a suite of **106 static HTML pages (105 in sitemap.xml)** that answer the single hardest question in international trade: *"What will this actually cost me, door-to-door, after all duties, taxes, and fees?"*
 
 Each tool targets a specific trade lane or product category. Pick your lane, enter your numbers, see the real landed cost instantly — no spreadsheets, no customs broker quotes, no government portal logins.
 
@@ -158,7 +158,7 @@ dutycalc/
 ├── icon-192.png / icon-512.png / *-maskable.png
 ├── robots.txt / sitemap.xml
 ├── _redirects              # Cloudflare Pages routing rules
-├── *.html                  # 84 tool / guide / corridor pages
+├── *.html                  # 106 HTML pages (105 in sitemap.xml)
 └── build.ps1               # Cache-busting: combined SHA256 of style.css + main.js
 ```
 

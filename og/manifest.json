@@ -24,6 +24,11 @@
   "category": "guide",
   "v": "7dcad2e"
  },
+ "cambodia-to-germany-apparel": {
+  "title": "Cambodia to Germany Duty — EBA Partly Withdrawn, 19% VAT",
+  "category": "corridor",
+  "v": "5db02b2"
+ },
  "canada-to-us-duty": {
   "title": "Canada to US Duty — USMCA Zero Rate and Lumber AD",
   "category": "corridor",
@@ -369,6 +374,11 @@
   "category": "site",
   "v": "b36647b"
  },
+ "pakistan-to-germany-textiles": {
+  "title": "Pakistan to Germany Textiles — 0% Under GSP+, 19% VAT",
+  "category": "corridor",
+  "v": "5499b79"
+ },
  "privacy": {
   "title": "Privacy Policy — DutyCalc Online",
   "category": "site",
@@ -413,6 +423,11 @@
   "title": "Thailand, Indonesia & Malaysia to US Import Duty (2026)",
   "category": "guide",
   "v": "374e74f"
+ },
+ "sri-lanka-to-germany-apparel": {
+  "title": "Sri Lanka to Germany Apparel Duty — 0% Under GSP+, 19% VAT",
+  "category": "corridor",
+  "v": "b232c22"
  },
  "taiwan-to-germany-machinery": {
   "title": "Taiwan to Germany Duty — No FTA, So MFN From 0% to 14%",

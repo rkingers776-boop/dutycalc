@@ -313,6 +313,30 @@ else
 }
 
 
+# ── GATE 9: the EU low-value charge must be €3 + €2, not €3 ────────────────
+# TARIC carries two separate charges on small parcels: a €3 per-item duty from
+# 1 July 2026 and a €2 Union handling fee from 1 November 2026. The corridor
+# calculators only charge what their data-* attributes say, so a page that keeps
+# low-value-flat but drops low-value-fee silently undercharges every parcel by
+# €2. This gate also catches prose that presents €3 as the whole cost, and the
+# 'both charges from 1 November' date error that TARIC's document-code rows invite.
+$lvScript = Join-Path (Split-Path $PSScriptRoot -Parent) '.workbuddy\assert_eu_lowvalue.py'
+
+if ((Test-Path $lvScript) -and (Test-Path $pyExe)) {
+    & $pyExe $lvScript
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host ""
+        Write-Host "  BUILD FAILED - the EU low-value charge is inconsistent (see above)." -ForegroundColor Red
+        Write-Host "===========================================" -ForegroundColor Cyan
+        exit 1
+    }
+}
+else
+{
+    Write-Host "  EU low-value check SKIPPED (python or script not found)" -ForegroundColor Yellow
+}
+
+
 if ($errors -gt 0 -or $bomCount -gt 0 -or $bareCount -gt 0) {
     exit 1
 }
