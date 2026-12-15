@@ -279,12 +279,13 @@ var RATE_DATABASE = {
     currency: 'CAD',
     thresholdBase: 'fob',
     detailPage: '/us-to-canada-duty',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'changed-recently',
     deMinimisNote: 'Canada\'s counter-tariffs apply even below the de minimis threshold: goods on the United States Surtax Order list owe the surtax regardless of the CAD $20 / CAD $40 courier relief (CBSA Customs Notice 26-23, effective 8 Sep 2026).',
     rateSource: 'Canada Customs Tariff T2026 (in force 1 Jan 2026), CBSA; CBSA Customs Notice 26-23, United States Surtax Order (2026), eff. 8 Sep 2026; CBSA Memorandum D8-2-16 (Courier Imports Remission)',
     riskNote: 'USMCA eliminates duty on most US-origin goods — the 5.0% rate shown here applies to non-USMCA-qualifying items only. GST (5%) applies from CAD $20. Provincial sales taxes may apply on top. Canada added surtaxes of 15%, 25% and 50% on listed US-origin goods from 8 Sep 2026 (CBSA Customs Notice 26-23); the surtax is owed even on shipments below the de minimis threshold. Rates apply only to goods on the order list — check the list for your HS code rather than assuming a flat rate.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 5, note: 'Re-verified from the source notices: CBSA Customs Notice 26-23 (United States Surtax Order 2026, 15/25/50% on listed US-origin goods from 8 Sep 2026, owed below the CAD 20 de minimis) and the updated Customs Notice 25-11, which raised the steel and aluminium surtax on Schedules 1.1 and 2.1 from 25% to 50% on the same date. Lane percentage unchanged.' },
       { date: '2026-10-16', dutyRate: 5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at the Canada Customs Tariff T2026 and CBSA Customs Notice 26-23 (United States Surtax Order, in force 8 Sep 2026), and the de minimis note records that the surtaxes reach below the CAD 20 threshold.' },
       { date: '2026-09-08', dutyRate: 5.0, note: 'Canada imposed 15/25/50% surtaxes on listed US-origin goods (United States Surtax Order 2026, CBSA Customs Notice 26-23). The surtax applies even below the de minimis threshold.' },
       { date: '2026-07-15', dutyRate: 5.0, note: 'Verified. USMCA preference rules unchanged.' }
@@ -300,12 +301,13 @@ var RATE_DATABASE = {
     currency: 'CAD',
     thresholdBase: 'fob',
     detailPage: '/china-to-canada-freight',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'changed-recently',
     deMinimisNote: 'Canada\'s surtaxes reach below the de minimis threshold. A 25% surtax on steel derivatives from any country has applied since 26 Dec 2025, and a 25% temporary safeguard on wood cabinets and vanities since 31 Jul 2026 (Customs Notice 26-17).',
     rateSource: 'Canada Customs Tariff T2026 (in force 1 Jan 2026), CBSA; China Surtax Orders (steel and aluminium, 25%); CBSA Customs Notice 26-17, Wood Cabinet and Vanity Goods Surtax Order (eff. 31 Jul 2026)',
-    riskNote: 'Vancouver port entry is the most common clearance point. China is not an FTA partner — full MFN rates apply. GST calculated on duty-paid value. Surtaxes on steel and aluminium derivatives (25% since 26 Dec 2025) and the 25% safeguard on wood cabinets and vanities (since 31 Jul 2026) sit on top of MFN and apply below the de minimis threshold — verify your HS code against the order lists before quoting a landed cost.',
+    riskNote: 'Vancouver port entry is the most common clearance point. China is not an FTA partner — full MFN rates apply. GST calculated on duty-paid value. Surtaxes on steel and aluminium derivatives (25% since 26 Dec 2025) and the 25% safeguard on wood cabinets and vanities (since 31 Jul 2026, for up to 200 days, CITT report due 15 Jan 2027) sit on top of MFN and apply below the de minimis threshold — verify your HS code against the order lists before quoting a landed cost.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 6.5, note: 'Re-verified against CBSA Customs Notice 26-17 and the Certain Wood Cabinet and Vanity Goods Surtax Order (SOR/2026-169, P.C. 2026-727): the 25% provisional safeguard runs for up to 200 days from 31 July 2026, the CITT report is due by 15 January 2027, and China is not among the exempt origins. MFN 6.5% unchanged.' },
       { date: '2026-10-16', dutyRate: 6.5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at the Canada Customs Tariff T2026, CBSA Customs Notice 26-17 (wood cabinets and vanities, 25% safeguard) and the steel-derivative surtax in force since 26 Dec 2025.' },
       { date: '2026-07-31', dutyRate: 6.5, note: '25% temporary safeguard on wood cabinets and vanities took effect (Customs Notice 26-17). The 25% surtax on steel derivatives has applied since 26 Dec 2025.' },
       { date: '2026-07-15', dutyRate: 6.5, note: 'Verified. No tariff changes for Chinese general cargo.' }
@@ -794,12 +796,13 @@ var RATE_DATABASE = {
     currency: 'AUD',
     thresholdBase: 'fob',
     detailPage: '/china-to-australia-duty',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'stable',
     deMinimisNote: 'This lane shows the MFN (Working Tariff general) rate. Goods that qualify under an FTA may be nil, subject to meeting the rules of origin.',
     rateSource: 'Australian Customs Tariff Act 1995 (Working Tariff, Sch. 3 general rate), ABF; ChAFTA (in force 20 Dec 2015)',
     riskNote: 'China-Australia FTA (ChAFTA) has eliminated duties on most goods since 2019. The 5% rate applies to non-ChAFTA-qualifying products. AUD $1,000 de minimis applies to both duty and GST.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 5, note: 'Re-verified: the 5% Working Tariff general rate and ChAFTA Schedule 12 (free for most Chinese-origin goods, subject to origin proof) are unchanged; no ABF reduction notice since 2025/36 touches Chinese-origin lines. Rate unchanged.' },
       { date: '2026-10-16', dutyRate: 5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at Schedule 3 to the Australian Customs Tariff Act 1995 (Working Tariff general rate), and the lane states that 5% is the MFN figure, not the ChAFTA rate.' },
       { date: '2026-07-15', dutyRate: 5.0, note: 'ChAFTA tariff elimination verified. Most Chinese goods enter duty-free under FTA preference.' }
     ]
@@ -814,12 +817,13 @@ var RATE_DATABASE = {
     currency: 'AUD',
     thresholdBase: 'fob',
     detailPage: '/us-to-australia-commerce',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'stable',
     deMinimisNote: 'Unlike the China and UK lanes, this one shows the preferential rate: AUSFTA had eliminated duty on virtually all US-origin goods by 2015. The data layer uses MFN baselines elsewhere, so compare accordingly.',
     rateSource: 'AUSFTA (in force 1 Jan 2005), Sch. 5 to the Australian Customs Tariff Act 1995, ABF',
     riskNote: 'Virtually all US-origin goods enter Australia duty-free under AUSFTA. 10% GST still applies above AUD $1,000. Origin certification (USMCA-style documentation) is required to claim FTA preference.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 0, note: 'Re-verified: AUSFTA preference (Schedule 5, Australian Customs Tariff Act 1995) stands, and ABF Customs Notice 2025/36 lists no AUSFTA lines among the preferential cuts taking effect on 1 January 2026. The 0% preference is unchanged.' },
       { date: '2026-10-16', dutyRate: 0, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at Schedule 5 to the Australian Customs Tariff Act 1995 (AUSFTA), and the lane states that this row shows the preferential rate rather than MFN.' },
       { date: '2026-07-15', dutyRate: 0.0, note: 'Verified. AUSFTA preference unchanged since entry into force.' }
     ]
@@ -834,12 +838,13 @@ var RATE_DATABASE = {
     currency: 'AUD',
     thresholdBase: 'fob',
     detailPage: '/uk-to-australia-retail',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'stable',
     deMinimisNote: 'This lane shows the MFN (Working Tariff general) rate. Many consumer goods already carry nil duty under A-UKFTA, subject to the staged phase-out and the rules of origin.',
     rateSource: 'Australia-UK FTA (A-UKFTA, in force 31 May 2023), Sch. 15 to the Australian Customs Tariff Act 1995, ABF',
     riskNote: 'UK-Australia FTA progressively eliminates tariffs. Many consumer goods already at zero; the 5% rate covers remaining transitional categories. 10% GST on CIF + duty above AUD $1,000.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 5, note: 'Re-verified: A-UKFTA staging continues under ABF Customs Notice 2025/36 (cuts from 1 January 2026; DFAT\'s schedule moves to Year 5 on 1 January 2027). The 5% MFN baseline shown for this lane is unchanged; nil rates still depend on origin.' },
       { date: '2026-10-16', dutyRate: 5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at Schedule 15 to the Australian Customs Tariff Act 1995 (A-UKFTA, in force 31 May 2023), and the note records that many consumer goods already carry nil duty under the agreement.' },
       { date: '2026-07-15', dutyRate: 5.0, note: 'UK-Australia FTA implementation progressing. Further reductions expected 2027.' }
     ]
@@ -919,11 +924,12 @@ var RATE_DATABASE = {
         source: 'Mexico RGCE 2026, rules 3.7.2 and 3.7.35' }
     ],
     detailPage: '/china-to-mexico-maquila',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'under-review',
     rateSource: 'Mexico SAT, TIGIE 2026; Mexico RGCE 2026 rules 3.7.2 & 3.7.35',
     riskNote: 'Mexico has been raising tariffs on Chinese imports since 2024 — the 15% shown is a conservative estimate. Many categories now face 15%-35% duties. Maquiladora (IMMEX) program allows duty deferral for re-export manufacturing. The USD 50 low-value threshold is available to postal shipments and to courier shipments from the US or Canada only; Chinese-origin courier parcels get no de minimis and face a 33.5% flat global rate from the first dollar',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 15, note: 'Re-verified against RGCE 2026 rule 3.7.35 and the 2026 TIGIE changes: USD 50 stays for postal and for US/Canada courier only, the 33.5% flat rate on other-origin courier parcels under USD 2,500 has applied since 15 August 2025, and the 1 January 2026 increases across roughly 1,463 tariff lines (5-50%) are in force. Duty percentage unchanged.' },
       { date: '2026-10-16', dutyRate: 15, note: 'Re-verified. The low-value threshold is USD-denominated (USD 50), not MXN 50 as recorded, and does not apply to Chinese-origin courier parcels, which face a 33.5% flat global rate from 15 Aug 2025. Duty rate unchanged.' },
       { date: '2026-07-15', dutyRate: 15.0, note: 'Mexico\'s 2026 tariff increases on Chinese textiles and steel products confirmed. Some categories now at 25-35%.' },
       { date: '2025-04-01', dutyRate: 10.0, note: 'Mexico imposed temporary 35% tariff on certain Chinese textile imports.' }
@@ -1142,12 +1148,13 @@ var RATE_DATABASE = {
     currency: 'SAR',
     thresholdBase: 'cif',
     detailPage: '/china-to-gcc-duty',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'under-review',
     deMinimisNote: 'The SAR 1,000 threshold follows GCC common practice and published ZATCA statements rather than a single consolidated instrument. Confirm the threshold and any excluded categories with ZATCA or your broker before pricing a low-value shipment.',
     rateSource: 'GCC Common External Tariff; ZATCA (Saudi customs), SAR 1,000 duty de minimis, 15% VAT; GCC/KSA e-commerce customs framework (WCO submission)',
     riskNote: '5% GCC duty on most goods, but Saudi adds 12-20% protective duty on goods competing with local manufacturing. Mandatory SABER/SASO conformity certificates for apparel, electronics and toys before arrival. 15% VAT (highest in the GCC) applies from the first riyal even under the SAR 1,000 duty-free threshold.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 5, note: 'Re-verified: GCC common external tariff 5% unchanged, and the ZATCA/Federation practice stands — duty-free below SAR 1,000 (goods, shipping and insurance together), 15% VAT from the first riyal, flat SAR 15 parcel fee reported unchanged. Rate percentage unchanged; threshold remains GCC practice rather than one consolidated instrument.' },
       { date: '2026-10-16', dutyRate: 5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at the GCC Common External Tariff and ZATCA, with the SAR 1,000 threshold flagged as GCC practice rather than a single instrument. Status moved to under review.' },
       { date: '2026-09-14', dutyRate: 5, note: 'Verified. GCC 5% tariff and 15% VAT unchanged. SABER requirement confirmed for consumer goods.' },
       { date: '2025-07-01', dutyRate: 5, note: 'Saudi VAT stable at 15% since July 2020 increase.' }
@@ -1162,7 +1169,7 @@ var RATE_DATABASE = {
     currency: 'AED',
     thresholdBase: 'cif',
     detailPage: '/china-to-gcc-duty',
-    lastVerified: '2026-10-16',
+    lastVerified: '2026-12-16',
     rateStatus: 'changed-recently',
     deMinimisStatus: 'conditional',
     deMinimisCurrency: 'AED',
@@ -1170,6 +1177,7 @@ var RATE_DATABASE = {
     rateSource: 'GCC Common External Tariff; Dubai Customs Notice No. 16/2026 (eff. 3 Aug 2026), AED 1,000 e-commerce duty exemption; UAE Federal Tax Authority, 5% VAT',
     riskNote: '5% GCC duty plus 5% VAT — the lowest combined tax load for a major Gulf market. Jebel Ali (JAFZA) free zone allows duty-free entry for re-export. Goods merely shipped via a free zone without genuine GCC origin do not qualify for intra-GCC duty exemption.',
     rateHistory: [
+      { date: '2026-12-16', dutyRate: 5, note: 'Re-verified against Dubai Customs Notice 16/2026 and the customs practice around it: the AED 1,000 cross-border e-commerce duty exemption (in force 3 August 2026, tobacco, alcohol and vaping excluded) still stands, Abu Dhabi is aligned at the same figure, and 5% VAT still applies to every parcel. Rate unchanged.' },
       { date: '2026-10-16', dutyRate: 5, note: 'Source record rebuilt, percentage carried over rather than re-derived: the citation now points at Dubai Customs Notice 16/2026 for the AED 1,000 e-commerce exemption, and the record is marked conditional because it is an emirate rule, not a federal threshold.' },
       { date: '2026-09-14', dutyRate: 5, note: 'Verified. 5% duty and 5% VAT unchanged. AED 1,000 Dubai e-commerce de minimis confirmed.' },
       { date: '2026-08-03', dutyRate: 5, note: 'Dubai Customs Notice 16/2026 raised the cross-border e-commerce duty-free threshold from AED 300 to AED 1,000.' },
