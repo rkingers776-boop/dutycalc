@@ -79,11 +79,12 @@ var RATE_DATABASE = {
         extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' }
     ],
     detailPage: '/china-to-us-clothing',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapter 61-62, USTR Section 301 exclusion list (June 2026); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Section 301 tariffs on Chinese apparel remain in flux — USTR exclusion review expected Q3 2026. 16.5% is the prevailing composite rate for most knit/woven garments.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 16.5, note: 'Re-checked 6109.10 and 6110.20 in the USITC HTS: both still 16.5%, with 6204.62 at 8.9% and 6205.20 spanning 8.7-19.7%. Unchanged.' },
       { date: '2026-12-02', dutyRate: 16.5, note: 'Re-checked the MFN line against the USITC HTS database. 16.5% is the general rate on 6109.10 (cotton T-shirts) and 6110.20 (cotton sweaters); 6204.62 (women’s cotton trousers) sits at 8.9% and 6205.20 (cotton shirts) at 8.7-19.7%. The recorded 16.5% is a line rate, not an average. Unchanged.' },
       { date: '2026-10-16', dutyRate: 16.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 16.5, note: 'Verified against USITC 2026 HTS Revision 6. No change.' },
@@ -109,11 +110,12 @@ var RATE_DATABASE = {
         extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' }
     ],
     detailPage: '/china-to-us-electronics',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026 chapters 8471, 8504, 8517, 8518 and 8528 (line-weighted: 136 declarable lines, 100% of 8471/8517/8518 Free, 8504 averaging 0.84%, 8528 averaging 1.87%), WTO ITA Annex (1996); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Computers (8471), phones (8517) and audio (8518) are 100% Free at MFN under the ITA. The 1.1% blended figure comes from displays (8528, averaging 1.87%) and power supplies (8504, 0.84%) pulling the line-weighted average up. Section 301 on Chinese electronics is code-specific: networking gear and PCBs sit on the 25% lists, phones and laptops were parked on the suspended List 4B.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 1.1, note: 'Re-ran the 136-line blend on USITC: 8471, 8517 and 8518 Free, 8504 averaging 0.84%, 8528 averaging 1.87%, weighted 1.10%. Unchanged.' },
       { date: '2026-12-02', dutyRate: 1.1, note: 'Blended MFN rate recalculated from the tariff itself: 136 declarable lines across 8471, 8504, 8517, 8518 and 8528 pulled from USITC. 8471, 8517 and 8518 are 100% Free; 8504 averages 0.84%; 8528 averages 1.87%. Line-weighted average 1.10%. The previous 2.5% was a planning figure with no published derivation.' },
       { date: '2026-10-16', dutyRate: 2.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 2.5, note: 'Verified. No change.' },
@@ -143,11 +145,12 @@ var RATE_DATABASE = {
         extraLayerNote: 'Folded into this corridor because the Chapter 94 list assignment is settled for essentially the whole chapter. Other corridors leave the China list out and treat it as code-specific.' }
     ],
     detailPage: '/china-to-us-furniture',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026 chapters 9401-9406 (all 56 declarable lines in 9401-9404 read Free; 9405 lighting is the exception), HTSUS 9903.88.03, US Department of Commerce AD/CVD orders A-570-890; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'The MFN baseline is zero, not 8%: every declarable line in headings 9401-9404 reads Free in the 2026 HTSUS. Lighting under 9405 is the exception in this corridor, averaging 5.3%. Wooden bedroom furniture from China carries separate anti-dumping duties (up to 216% for some manufacturers).',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'USITC check on 9401-9406: 59 of 107 declarable lines Free, median 0%; 9405 lighting remains the exception at a 5.3% average. Unchanged.' },
       { date: '2026-12-02', dutyRate: 0.0, note: 'MFN baseline corrected from 8.0 to 0.0. Pulled all 107 declarable lines in 9401-9406 from USITC: 59 read Free, the median is 0%, and no line in 9401-9404 carries any duty at all. The 8.0 figure could not be sourced to any heading. Lighting (9405) averages 5.3% and is noted as the exception. Section 301 List 3 at 25% added to dutyLayers after HTSUS 9903.88.03 confirmed as +25%.' },
       { date: '2026-10-16', dutyRate: 8, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 8.0, note: 'Verified. AD/CVD on wooden bedroom sets unchanged since 2024 review.' }
@@ -172,11 +175,12 @@ var RATE_DATABASE = {
         caveat: 'Industrial machinery lines with steel or aluminium content may fall under Section 232, which this action does not stack with.' }
     ],
     detailPage: '/china-to-us-machinery',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapter 84, USTR Section 301 machinery exclusion list; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: '4.2% is the general MFN average. Section 301 tariffs (7.5%-25%) may stack on top for non-excluded CNC machines, pumps, and bearings. Check the latest USTR machinery exclusion list before quoting.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 4.2, note: 'USITC check: 8414.51 fans 4.7%, 8481.80 valves 4.0-5.6%, 8479.89 machines 0%. The 4.2% planning rate sits inside that band and the underlying lines have not moved.' },
       { date: '2026-12-02', dutyRate: 4.2, note: 'Re-checked against the USITC HTS database: 8414.51 fans 4.7%, 8481.80 valves 4.0-5.6%, 8479.89 machines 0%. The recorded 4.2% sits inside that band rather than on a single line. Unchanged.' },
       { date: '2026-10-16', dutyRate: 4.2, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 4.2, note: 'Verified. Section 301 machinery exclusion review ongoing.' },
@@ -201,11 +205,12 @@ var RATE_DATABASE = {
         extraLayerNote: 'The Section 301 China lists add a further 7.5% (List 4A) or 25% (Lists 1-3) depending on the HTS line, and those duties stack with this one. This site tracks them in the Section 301 guide rather than per corridor.' }
     ],
     detailPage: '/china-to-us-plastics',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapters 39 & 95, CPSC regulations; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: '6.5% covers most plastic articles and toys. CPSIA testing certificates mandatory for children\'s products — CBP will detain non-compliant shipments regardless of correct duty payment.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 6.5, note: 'USITC check: 3924.10.20 tableware 6.5%, 3923.21 sacks 3.0%, 9503.00 toys Free, 3926.90 at 3.4%. Top-of-band rate unchanged.' },
       { date: '2026-12-02', dutyRate: 6.5, note: 'Re-checked against the USITC HTS database: 3924.10.20 tableware 6.5%, 3926.90 other plastic articles 3.4%, 3923.21 sacks 3.0%, 9503.00 toys Free. The recorded 6.5% is the top of that band. Unchanged.' },
       { date: '2026-10-16', dutyRate: 6.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 6.5, note: 'Verified. No change.' }
@@ -221,12 +226,13 @@ var RATE_DATABASE = {
     currency: 'GBP',
     thresholdBase: 'cif',
     detailPage: '/china-to-uk-electronics',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'stable',
     deMinimisNote: 'The £135 duty relief is still in force. Its repeal was legislated by the HMT/HMRC low value imports policy paper of 13 July 2026, but commencement is left to Treasury regulations and must happen no later than October 2028 — so the relief applies today and is scheduled to end, not already ended.',
     rateSource: 'UK Global Tariff (UKGT) 2026, Chapters 84-85; HMT/HMRC low value imports policy paper (13 Jul 2026)',
     riskNote: 'UK\'s post-Brexit Global Tariff maintains low electronics rates. 20% VAT applies from the first pound — no de minimis for VAT on commercial imports. The £135 threshold is for customs duty only.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 2.5, note: 'UK Trade Tariff API: 8517, 8471 and 8504 still 0.00%; the low band on 8507, 8544 and 8536 is confirmed at 2.0%. The recorded 2.5% is a planning figure above that band, not a single line.' },
       { date: '2026-12-02', dutyRate: 2.5, note: 'Re-checked against the UK Trade Tariff API: third-country duty is 0.00% on 8517, 8471 and 8504, with the 2% band on 8507 batteries, 8544 cables and 8536 connectors. The recorded 2.5% tracks that lower band. Unchanged.' },
       { date: '2026-07-15', dutyRate: 2.5, note: 'Verified against UK Global Tariff. No changes since 2024.' }
     ]
@@ -240,12 +246,13 @@ var RATE_DATABASE = {
     currency: 'GBP',
     thresholdBase: 'cif',
     detailPage: '/china-to-uk-apparel',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'stable',
     deMinimisNote: 'The £135 duty relief is still in force. Its repeal was legislated by the HMT/HMRC low value imports policy paper of 13 July 2026, but commencement is left to Treasury regulations and must happen no later than October 2028 — so the relief applies today and is scheduled to end, not already ended.',
     rateSource: 'UK Global Tariff (UKGT) 2026, Chapters 61-62; HMT/HMRC, Reforming the customs treatment of low value imports into the UK (13 Jul 2026)',
     riskNote: 'Clothing carries one of the highest UK import duty rates. The UK\'s Developing Countries Trading Scheme (DCTS) does not apply to China-origin goods. 20% VAT is calculated on CIF + duty.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 12, note: 'UK Trade Tariff API: 6109, 6203 and 6204 at 12.00%, 6110 at 10-12%, VAT 20%. Unchanged.' },
       { date: '2026-12-02', dutyRate: 12, note: 'Re-checked against the UK Trade Tariff API: third-country duty is 12.00% on 6109, 6203 and 6204 (10-12% on 6110), and VAT is 20%. Recorded rate stands. Unchanged.' },
       { date: '2026-07-15', dutyRate: 12.0, note: 'Verified. UK apparel tariff rates unchanged since post-Brexit transition.' }
     ]
@@ -259,12 +266,13 @@ var RATE_DATABASE = {
     currency: 'GBP',
     thresholdBase: 'cif',
     detailPage: '/china-to-uk-homeware',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'stable',
     deMinimisNote: 'The £135 duty relief is still in force. Its repeal was legislated by the HMT/HMRC low value imports policy paper of 13 July 2026, but commencement is left to Treasury regulations and must happen no later than October 2028 — so the relief applies today and is scheduled to end, not already ended.',
     rateSource: 'UK Global Tariff (UKGT) 2026, Chapters 69, 70, 94; HMT/HMRC low value imports policy paper (13 Jul 2026)',
     riskNote: 'Ceramic tableware (Ch. 69), glassware (Ch. 70), and general home goods fall under the 6% band. Anti-dumping duties on Chinese ceramic tableware were extended through 2028.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 6, note: 'UK Trade Tariff API: 6912 ceramics 4-8%, 6911 12%, 7013 glassware 10%, 9405 lamps 2-4%. The 6% mid-band figure stands.' },
       { date: '2026-12-02', dutyRate: 6, note: 'Re-checked against the UK Trade Tariff API: 6912 ceramics 4-8%, 6911 12%, 7013 glassware 10%, 9405 lamps 2-4%. The recorded 6% sits mid-band. Unchanged.' },
       { date: '2026-07-15', dutyRate: 6.0, note: 'Verified. Ceramic AD duty extension confirmed.' }
     ]
@@ -331,11 +339,12 @@ var RATE_DATABASE = {
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)' }
     ],
     detailPage: '/uk-to-us-duty',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026, US-UK bilateral trade (no FTA in force); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'No US-UK free trade agreement is currently in effect — UK goods are assessed at standard MFN rates. Some categories may benefit from WTO ITA zero rates.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 3.5, note: 'USITC check: 3926.90 at 3.1-3.4%, 8471.30 Free, 7326.90 Free, 9403.60 Free. No US-UK FTA, so MFN applies; the 3.5% planning figure is unchanged.' },
       { date: '2026-12-02', dutyRate: 3.5, note: 'Re-checked against the USITC HTS database: 3926.90 plastic articles 3.1-3.4%, 8471.30 computers Free, 7326.90 steel articles Free, 9403.60 wooden furniture Free. The recorded 3.5% is a mid-band planning figure. Unchanged.' },
       { date: '2026-10-16', dutyRate: 3.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 3.5, note: 'Verified. MFN rates unchanged.' }
@@ -359,11 +368,12 @@ var RATE_DATABASE = {
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)' }
     ],
     detailPage: '/eu-to-us-duty',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026, standard MFN rates; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'EU-origin goods benefit from generally predictable MFN rates. No Section 301 applies. Certain steel and aluminum products may still be subject to Section 232 tariffs (25% and 10% respectively).',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 4, note: 'USITC basket re-checked: 8471.30 and 7326.90 Free, 3926.90 3.1-3.4%, 6204.62 8.9%. 4% remains inside the range.' },
       { date: '2026-12-02', dutyRate: 4, note: 'Re-checked against the USITC HTS database across a mixed basket: 8471.30 and 7326.90 Free, 3926.90 3.1-3.4%, 6204.62 8.9%. The recorded 4% sits inside that range. Unchanged.' },
       { date: '2026-10-16', dutyRate: 4, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 4.0, note: 'Verified. Section 232 on EU steel/aluminum unchanged.' }
@@ -388,11 +398,12 @@ var RATE_DATABASE = {
         caveat: 'Auto parts are Section 232 goods in most cases and are exempt from this action; confirm the specific part.' }
     ],
     detailPage: '/germany-to-us-automotive',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapter 87, US-EU auto sector agreement (no formal FTA); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Automotive parts generally carry low MFN rates (2.5%). Engine blocks, transmissions, and electronic control units are classified under separate HTS headings — verify each part\'s 10-digit code.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 2.5, note: 'USITC check: 8708.40 gearboxes 2.5%, 8708.30 brakes and 8708.99 parts Free, 8483.20 housings 4.5%. Headline 2.5% stands.' },
       { date: '2026-12-02', dutyRate: 2.5, note: 'Re-checked against the USITC HTS database: 8708.40 gearboxes 2.5% is the general rate, 8708.30 brakes and 8708.99 parts Free, 8483.20 housings 4.5%. Recorded rate is the headline line rate. Unchanged.' },
       { date: '2026-10-16', dutyRate: 2.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 2.5, note: 'Verified. No change.' }
@@ -416,11 +427,12 @@ var RATE_DATABASE = {
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)' }
     ],
     detailPage: '/france-to-us-luxury',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapters 33 (cosmetics), 42 (leather), 71 (jewelry); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Perfumes and cosmetics (Ch. 33) carry higher-than-average MFN rates. Leather handbags (Ch. 42) and fashion accessories vary from 3.5% to 9.0% by material and construction.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 5.2, note: 'USITC check: 4202.21 handbags 5.3%, 7113.19 jewellery 5-7%, 3304.99 Free, 7013.37 12.5%. 5.2% tracks the handbag and jewellery lines. Unchanged.' },
       { date: '2026-12-02', dutyRate: 5.2, note: 'Re-checked against the USITC HTS database: 4202.21 handbags 5.3%, 7113.19 jewellery 5-7%, 3304.99 cosmetics Free, 7013.37 glassware 12.5%. The recorded 5.2% tracks the handbag and jewellery lines. Unchanged.' },
       { date: '2026-10-16', dutyRate: 5.2, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 5.2, note: 'Verified. No changes to luxury goods classifications.' }
@@ -445,11 +457,12 @@ var RATE_DATABASE = {
         caveat: 'Steel and aluminium articles are Section 232 goods and are exempt from this action.' }
     ],
     detailPage: '/italy-to-us-machinery',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapters 84, 82, 90; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Italian precision tools and stone-working machinery benefit from predictable MFN treatment. Medical devices (Ch. 90) may qualify for duty-free entry under specific provisions.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 3.8, note: 'USITC check: 8302.41 hardware 3.9%, 8207.30 tools 2.9-5.7%, 8205.59 7.2%, 7318.15 screws Free. 3.8% inside the band. Unchanged.' },
       { date: '2026-12-02', dutyRate: 3.8, note: 'Re-checked against the USITC HTS database: 8302.41 hardware 3.9%, 8207.30 tools 2.9-5.7%, 8205.59 hand tools 7.2%, 7318.15 screws Free. The recorded 3.8% sits inside that band. Unchanged.' },
       { date: '2026-10-16', dutyRate: 3.8, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 3.8, note: 'Verified. No change.' }
@@ -465,12 +478,13 @@ var RATE_DATABASE = {
     currency: 'GBP',
     thresholdBase: 'cif',
     detailPage: '/us-to-uk-duty',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'stable',
     deMinimisNote: 'The £135 duty relief is still in force. Its repeal was legislated by the HMT/HMRC low value imports policy paper of 13 July 2026, but commencement is left to Treasury regulations and must happen no later than October 2028 — so the relief applies today and is scheduled to end, not already ended.',
     rateSource: 'UK Global Tariff (UKGT) 2026 (no US-UK FTA in force); HMT/HMRC low value imports policy paper (13 Jul 2026)',
     riskNote: 'No US-UK free trade agreement active — full UK Global Tariff rates apply. 20% VAT on CIF + duty from the first pound. £135 threshold for customs duty only; VAT applies regardless.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 4.5, note: 'UK Trade Tariff API: 8708 0-4%, 9403 0-4%, 3926 0-6%, 8471 0%. No US-UK agreement; 4.5% remains a mid-band figure.' },
       { date: '2026-12-02', dutyRate: 4.5, note: 'Re-checked against the UK Trade Tariff API: 8708 parts 0-4%, 9403 furniture 0-4%, 3926 0-6%, 8471 0%. No US-UK agreement exists, so the MFN rate applies in full. The recorded 4.5% sits inside that band. Unchanged.' },
       { date: '2026-07-15', dutyRate: 4.5, note: 'Verified. UK Global Tariff unchanged.' }
     ]
@@ -485,12 +499,13 @@ var RATE_DATABASE = {
     currency: 'GBP',
     thresholdBase: 'cif',
     detailPage: '/eu-to-uk-post-brexit',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'stable',
     deMinimisNote: 'The £135 duty relief is still in force. Its repeal was legislated by the HMT/HMRC low value imports policy paper of 13 July 2026, but commencement is left to Treasury regulations and must happen no later than October 2028 — so the relief applies today and is scheduled to end, not already ended.',
     rateSource: 'UK-EU Trade and Cooperation Agreement (in force 1 May 2021); UK Global Tariff 2026; HMT/HMRC low value imports policy paper (13 Jul 2026)',
     riskNote: 'Zero tariff applies to goods meeting TCA rules of origin. The 2.0% shown is for non-qualifying items. £135 threshold for consignment-level VAT collection — above this, VAT is collected at import; below it, the seller must register for UK VAT.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 2, note: 'UK Trade Tariff API: 7326.90 steel 2.00%; 8708 0-4%, 3926 0-6%. The 2% steel line is confirmed.' },
       { date: '2026-12-02', dutyRate: 2, note: 'Re-checked against the UK Trade Tariff API: 7326.90 steel articles 2.00%, 8708 parts 0-4%, 3926 0-6%. The recorded 2% is the steel line rate and the mode of the basket. Unchanged.' },
       { date: '2026-07-15', dutyRate: 2.0, note: 'TCA verification review complete. No changes to preference rules.' }
     ]
@@ -509,11 +524,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/vietnam-to-germany-apparel',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details, Area=VN, queried 2 Dec 2026 at SimDate 20261202. Ten lines over HS 61, 62, 64, 42 and 52; all ten carry a Viet Nam tariff preference under the EU-Vietnam FTA, nine at 0% and 62046231 at 1.5%.',
     riskNote: 'Zero is conditional on a statement of origin. EVFTA uses a fabric-forward rule for Chapters 61 and 62 - cloth woven or knitted in Vietnam or the EU - so garments cut and sewn from imported fabric do not qualify. Without origin proof the MFN rate applies: 12% on garments, 16.8% on 64029998 synthetic footwear, 8% on leather footwear. One line stays above zero: 62046231 women-s woven cotton trousers at 1.5%.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'Re-queried TARIC at SimDate 20261225 with VN as origin: nine of ten lines return 0% under the EU-Vietnam FTA, 62046231 returns 1.5%, mean 0.15% rounding to 0.0.' },
       { date: '2026-12-02', dutyRate: 0.0, note: 'New corridor. Ten codes sampled through TARIC with Vietnam as origin; nine return a 0% preference and 62046231 returns 1.5%, giving a basket mean of 0.15% rounded to zero. MFN on the same lines averages 10.85%.' }
     ]
   },
@@ -528,11 +544,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/bangladesh-to-germany-apparel',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details, Area=BD, queried 2 Dec 2026 at SimDate 20261202. Eight lines over HS 61, 62 and 63; all eight carry a Bangladesh tariff preference at 0% under the Everything But Arms arrangement, against an ERGA OMNES third country duty of 12%.',
     riskNote: 'The preference is complete on this basket but it rests on least-developed-country status, not on a treaty - the EU grants a three-year transition after graduation, then the standard GSP rate applies. Origin is documented with a REX statement. The LDC rules allow a single transformation, so imported fabric does not disqualify a Bangladeshi garment, unlike the EVFTA fabric-forward test. Without the statement the full 12% MFN applies.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'Re-queried TARIC at SimDate 20261225: all eight lines carry a 0% Bangladesh preference under EBA against 12% MFN. Zero confirmed.' },
       { date: '2026-12-02', dutyRate: 0.0, note: 'New corridor. Eight codes across Chapters 61, 62 and 63 sampled with Bangladesh as origin; every one returns a 0% preference against 12% MFN, so the basket mean is zero with no gaps.' }
     ]
   },
@@ -547,11 +564,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/india-to-germany-textiles',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details, Area=IN, queried 2 Dec 2026 at SimDate 20261202. Five lines over HS 52, 61, 62 and 63; four carry an India tariff preference at 9.6% against 12% MFN under standard GSP, while 52094200 carries no preference and stays at 8% MFN.',
     riskNote: 'The 9.3% is a basket mean over the textile codes, not a legal rate, and the corridor is split by section: garments and home textiles get 9.6%, woven cotton fabric gets nothing because India has graduated from that section and pays 8% MFN. Claiming the preference needs a REX statement of origin and the GSP manufacture test, which is stricter than the LDC rule - Indian garments made from imported cloth generally do not qualify. GSP is unilateral and time-limited.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 9.3, note: 'Re-queried TARIC at SimDate 20261225: 61091000, 62052000, 62046231 and 63023100 at the 9.6% GSP preference, 52094200 with no preference at 8% MFN; mean 9.28%, rounding to 9.3%.' },
       { date: '2026-12-02', dutyRate: 9.3, note: 'New corridor. Five textile codes sampled with India as origin: 61091000, 62052000, 62046231 and 63023100 return a 9.6% preference against 12% MFN, 52094200 returns none at 8% MFN. Basket mean 9.28% rounded to 9.3%.' }
     ]
   },
@@ -682,11 +700,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/china-to-germany-customs',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details (Third country duty, ERGA OMNES) queried 2 Dec 2026 at SimDate 20261202; n=12 lines over HS 84, 85, 90, 73, 76, 87; Council Regulation (EU) 2026/382 for the low-value charge',
     riskNote: 'The 3.0% is a sampled basket mean, not a legal rate: lines actually run from 0% (ITA electronics, switchgear) to 8% (ball bearings). A machinery-heavy shipment usually clears nearer 2%, a hardware or aluminium mix nearer 5-6%. 19% EUSt sits on CIF + duty.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 3, note: 'TARIC re-query at SimDate 20261225: 12 of 14 sampled codes returned a rate (85044090 and 90278080 are retired), mean 2.97% rounding to 3.0%. No schedule change.' },
       { date: '2026-12-02', dutyRate: 3.0, note: 'Basket re-measured against TARIC. The old 4.2% was never tied to a set of lines; sampling 12 codes across chapters 84/85/90/73/76/87 gives a mean of 2.97%, rounded to 3.0%. Nothing in the schedule moved today - this is a correction of the estimate, not a change in the law.' },
       { date: '2026-10-16', dutyRate: 4.2, note: 'Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.' },
       { date: '2026-07-15', dutyRate: 4.2, note: 'EU TARIC verification complete. No changes.' }
@@ -705,11 +724,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/china-to-france-customs',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details (Third country duty, ERGA OMNES) queried 2 Dec 2026 at SimDate 20261202; n=9 lines over HS 42, 61, 62, 64, 39, 95, 85, 73, 94; Council Regulation (EU) 2026/382 for the low-value charge',
     riskNote: 'The 5.5% is a sampled basket mean. It is only meaningful for mixed general cargo: apparel lines are flat 12.00%, toys 4.7%, plastics 6.5%, and ITA electronics or wooden furniture clear at 0%. French TVA (20%) applies from the first euro.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 5.5, note: 'TARIC re-query at SimDate 20261225: all 9 codes returned, mean 5.46% rounding to 5.5%. Unchanged.' },
       { date: '2026-12-02', dutyRate: 5.5, note: 'Basket re-measured against TARIC. Sampling 9 codes across chapters 42/61/62/64/39/95/85/73/94 gives a mean of 5.46%, rounded to 5.5% - the old 4.5% was too low because it ignored that apparel lines sit at 12%.' },
       { date: '2026-10-16', dutyRate: 4.5, note: 'Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.' },
       { date: '2026-07-15', dutyRate: 4.5, note: 'Verified. EU TARIC uniform external tariff unchanged.' }
@@ -728,11 +748,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/us-to-germany-machinery',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details, Area=US, queried 2 Dec 2026 at SimDate 20261202. Nine lines over HS 84, 85, 90, 87 and 73; every line that carries an MFN rate also carries a United States tariff preference of 0% under Regulation (EU) 1455/2026, in force 1 July 2026, requiring document code CD01100 as proof of origin.',
     riskNote: 'Zero applies only with proof of US origin (document code CD01100). Without that proof German customs falls back to TARIC MFN, which on this basket runs 0-8%: ball bearings 8.0%, vehicle parts 3.5%, steel articles 2.7%, valves 2.2%, most machines 0-1.7%. The preference covers industrial goods, not agri-food - wine 22042179 still pays its specific duty. 19% EUSt applies either way and is the dominant line for an importer that cannot recover it.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'TARIC re-query at SimDate 20261225: MFN averages 2.99%, but all seven lines with an MFN rate carry the United States preference at 0% (R1455/26, from 1 Jul 2026). The effective rate stays 0%.' },
       { date: '2026-12-02', dutyRate: 0.0, note: 'Preference layer found and applied. TARIC carries a United States tariff preference at 0% under Regulation (EU) 1455/2026 from 1 Jul 2026, and all seven sampled lines with an MFN rate qualify. The 3.0% recorded earlier the same day was the ERGA OMNES MFN column alone, so it described a shipment that cannot prove origin rather than the normal case.' },
       { date: '2026-12-02', dutyRate: 3.0, note: 'Basket re-measured against TARIC. The old 1.7% was a single line value (84798997), not an average - quoting it as the lane average overstated how cheap the lane is. Seven sampled codes average 2.99%, rounded to 3.0%.' },
       { date: '2026-10-16', dutyRate: 1.7, note: 'Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.' },
@@ -753,11 +774,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/china-to-netherlands-hub',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details (Third country duty, ERGA OMNES) queried 2 Dec 2026 at SimDate 20261202; n=6 lines over HS 39, 48, 72, 73, 76, 94; Council Regulation (EU) 2026/382 for the low-value charge',
     riskNote: 'The 2.3% is a sampled basket mean and the spread is the widest of any EU lane: packaging board, flat steel, steel structures and metal furniture all clear at 0%, while plastics sit at 6.5% and aluminium sheet at 7.5%. Rotterdam duty is deferred further if goods go into bonded warehousing. Dutch BTW (21%) applies.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 2.3, note: 'TARIC re-query at SimDate 20261225: six bulk codes average 2.33%, rounding to 2.3%. Four of the six lines carry no duty at all.' },
       { date: '2026-12-02', dutyRate: 2.3, note: 'Basket re-measured against TARIC. Six sampled bulk codes average 2.33%, rounded to 2.3% - the old 3.5% overstated a basket where four of six lines are duty-free.' },
       { date: '2026-10-16', dutyRate: 3.5, note: 'Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.' },
       { date: '2026-07-15', dutyRate: 3.5, note: 'Verified. No changes to Netherlands-specific procedures.' }
@@ -776,11 +798,12 @@ var RATE_DATABASE = {
     deMinimisNote: 'The 150 EUR customs duty relief was removed on 1 July 2026 (Council Regulation (EU) 2026/382). Consignments valued up to 150 EUR now pay a flat 3 EUR duty per item, per tariff heading, until 1 July 2028, after which normal tariff rates apply. VAT has been due from the first euro since 2021. The 3 EUR duty has applied since 1 July 2026; from 1 November 2026 a separate 2 EUR Union handling fee (2026/2152) is charged per item on distance sales, whatever the consignment value, so a single-line low-value parcel now clears at about 5 EUR before VAT.',
     lowValueDuty: { flat: 3, currency: 'EUR', appliesUpTo: 150, effective: '2026-07-01', until: '2028-07-01', fee: 2, feeEffective: '2026-11-01' },
     detailPage: '/china-to-italy-textiles',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'EU TARIC measures_details (Third country duty, ERGA OMNES) queried 2 Dec 2026 at SimDate 20261202; n=10 lines over HS 61, 62, 42, 64, 52, 55; Council Regulation (EU) 2026/382 for the low-value charge',
     riskNote: 'The 9.5% is a sampled basket mean across textiles AND leather. If your shipment is apparel only, use 12.00% - every HS 61 and 62 line sampled is flat 12.00%. Leather bags and flat goods are the cheap end (2.7-3.0%), rubber and plastic footwear the expensive end (16.8%). Italian IVA is 22%.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 9.5, note: 'TARIC re-query at SimDate 20261225: ten codes average 9.45%, rounding to 9.5%; chapters 61 and 62 remain 12.00% throughout.' },
       { date: '2026-12-02', dutyRate: 9.5, note: 'Basket re-measured against TARIC. Ten sampled codes average 9.45%, rounded to 9.5%: chapters 61 and 62 are uniformly 12.00%, but the leather and bag lines the lane label also covers clear far lower. Apparel-only shipments should still read this lane at 12.0%.' },
       { date: '2026-10-16', dutyRate: 12.0, note: 'Re-verified. The 150 EUR customs duty relief was removed on 1 Jul 2026 (Council Regulation (EU) 2026/382); consignments up to 150 EUR now pay a flat 3 EUR duty per item until 1 Jul 2028. Duty rate unchanged.' },
       { date: '2026-07-15', dutyRate: 12.0, note: 'Verified. EU textile safeguard measures unchanged.' }
@@ -867,11 +890,12 @@ var RATE_DATABASE = {
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)' }
     ],
     detailPage: '/vietnam-to-us-textiles',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026, US-Vietnam Bilateral Trade Agreement; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Vietnam has emerged as the #2 apparel supplier to the US after China. MFN rates apply — no FTA exists between the US and Vietnam. Some categories face higher rates than the 14.5% composite; verify the exact 10-digit HTS.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 14.5, note: 'USITC check: 6109.10 and 6110.20 16.5%, 6204.62 8.9%, 6403.99 footwear 8%. The 14.5% blend sits below the garment lines as designed. Unchanged.' },
       { date: '2026-12-02', dutyRate: 14.5, note: 'Re-checked against the USITC HTS database: 6109.10 T-shirts 16.5%, 6110.20 sweaters 16.5%, 6204.62 8.9%, 6403.99 footwear 8%. The recorded 14.5% is a blended planning rate below the garment lines. Unchanged.' },
       { date: '2026-10-16', dutyRate: 14.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 14.5, note: 'Verified. No changes to Vietnam MFN apparel rates.' }
@@ -895,11 +919,12 @@ var RATE_DATABASE = {
         source: 'USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)' }
     ],
     detailPage: '/india-to-us-jewelry',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS Chapters 71, 7113-7117, US-India trade (no FTA); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Cut and polished diamonds enter duty-free under the US-GSP program (if GSP is renewed). Gold jewelry faces 5.5%-6.5% MFN rates. India is not currently a GSP beneficiary — standard MFN rates apply.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 6, note: 'USITC check: 7113.19.10 7%, 7113.19.21 5%, 7116.20.15 6.5%, 7114.19 7.9%. 6% remains a mid-band planning figure.' },
       { date: '2026-12-02', dutyRate: 6, note: 'Re-checked against the USITC HTS database: 7113.19.10 jewellery 7%, 7113.19.21 5%, 7116.20.15 6.5%, 7114.19 7.9%. The recorded 6% is a mid-band planning figure. Unchanged.' },
       { date: '2026-10-16', dutyRate: 6, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 6.0, note: 'Verified. US GSP renewal still pending in Congress; MFN rates apply until renewed.' }
@@ -954,11 +979,12 @@ var RATE_DATABASE = {
         caveat: 'Auto parts are Section 232 goods in most cases and are exempt from this action.' }
     ],
     detailPage: '/japan-to-us-auto-parts',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026, US-Japan Trade Agreement (2019); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'US-Japan Trade Agreement (Stage 1) locked in low rates on auto parts. Engine components, transmissions, and electronic control units generally at 2.5% or lower. Aftermarket parts benefit from the $800 Section 321 threshold.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 2.5, note: 'USITC check: 8708.40 gearboxes 2.5%; 8708.29 and 8708.94 body parts 2.5% where dutiable. Confirmed.' },
       { date: '2026-12-02', dutyRate: 2.5, note: 'Re-checked against the USITC HTS database: 8708.40 gearboxes 2.5%, 8708.29 and 8708.94 body parts 2.5% where dutiable. Recorded rate confirmed. Unchanged.' },
       { date: '2026-10-16', dutyRate: 2.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 2.5, note: 'Verified. US-Japan Trade Agreement terms unchanged.' }
@@ -983,11 +1009,12 @@ var RATE_DATABASE = {
         caveat: 'Semiconductors are Section 232 goods and are exempt from this action. The fill-to rule keys off the MFN rate, not an FTA preferential rate.' }
     ],
     detailPage: '/korea-to-us-electronics',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'KORUS FTA (entered force 2012), USITC HTS; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'KORUS FTA eliminates duties on virtually all Korean electronics, semiconductors, and IT hardware. Origin certification required. $800 Section 321 threshold makes small parcels effortless.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'USITC check: 8517.62, 8542.31 and 8528.52 Free; 8544.42.10 and 8544.42.20 Free, while 8544.42.90 sits at 2.6% under the general rate. KORUS keeps the corridor at 0%.' },
       { date: '2026-12-02', dutyRate: 0, note: 'Re-checked against the USITC HTS database: 8517.62, 8542.31, 8528.52 and 8544.42 all Free. KORUS keeps the general rate at zero for these lines and the recorded 0% holds. Unchanged.' },
       { date: '2026-10-16', dutyRate: 0, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-15', dutyRate: 0.0, note: 'Verified. KORUS FTA preference rules unchanged.' }
@@ -1003,12 +1030,13 @@ var RATE_DATABASE = {
     currency: 'JPY',
     thresholdBase: 'cif',
     detailPage: '/china-to-japan-cargo',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'under-review',
     deMinimisNote: 'The ¥10,000 exemption still covers both duty and consumption tax today. From 1 Apr 2028 the FY2026 tax reform removes the consumption-tax side only — the ¥10,000 customs-duty exemption stays. Showing this as historical context rather than a current rate change.',
     rateSource: 'Japan Customs Tariff Schedule (2026-10-31 edition), chapters 61, 62, 85 and 94 sampled line by line: chapter 61 mean 10.10% (n=79), chapter 62 mean 8.17% (n=25), chapter 85 98% Free with a 5.8% ceiling (n=295), chapter 94 78% Free (n=46). The 3.5% is a lane blend, not a heading; RCEP (in force 1 Jan 2022); NTA/MOF FY2026 tax reform, cross-border e-commerce consumption tax (eff. 1 Apr 2028)',
     riskNote: 'No Japanese tariff line reads 3.5%. Electronics (chapter 85) and furniture (chapter 94) clear at or near zero; apparel (chapters 61-62) runs 8-11% with a 13.4% ceiling. 3.5% is the weighted blend when apparel is about a third of the shipment by value - shift that mix and the effective rate moves with it. RCEP (effective 2022) created the first China-Japan FTA, so many industrial goods sit on a staged elimination schedule; ¥10,000 de minimis applies to duty and JCT alike; JCT (10%) applies to CIF + duty above it.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 3.5, note: 'Re-counted the 2026-10-31 Japan Customs schedule: chapter 61 mean 10.10% / median 10.90% (n=79), chapter 62 mean 8.17% (n=25), chapter 85 290 of 295 lines Free, chapter 94 34 of 44 Free. The 3.5% lane blend is unchanged.' },
       { date: '2026-12-02', dutyRate: 3.5, note: 'Rate held at 3.5%, but the basis is now documented. Sampled the 2026-10-31 Japan Customs schedule line by line: chapter 61 knitwear mean 10.10% / median 10.90% (n=79), chapter 62 woven garments mean 8.17% (n=25), chapter 85 electronics 289 of 295 lines Free with a 5.8% ceiling, chapter 94 furniture 78% Free. No line anywhere in those chapters carries 3.5%, so the figure is a lane blend that assumes apparel at roughly one third of value (0.35 x 9.63 + 0.65 x 0.20 = 3.50). Copy wording updated to say so instead of claiming "3.5% across most categories".' },
       { date: '2026-07-15', dutyRate: 3.5, note: 'RCEP tariff reductions progressing. Japan Customs 2026 tariff schedule verified.' }
     ]
@@ -1067,11 +1095,12 @@ var RATE_DATABASE = {
         caveat: 'Lumber, autos, steel and aluminium are Section 232 goods and are exempt from this action.' }
     ],
     detailPage: '/canada-to-us-duty',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS, USMCA Annex 4-B, DOC AD/CVD orders (softwood lumber); CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Most Canadian goods enter duty-free under USMCA. Softwood lumber is the major exception — AD/CVD rates of 8-18% apply, company-specific. Section 232 steel/aluminum exemption for Canada is quota-based. Re-exported non-North American goods from Canadian warehouses do not qualify for USMCA preference.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 3.5, note: 'USITC check: 4407.11 and 4412.31 Free to 8%, 8708.30 Free, 8471.30 Free; USMCA-origin goods clear at zero. 3.5% unchanged.' },
       { date: '2026-12-02', dutyRate: 3.5, note: 'Re-checked against the USITC HTS database: 4407.11 and 4412.31 softwood and plywood Free to 8%, 8708.30 Free, 8471.30 Free. Recorded 3.5% sits inside the band and USMCA qualifying goods clear at zero. Unchanged.' },
       { date: '2026-10-16', dutyRate: 3.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-26', dutyRate: 3.5, note: 'Verified. 3.5% default MFN. USMCA-qualifying goods: 0%. Softwood lumber AD/CVD unchanged in latest DOC review.' },
@@ -1097,11 +1126,12 @@ var RATE_DATABASE = {
         caveat: 'Auto parts are Section 232 goods in most cases and are exempt from this action.' }
     ],
     detailPage: '/mexico-to-us-duty',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS, USMCA Annex 4-B, USDA/AMS seasonal produce tariffs; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'USMCA zero-duty applies to most Mexican goods meeting origin rules. CBP is scrutinizing nearshoring ops with Chinese components. Fresh produce has seasonal duty calendars — check USDA/AMS for your commodity. IMMEX status does not automatically confer USMCA origin.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 4, note: 'USITC check: 3926.90 3.1-3.4%, 8708.30, 8544.42 and 9403.60 Free; USMCA-origin goods at zero. 4% remains a planning figure.' },
       { date: '2026-12-02', dutyRate: 4, note: 'Re-checked against the USITC HTS database: 3926.90 3.1-3.4%, 8708.30, 8544.42 and 9403.60 Free under the general rate, with USMCA qualifying goods at zero either way. Recorded 4% is a planning figure inside the band. Unchanged.' },
       { date: '2026-10-16', dutyRate: 4, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-26', dutyRate: 4.0, note: 'Verified. 4.0% default MFN. USMCA auto RVC rules fully phased. Seasonal produce rates unchanged for 2026.' },
@@ -1127,11 +1157,12 @@ var RATE_DATABASE = {
         caveat: 'Semiconductors are Section 232 goods and are exempt from this action.' }
     ],
     detailPage: '/taiwan-to-us-semiconductors',
-    lastVerified: '2026-12-02',
+    lastVerified: '2026-12-25',
     rateStatus: 'changed-recently',
     rateSource: 'USITC HTS 2026 chapters 8541-8543, 8471, 8517 (all 49 declarable lines read Free), WTO ITA Annex A & B (1996 & 2015), DOC AD/CVD orders; CBP de minimis suspension, E.O. 14324 / 14388, 91 FR 120 (24 Jun 2026); USTR Section 301 forced-labour action, FR 2026-15181 (28 Jul 2026)',
     riskNote: 'Semiconductors (8541), ICs (8542), computers (8471) and telecoms gear (8517) all read Free at MFN under the WTO ITA - 49 of 49 declarable lines in the 2026 HTSUS. No Section 301: Taiwan is not subject to China-specific tariffs. Bicycles (8712) are the exception in this corridor at 8-11%. Steel and solar cells face separate AD orders.',
     rateHistory: [
+      { date: '2026-12-25', dutyRate: 0, note: 'USITC pull of 8541-8543: 8541 (15 lines) and 8542 (5 lines) are all Free, but 8543 carries 26 lines, 7 of them dutiable at 1.9-2.6%, so the "20 declarable lines in 8541-8543" phrasing in the earlier entry was wrong. 8471 (20) and 8517 (9) are Free. The corridor stays 0%; bicycles on 8712 run 3.7-11%.' },
       { date: '2026-12-02', dutyRate: 0.0, note: 'MFN baseline corrected from 1.5 to 0.0. All 20 declarable lines in 8541-8543, all 20 in 8471 and all 9 in 8517 read Free in the 2026 HTSUS. No heading in this corridor carries a 1.5% rate; bicycles (8712, 8-11%) are the one exception and are noted separately.' },
       { date: '2026-10-16', dutyRate: 1.5, note: 'Re-verified against CBP and USTR sources. The $800 de minimis was found suspended for all countries (E.O. 14324/14388) and the threshold set to none. The forced-labour Section 301 layer effective 24 Jul 2026 was added to dutyLayers. MFN rate itself unchanged.' },
       { date: '2026-07-26', dutyRate: 1.5, note: 'Verified. ITA zero rates on chips/ICs/PCBs unchanged. 1.5% blended default for non-ITA electronics.' },
