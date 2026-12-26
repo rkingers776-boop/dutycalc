@@ -1,4 +1,9 @@
 {
+ "2027-import-calendar": {
+  "title": "2027 Import Calendar: 19 Dates That Change a Duty or a Filing",
+  "category": "guide",
+  "v": "1dc5ab4"
+ },
  "about": {
   "title": "About DutyCalc",
   "category": "site",
@@ -65,9 +70,9 @@
   "v": "30a3eb3"
  },
  "china-to-italy-textiles": {
-  "title": "China to Italy Textiles — 9.5% Blended TARIC Plus €3 Per Item",
+  "title": "China to Italy Textiles — 9.0% Blended TARIC Plus €3 Per Item",
   "category": "corridor",
-  "v": "efde6bc"
+  "v": "b993e47"
  },
  "china-to-japan-cargo": {
   "title": "China to Japan Cargo — 3.5% Duty Plus 10% Consumption Tax",
