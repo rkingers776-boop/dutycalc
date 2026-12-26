@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://www.dutycalc.online/rate-updates</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -55,31 +55,31 @@
   <!-- 中国 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/china-to-us-clothing</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-us-electronics</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-us-furniture</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-us-machinery</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-us-plastics</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -87,25 +87,25 @@
   <!-- 中国 → 欧洲 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/china-to-germany-customs</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-france-customs</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-netherlands-hub</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-italy-textiles</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -113,19 +113,19 @@
   <!-- 中国 → 英国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/china-to-uk-apparel</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-uk-electronics</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/china-to-uk-homeware</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -133,31 +133,31 @@
   <!-- 欧美跨大西洋 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/uk-to-us-duty</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/eu-to-us-duty</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/germany-to-us-automotive</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/france-to-us-luxury</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/italy-to-us-machinery</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -181,13 +181,13 @@
   <!-- 美国 → 欧洲 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/us-to-uk-duty</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/us-to-germany-machinery</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -195,7 +195,7 @@
   <!-- 欧盟 → 英国 脱欧后 -->
   <url>
     <loc>https://www.dutycalc.online/eu-to-uk-post-brexit</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -279,7 +279,7 @@
   <!-- 东南亚 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/vietnam-to-us-textiles</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -293,7 +293,7 @@
   <!-- 南亚 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/india-to-us-jewelry</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -309,7 +309,7 @@
   <!-- 日本 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/japan-to-us-auto-parts</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -317,7 +317,7 @@
   <!-- 韩国 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/korea-to-us-electronics</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -357,7 +357,7 @@
   <!-- 中国 → 日本 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/china-to-japan-cargo</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -365,7 +365,7 @@
   <!-- 台湾 → 美国 半导体 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/taiwan-to-us-semiconductors</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -373,7 +373,7 @@
   <!-- 加拿大 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/canada-to-us-duty</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -381,7 +381,7 @@
   <!-- 墨西哥 → 美国 贸易路线 -->
   <url>
     <loc>https://www.dutycalc.online/mexico-to-us-duty</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -635,19 +635,19 @@
 
   <url>
     <loc>https://www.dutycalc.online/vietnam-to-germany-apparel</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/bangladesh-to-germany-apparel</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dutycalc.online/india-to-germany-textiles</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
