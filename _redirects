@@ -103,6 +103,7 @@
 
 # Remaining static pages — explicit 301 so the whole site answers
 # the same way instead of mixing 301 (rule) with 308 (automatic).
+/2027-import-calendar.html                /2027-import-calendar                     301
 /bangladesh-to-germany-apparel.html       /bangladesh-to-germany-apparel            301
 /cbam-import-guide.html                   /cbam-import-guide                        301
 /china-to-gcc-duty.html                   /china-to-gcc-duty                        301
