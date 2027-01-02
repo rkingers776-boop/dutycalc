@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=ae13853">
+    <link rel="stylesheet" href="style.css?v=f38912b">
 <meta property="og:image" content="https://www.dutycalc.online/og/duty-stack-calculator.jpg?v=d0a68d0">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -195,7 +195,7 @@
 
                 <h2>Where the calculator stops</h2>
                 <p>Three things it deliberately does not do, because guessing them would be worse than asking you to look.</p>
-                <p>It uses a category-level MFN rate, not your line. The corridor database groups goods the way importers talk about them &mdash; apparel, electronics, furniture &mdash; and a category rate is a composite of the HTS lines inside it. A knitted cotton shirt at 19.7% and a polyester one at 32% both live under "apparel", and neither is 16.5%. Treat the output as the right order of magnitude and the right stacking logic, then replace the rate with your own from the <a href="/tariff-calculator">HTS lookup</a>.</p>
+                <p>It uses a category-level MFN rate, not your line. The corridor database groups goods the way importers talk about them &mdash; apparel, electronics, furniture &mdash; and a category rate is a composite of the HTS lines inside it. A knitted cotton shirt at 19.7% and a polyester one at 32% both live under "apparel", and neither is 10.6%. Treat the output as the right order of magnitude and the right stacking logic, then replace the rate with your own from the <a href="/tariff-calculator">HTS lookup</a>.</p>
                 <p>It cannot know your AD/CVD case. Antidumping and countervailing duties are set per case and per producer, from 0% for a cooperating respondent to rates above 300% for a non-cooperating one, and they are frequently specific amounts per kilogram rather than a percentage. That is why the box is an input and not a lookup: the <a href="/anti-dumping-duties-guide">AD/CVD guide</a> explains how to read an order.</p>
                 <p>It does not add the fees. The merchandise processing fee and the harbor maintenance fee are assessed on the same value but are not duties, and they have their own minimums and caps &mdash; the <a href="/mpf-hmf-calculator">MPF and HMF calculator</a> does that sum, and it is the difference between a duty estimate and a landed cost.</p>
 
@@ -325,7 +325,7 @@
         </div>
     </footer>
 
-    <script src="rate-data.js?v=ae13853"></script>
+    <script src="rate-data.js?v=f38912b"></script>
     <script>
         (function () {
             'use strict';
@@ -536,8 +536,8 @@
             selC.dispatchEvent(new Event('change'));
         })();
     </script>
-    <script src="sw-register.js?v=ae13853"></script>
-    <script src="analytics.js?v=ae13853" defer></script>
-    <script src="next-step.js?v=ae13853" defer></script>
+    <script src="sw-register.js?v=f38912b"></script>
+    <script src="analytics.js?v=f38912b" defer></script>
+    <script src="next-step.js?v=f38912b" defer></script>
 </body>
 </html>
