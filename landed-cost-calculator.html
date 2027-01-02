@@ -17,7 +17,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="dc-analytics" content="cf:ea954665175f49f7a0e8dc594173399a">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E293B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-size='20' font-weight='bold' fill='white'%3E$%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css?v=8db2029">
+    <link rel="stylesheet" href="style.css?v=8bd6970">
     <style>
         /* ── Landed Cost Calculator — Component Styles ── */
         .lc-input-panel {
@@ -439,7 +439,7 @@
             <div class="lc-bd-card">
                 <h4>🇯🇵 Japan — The ¥10,000 Cliff</h4>
                 <div class="lc-bd-formula">CIF → Duty (on CIF, over ¥10,000 combined) → JCT (10% on duty-paid CIF, over ¥10,000)</div>
-                <p>Japan bundles duty and the 10% consumption tax (JCT) under a single ¥10,000 threshold. Under ¥10,000 CIF total: both charges are zero. Over: both apply on the full amount — no partial exemption, no sliding scale. The threshold tests against CIF inclusive of freight, so a ¥9,500 item with ¥600 shipping crosses the line. Between ¥10,000 and ¥200,000, a simplified declaration works. Above ¥200,000, you need a formal C-5020 filing. Japan's NACCS electronic system processes everything fast — the math is the hard part, not the paperwork. For a ¥9,900 shipment: total import cost = CIF only. For a ¥10,100 shipment: add ~3.5% duty + 10% JCT on the duty-paid amount. A ¥200 gap in goods value can trigger ¥2,000+ in border charges. <a href="/china-to-japan-cargo">China→Japan Cargo</a> covers the NACCS workflow.</p>
+                <p>Japan bundles duty and the 10% consumption tax (JCT) under a single ¥10,000 threshold. Under ¥10,000 CIF total: both charges are zero. Over: both apply on the full amount — no partial exemption, no sliding scale. The threshold tests against CIF inclusive of freight, so a ¥9,500 item with ¥600 shipping crosses the line. Between ¥10,000 and ¥200,000, a simplified declaration works. Above ¥200,000, you need a formal C-5020 filing. Japan's NACCS electronic system processes everything fast — the math is the hard part, not the paperwork. For a ¥9,900 shipment: total import cost = CIF only. For a ¥10,100 shipment: add ~2.5% duty (the China lane average) + 10% JCT on the duty-paid amount. A ¥200 gap in goods value can trigger ¥2,000+ in border charges. <a href="/china-to-japan-cargo">China→Japan Cargo</a> covers the NACCS workflow.</p>
             </div>
         </section>
 
@@ -670,7 +670,7 @@
             },
             jp: {
                 id: 'jp', name: 'Japan', flag: '🇯🇵',
-                currency: 'JPY', defaultDutyRate: 3.5,
+                currency: 'JPY', defaultDutyRate: 2.5,   // rate-data.js cn-jp dutyRate (2.47 rounded)
                 deMinimis: 10000, vatDeMinimis: 10000,
                 dmBasis: 'cif',   // ¥10,000 tests CIF incl. freight
                 vatRate: 10, dutyOn: 'cif', vatLabel: 'JCT 10%',
@@ -855,9 +855,9 @@
     })();
     </script>
 
-    <script src="main.js?v=8db2029"></script>
-    <script src="sw-register.js?v=8db2029"></script>
-    <script src="analytics.js?v=8db2029" defer></script>
-    <script src="next-step.js?v=8db2029" defer></script>
+    <script src="main.js?v=8bd6970"></script>
+    <script src="sw-register.js?v=8bd6970"></script>
+    <script src="analytics.js?v=8bd6970" defer></script>
+    <script src="next-step.js?v=8bd6970" defer></script>
 </body>
 </html>
